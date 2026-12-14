@@ -1,0 +1,969 @@
+brand,model,year,car_age,engine_size,mileage,gear_type,state,price
+BMW,BMW 528i,2013.0,11.0,2.0,147500.0,Automatic,Selangor,87888.0
+Honda,Honda Civic,2017.0,7.0,1.8,102500.0,Automatic,Kuala Lumpur,70800.0
+BMW,BMW 328i,2012.0,12.0,2.0,137500.0,Automatic,Kuala Lumpur,45800.0
+Toyota,Toyota Corolla Altis,2014.0,10.0,2.0,122500.0,Automatic,Kuala Lumpur,49800.0
+Honda,Honda Accord,2013.0,11.0,2.4,122500.0,Automatic,Kuala Lumpur,45800.0
+BMW,BMW 520i,2013.0,11.0,2.0,137500.0,Automatic,Penang,62800.0
+BMW,BMW 520i,2016.0,8.0,2.0,62500.0,Automatic,Penang,119800.0
+Toyota,Toyota Harrier,2018.0,6.0,2.0,107500.0,Automatic,Penang,149800.0
+BMW,BMW X1,2017.0,7.0,2.0,122500.0,Automatic,Penang,87800.0
+BMW,BMW X4,2019.0,5.0,2.0,72500.0,Automatic,Penang,245800.0
+Honda,Honda HR-V,2015.0,9.0,1.8,107500.0,Automatic,Penang,54500.0
+Toyota,Toyota Vellfire,2017.0,7.0,2.5,47500.0,Automatic,Selangor,155800.0
+Toyota,Toyota Alphard,2016.0,8.0,2.5,47500.0,Automatic,Selangor,155800.0
+Perodua,Perodua Myvi,2016.0,8.0,1.3,102500.0,Automatic,Penang,28000.0
+Honda,Honda CR-V,2015.0,9.0,2.4,62500.0,Automatic,Johor,59999.0
+Honda,Honda CR-V,2016.0,8.0,2.0,92500.0,Automatic,Penang,69800.0
+Honda,Honda City,2017.0,7.0,1.5,62500.0,Automatic,Johor,45999.0
+Honda,Honda City,2015.0,9.0,1.5,72500.0,Automatic,Penang,44800.0
+Toyota,Toyota Harrier,2016.0,8.0,2.0,72500.0,Automatic,Kuala Lumpur,96888.0
+BMW,BMW 328i,2012.0,12.0,2.0,117500.0,Automatic,Selangor,58500.0
+Volvo,Volvo XC60,2015.0,9.0,2.0,92500.0,Automatic,Selangor,76800.0
+Mercedes-Benz,Mercedes-Benz S400L,2014.0,10.0,3.5,87500.0,Automatic,Selangor,99900.0
+Toyota,Toyota Alphard,2014.0,10.0,3.5,97500.0,Automatic,Johor,105800.0
+Volvo,Volvo XC40,2019.0,5.0,2.0,82500.0,Automatic,Selangor,131900.0
+Honda,Honda HR-V,2015.0,9.0,1.8,77500.0,Automatic,Kuala Lumpur,49800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.5,92500.0,Automatic,Kuala Lumpur,93800.0
+BMW,BMW X1,2016.0,8.0,2.0,47500.0,Automatic,Kuala Lumpur,77800.0
+Ford,Ford Ranger,2016.0,8.0,2.2,102500.0,Manual,Kuala Lumpur,55800.0
+Toyota,Toyota Alphard,2017.0,7.0,2.5,87500.0,Automatic,Selangor,181999.0
+Toyota,Toyota Alphard,2020.0,4.0,2.5,42500.0,Automatic,Selangor,242999.0
+Nissan,Nissan X-Trail,2018.0,6.0,2.0,67500.0,Automatic,Selangor,47800.0
+Toyota,Toyota Harrier,2020.0,4.0,2.0,22500.0,Automatic,Kuala Lumpur,208000.0
+Toyota,Toyota Harrier,2021.0,3.0,2.0,27500.0,Automatic,Kuala Lumpur,213000.0
+Toyota,Toyota Vellfire,2019.0,5.0,3.5,17500.0,Automatic,Kuala Lumpur,308000.0
+Toyota,Toyota Vellfire,2021.0,3.0,3.5,2500.0,Automatic,Kuala Lumpur,318000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,22500.0,Automatic,Kuala Lumpur,283000.0
+Toyota,Toyota Alphard,2022.0,2.0,2.5,12500.0,Automatic,Kuala Lumpur,293000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Kuala Lumpur,298000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Kuala Lumpur,283000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,7500.0,Automatic,Kuala Lumpur,283000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,17500.0,Automatic,Kuala Lumpur,295000.0
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,47500.0,Automatic,Kuala Lumpur,233000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Penang,298000.0
+BMW,BMW 528i,2013.0,11.0,2.0,92500.0,Automatic,Penang,58000.0
+BMW,BMW X1,2014.0,10.0,2.0,118777.0,Automatic,Selangor,49800.0
+Mercedes-Benz,Mercedes-Benz C200K,2008.0,16.0,1.8,127500.0,Automatic,Selangor,42800.0
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,72500.0,Automatic,Kuala Lumpur,125800.0
+Porsche,Porsche Macan,2019.0,5.0,3.0,72500.0,Automatic,Kuala Lumpur,248500.0
+Mercedes-Benz,Mercedes-Benz S450L,2019.0,5.0,3.0,112500.0,Automatic,Kuala Lumpur,318500.0
+Ford,Ford MUSTANG,2020.0,4.0,5.0,12500.0,Automatic,Kuala Lumpur,278800.0
+Land,Land Rover,2018.0,6.0,3.0,82500.0,Automatic,Kuala Lumpur,228500.0
+Porsche,Porsche Cayman,2014.0,10.0,2.7,67500.0,Automatic,Kuala Lumpur,228500.0
+MINI,MINI 5,2017.0,7.0,1.5,77500.0,Automatic,Kuala Lumpur,108500.0
+Land,Land Rover Range Rover Sport,2016.0,8.0,3.0,87500.0,Automatic,Kuala Lumpur,258500.0
+Porsche,Porsche Macan,2014.0,10.0,3.0,87500.0,Automatic,Kuala Lumpur,228500.0
+Toyota,Toyota Harrier,2021.0,3.0,2.0,27500.0,Automatic,Kuala Lumpur,177000.0
+Perodua,Perodua Myvi,2013.0,11.0,1.3,107500.0,Automatic,Selangor,22800.0
+Honda,Honda Jazz,2014.0,10.0,1.5,92500.0,Automatic,Selangor,41800.0
+Honda,Honda Civic,2018.0,6.0,1.5,102500.0,Automatic,Selangor,86800.0
+Toyota,Toyota Camry,2016.0,8.0,2.5,127500.0,Automatic,Selangor,65800.0
+Mazda,Mazda CX-3,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,59800.0
+Suzuki,Suzuki Jimny,2015.0,9.0,1.3,87500.0,Automatic,Kuala Lumpur,81888.0
+Mercedes-Benz,Mercedes-Benz E250,2015.0,9.0,2.0,112500.0,Automatic,Johor,105000.0
+Mercedes-Benz,Mercedes-Benz E200,2014.0,10.0,2.0,87500.0,Automatic,Johor,77000.0
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,97500.0,Automatic,Johor,95000.0
+Honda,Honda CR-V,2018.0,6.0,1.5,77500.0,Automatic,Kuala Lumpur,95800.0
+BMW,BMW 330e,2018.0,6.0,2.0,82500.0,Automatic,Kuala Lumpur,79800.0
+Porsche,Porsche Macan,2015.0,9.0,3.6,27500.0,Automatic,Selangor,239000.0
+BMW,BMW 330e,2017.0,7.0,2.0,147500.0,Automatic,Penang,81800.0
+Mercedes-Benz,Mercedes-Benz C180,2018.0,6.0,1.6,97500.0,Automatic,Penang,139800.0
+BMW,BMW X3,2018.0,6.0,2.0,92500.0,Automatic,Penang,158800.0
+MINI,MINI Countryman,2019.0,5.0,2.0,62500.0,Automatic,Penang,159800.0
+BMW,BMW 740Le,2017.0,7.0,2.0,67500.0,Automatic,Penang,178800.0
+Lexus,Lexus RX200t,2017.0,7.0,2.0,62500.0,Automatic,Penang,199800.0
+BMW,BMW 330e,2017.0,7.0,2.0,67500.0,Automatic,Penang,95500.0
+MINI,MINI Clubman,2016.0,8.0,2.0,102500.0,Automatic,Selangor,107800.0
+Mercedes-Benz,Mercedes-Benz CLA180,2014.0,10.0,1.6,97500.0,Automatic,Johor,98800.0
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,72500.0,Automatic,Johor,170000.0
+Inokom,Inokom Santa,2015.0,9.0,2.2,132500.0,Automatic,Kuala Lumpur,49800.0
+Mazda,Mazda 6,2013.0,11.0,2.5,117500.0,Automatic,Kuala Lumpur,38800.0
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.4,117500.0,Automatic,Kuala Lumpur,75800.0
+Hyundai,Hyundai Grand Starex,2017.0,7.0,2.5,122500.0,Automatic,Kuala Lumpur,83800.0
+Mercedes-Benz,Mercedes-Benz S400L,2016.0,8.0,3.5,132500.0,Automatic,Kuala Lumpur,115800.0
+Toyota,Toyota Vellfire,2016.0,8.0,2.5,92500.0,Automatic,Johor,183800.0
+Toyota,Toyota Alphard,2019.0,5.0,2.5,47500.0,Automatic,Johor,239800.0
+Mercedes-Benz,Mercedes-Benz CLA200,2014.0,10.0,1.6,122500.0,Automatic,Selangor,83800.0
+Honda,Honda CR-V,2015.0,9.0,2.4,122500.0,Automatic,Penang,65800.0
+Mercedes-Benz,Mercedes-Benz G350,2017.0,7.0,3.0,22500.0,Automatic,Selangor,438800.0
+Toyota,Toyota Hilux,2018.0,6.0,2.4,72500.0,Automatic,Selangor,85800.0
+Lexus,Lexus LX570,2016.0,8.0,5.7,67500.0,Automatic,Selangor,378800.0
+BMW,BMW 330e,2019.0,5.0,2.0,92500.0,Automatic,Kuala Lumpur,93800.0
+Nissan,Nissan X-Trail,2015.0,9.0,2.5,102500.0,Automatic,Kuala Lumpur,43800.0
+Toyota,Toyota Camry,2017.0,7.0,2.0,82500.0,Automatic,Kuala Lumpur,91800.0
+Kia,Kia Cerato,2014.0,10.0,1.6,132500.0,Automatic,Kuala Lumpur,27800.0
+Mazda,Mazda 6,2013.0,11.0,2.0,137500.0,Automatic,Kuala Lumpur,38800.0
+Honda,Honda City,2015.0,9.0,1.5,117500.0,Automatic,Kuala Lumpur,38800.0
+BMW,BMW 328i,2013.0,11.0,2.0,127500.0,Automatic,Selangor,69888.0
+BMW,BMW X6,2014.0,10.0,3.0,72500.0,Automatic,Selangor,84888.0
+Honda,Honda Accord,2014.0,10.0,2.4,127500.0,Automatic,Kuala Lumpur,49800.0
+Mazda,Mazda 6,2014.0,10.0,2.5,97500.0,Automatic,Kuala Lumpur,45800.0
+Toyota,Toyota Harrier,2014.0,10.0,2.0,92500.0,Automatic,Selangor,99888.0
+Mazda,Mazda 6,2019.0,5.0,2.5,107500.0,Automatic,Kuala Lumpur,110800.0
+Volkswagen,Volkswagen Tiguan,2022.0,2.0,1.4,62500.0,Automatic,Kuala Lumpur,135800.0
+Mercedes-Benz,Mercedes-Benz CLA250,2013.0,11.0,2.0,92500.0,Automatic,Kuala Lumpur,91800.0
+Mercedes-Benz,Mercedes-Benz C180,2018.0,6.0,1.6,67500.0,Automatic,Penang,155800.0
+BMW,BMW 330e,2017.0,7.0,2.0,137500.0,Automatic,Penang,78800.0
+Mercedes-Benz,Mercedes-Benz E250,2017.0,7.0,2.0,102500.0,Automatic,Penang,175800.0
+BMW,BMW X1,2019.0,5.0,2.0,67500.0,Automatic,Penang,125800.0
+Toyota,Toyota Alphard,2017.0,7.0,2.5,72500.0,Automatic,Johor,196800.0
+Toyota,Toyota Alphard,2015.0,9.0,2.5,97500.0,Automatic,Johor,186800.0
+Maxus,Maxus G10,2019.0,5.0,2.0,107500.0,Automatic,Selangor,109900.0
+Toyota,Toyota Granace,2020.0,4.0,2.8,12500.0,Automatic,Kuala Lumpur,298000.0
+Toyota,Toyota Land Cruiser,2022.0,2.0,3.3,7500.0,Automatic,Kuala Lumpur,588000.0
+Toyota,Toyota Harrier,2020.0,4.0,2.0,27500.0,Automatic,Kuala Lumpur,198000.0
+Toyota,Toyota Vellfire,2021.0,3.0,2.5,27500.0,Automatic,Kuala Lumpur,236000.0
+Toyota,Toyota Vellfire,2019.0,5.0,3.5,42500.0,Automatic,Kuala Lumpur,308000.0
+Mazda,Mazda CX-5,2013.0,11.0,2.0,127500.0,Automatic,Selangor,41800.0
+BMW,BMW X3,2015.0,9.0,2.0,82500.0,Automatic,Selangor,75888.0
+Mercedes-Benz,Mercedes-Benz A180,2016.0,8.0,1.6,72500.0,Automatic,Selangor,99888.0
+Mitsubishi,Mitsubishi Triton,2013.0,11.0,2.5,142500.0,Automatic,Penang,44800.0
+Mercedes-Benz,Mercedes-Benz GLA200,2019.0,5.0,1.6,87500.0,Automatic,Selangor,136800.0
+Mercedes-Benz,Mercedes-Benz C180,2018.0,6.0,1.6,92500.0,Automatic,Selangor,115900.0
+Nissan,Nissan X-Trail,2016.0,8.0,2.5,92500.0,Automatic,Selangor,42999.0
+Kia,Kia Rio,2014.0,10.0,1.4,77500.0,Automatic,Kuala Lumpur,22999.0
+BMW,BMW 528i,2012.0,12.0,2.0,107500.0,Automatic,Penang,65800.0
+Toyota,Toyota GR,2020.0,4.0,3.0,17500.0,Automatic,Selangor,329800.0
+Mercedes-Benz,Mercedes-Benz C43 AMG,2018.0,6.0,3.0,42500.0,Automatic,Kuala Lumpur,213800.0
+BMW,BMW 428i,2015.0,9.0,2.0,47500.0,Automatic,Kuala Lumpur,135800.0
+Inokom,Inokom Santa,2013.0,11.0,2.2,97500.0,Automatic,Kuala Lumpur,35800.0
+Mazda,Mazda CX-5,2020.0,4.0,2.0,107500.0,Automatic,Kuala Lumpur,105800.0
+Mercedes-Benz,Mercedes-Benz A200,2017.0,7.0,1.6,77500.0,Automatic,Kuala Lumpur,101800.0
+BMW,BMW 330e,2019.0,5.0,2.0,92500.0,Automatic,Kuala Lumpur,93800.0
+Toyota,Toyota Innova,2017.0,7.0,2.0,97500.0,Automatic,Kuala Lumpur,71800.0
+BMW,BMW 330e,2017.0,7.0,2.0,112500.0,Automatic,Kuala Lumpur,73800.0
+Mercedes-Benz,Mercedes-Benz C350 e,2018.0,6.0,2.0,137500.0,Automatic,Kuala Lumpur,110800.0
+Hyundai,Hyundai Grand Starex,2015.0,9.0,2.5,127500.0,Automatic,Kuala Lumpur,66800.0
+Inokom,Inokom Santa,2013.0,11.0,2.2,112500.0,Automatic,Kuala Lumpur,35800.0
+Toyota,Toyota Camry,2017.0,7.0,2.5,112500.0,Automatic,Kuala Lumpur,76800.0
+BMW,BMW 520i,2014.0,10.0,2.0,132500.0,Automatic,Selangor,73800.0
+Honda,Honda City,2019.0,5.0,1.5,52500.0,Automatic,Kuala Lumpur,56800.0
+Honda,Honda Civic,2017.0,7.0,1.8,92500.0,Automatic,Penang,76800.0
+Honda,Honda HR-V,2015.0,9.0,1.8,97500.0,Automatic,Selangor,50800.0
+Mazda,Mazda CX-5,2016.0,8.0,2.5,82500.0,Automatic,Selangor,65800.0
+Honda,Honda CR-V,2016.0,8.0,2.0,92500.0,Automatic,Selangor,63800.0
+Mercedes-Benz,Mercedes-Benz GLA200,2019.0,5.0,1.6,62500.0,Automatic,Selangor,137999.0
+Mercedes-Benz,Mercedes-Benz CLA250,2016.0,8.0,2.0,82500.0,Automatic,Selangor,122999.0
+Mercedes-Benz,Mercedes-Benz GLC200,2018.0,6.0,2.0,82500.0,Automatic,Selangor,149999.0
+Mercedes-Benz,Mercedes-Benz C300,2016.0,8.0,2.0,72500.0,Automatic,Selangor,169999.0
+Audi,Audi Q5,2014.0,10.0,2.0,112500.0,Automatic,Kuala Lumpur,50800.0
+Mercedes-Benz,Mercedes-Benz C300,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,135900.0
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.4,82500.0,Automatic,Kuala Lumpur,76800.0
+Peugeot,Peugeot 3008,2016.0,8.0,1.6,77500.0,Automatic,Kuala Lumpur,25800.0
+MINI,MINI Countryman,2014.0,10.0,1.6,112500.0,Automatic,Kuala Lumpur,67800.0
+Toyota,Toyota Rush,2013.0,11.0,1.5,107500.0,Automatic,Kuala Lumpur,29800.0
+Inokom,Inokom Elantra,2013.0,11.0,1.8,127500.0,Automatic,Kuala Lumpur,25800.0
+Audi,Audi A4,2016.0,8.0,2.0,82500.0,Automatic,Kuala Lumpur,109800.0
+Toyota,Toyota Prius C,2013.0,11.0,1.5,137500.0,Automatic,Penang,28800.0
+BMW,BMW 530i,2017.0,7.0,2.0,92500.0,Automatic,Penang,158800.0
+BMW,BMW 318i,2016.0,8.0,1.5,97500.0,Automatic,Penang,69800.0
+BMW,BMW X3,2019.0,5.0,2.0,82500.0,Automatic,Penang,169800.0
+Mercedes-Benz,Mercedes-Benz B200,2013.0,11.0,1.6,127500.0,Automatic,Penang,48000.0
+Honda,Honda HR-V,2015.0,9.0,1.8,112500.0,Automatic,Selangor,54800.0
+Toyota,Toyota Vios,2017.0,7.0,1.5,72500.0,Automatic,Penang,51000.0
+BMW,BMW 528i,2014.0,10.0,2.0,97500.0,Automatic,Penang,98000.0
+Audi,Audi A4,2013.0,11.0,2.0,97500.0,Automatic,Kuala Lumpur,49800.0
+Mercedes-Benz,Mercedes-Benz C200,2013.0,11.0,1.8,147500.0,Automatic,Kuala Lumpur,44800.0
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,87500.0,Automatic,Johor,141800.0
+Mercedes-Benz,Mercedes-Benz C350 e,2017.0,7.0,2.0,77500.0,Automatic,Selangor,96800.0
+Mercedes-Benz,Mercedes-Benz CLA180,2016.0,8.0,1.6,107500.0,Automatic,Selangor,124800.0
+BMW,BMW 330e,2018.0,6.0,2.0,112500.0,Automatic,Penang,89800.0
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,107500.0,Automatic,Penang,103800.0
+Mazda,Mazda CX-5,2017.0,7.0,2.0,102500.0,Automatic,Penang,69800.0
+BMW,BMW 530i,2017.0,7.0,2.0,107500.0,Automatic,Penang,158800.0
+Honda,Honda Accord,2017.0,7.0,2.0,142500.0,Automatic,Penang,82800.0
+BMW,BMW X3,2018.0,6.0,2.0,147500.0,Automatic,Penang,145800.0
+BMW,BMW 330i,2019.0,5.0,2.0,72500.0,Automatic,Penang,189800.0
+BMW,BMW 520i,2019.0,5.0,2.0,77500.0,Automatic,Penang,189800.0
+Mercedes-Benz,Mercedes-Benz C250,2014.0,10.0,2.0,107500.0,Automatic,Kuala Lumpur,109888.0
+Toyota,Toyota GR,2020.0,4.0,2.0,57500.0,Automatic,Penang,268000.0
+Toyota,Toyota Vios,2014.0,10.0,1.5,92500.0,Automatic,Penang,36800.0
+Kia,Kia Cerato,2013.0,11.0,1.6,107500.0,Automatic,Kuala Lumpur,26800.0
+Nissan,Nissan Navara,2018.0,6.0,2.5,127500.0,Automatic,Kuala Lumpur,72800.0
+Nissan,Nissan Serena,2015.0,9.0,2.0,137500.0,Automatic,Kuala Lumpur,51800.0
+Nissan,Nissan Teana,2015.0,9.0,2.0,72500.0,Automatic,Selangor,45999.0
+BMW,BMW X6,2020.0,4.0,3.0,17500.0,Automatic,Kuala Lumpur,538800.0
+Toyota,Toyota Harrier,2021.0,3.0,2.0,17500.0,Automatic,Kuala Lumpur,208000.0
+Audi,Audi Q7,2020.0,4.0,3.0,27500.0,Automatic,Kuala Lumpur,438000.0
+Audi,Audi Q7,2020.0,4.0,3.0,42500.0,Automatic,Kuala Lumpur,438000.0
+Honda,Honda Accord,2013.0,11.0,2.4,117500.0,Automatic,Penang,49800.0
+Land,Land Rover,2017.0,7.0,5.0,47500.0,Automatic,Kuala Lumpur,650000.0
+Honda,Honda Civic,2017.0,7.0,1.8,132500.0,Automatic,Selangor,72800.0
+Volkswagen,Volkswagen Passat,2013.0,11.0,1.8,77500.0,Automatic,Selangor,25800.0
+Toyota,Toyota Harrier,2014.0,10.0,2.0,87500.0,Automatic,Selangor,92999.0
+BMW,BMW X3,2018.0,6.0,2.0,57500.0,Automatic,Penang,159800.0
+BMW,BMW 318i,2016.0,8.0,1.5,97500.0,Automatic,Penang,69800.0
+Mazda,Mazda CX-3,2016.0,8.0,2.0,87500.0,Automatic,Kuala Lumpur,61800.0
+Volvo,Volvo XC90,2016.0,8.0,2.0,82500.0,Automatic,Selangor,139900.0
+MINI,MINI Countryman,2013.0,11.0,1.6,97500.0,Automatic,Penang,65800.0
+Honda,Honda Jazz,2015.0,9.0,1.5,87500.0,Automatic,Penang,51800.0
+Honda,Honda Civic,2017.0,7.0,1.8,92500.0,Automatic,Penang,75800.0
+Perodua,Perodua AXIA,2018.0,6.0,1.0,147500.0,Automatic,Penang,27800.0
+MINI,MINI 3 Door,2019.0,5.0,2.0,42500.0,Automatic,Penang,178800.0
+Honda,Honda HR-V,2016.0,8.0,1.8,77500.0,Automatic,Penang,56800.0
+Honda,Honda Jazz,2014.0,10.0,1.5,97500.0,Automatic,Penang,49800.0
+Toyota,Toyota Corolla Altis,2015.0,9.0,1.8,92500.0,Automatic,Penang,55800.0
+Proton,Proton Iriz,2020.0,4.0,1.6,57500.0,Automatic,Penang,35800.0
+Toyota,Toyota Vios,2014.0,10.0,1.5,132500.0,Automatic,Penang,39800.0
+BMW,BMW X3,2015.0,9.0,2.0,142500.0,Automatic,Penang,75800.0
+Honda,Honda Accord,2016.0,8.0,2.0,107500.0,Automatic,Penang,78800.0
+Honda,Honda HR-V,2019.0,5.0,1.8,32500.0,Automatic,Penang,83500.0
+Toyota,Toyota Hilux,2017.0,7.0,2.4,52500.0,Automatic,Penang,93888.0
+Peugeot,Peugeot 408,2013.0,11.0,2.0,102500.0,Automatic,Selangor,10800.0
+Honda,Honda Civic,2014.0,10.0,1.5,127500.0,Automatic,Kuala Lumpur,24800.0
+Nissan,Nissan Serena,2019.0,5.0,2.0,68476.0,Automatic,Selangor,89900.0
+Mercedes-Benz,Mercedes-Benz E250,2013.0,11.0,2.0,122500.0,Automatic,Selangor,81800.0
+BMW,BMW X1,2014.0,10.0,2.0,77500.0,Automatic,Selangor,54800.0
+Nissan,Nissan Grand Livina,2008.0,16.0,1.6,137500.0,Automatic,Selangor,16800.0
+Mercedes-Benz,Mercedes-Benz C250,2010.0,14.0,1.8,147500.0,Automatic,Selangor,35900.0
+BMW,BMW 320i,2014.0,10.0,2.0,112500.0,Automatic,Selangor,62800.0
+Volvo,Volvo S60,2012.0,12.0,1.6,122500.0,Automatic,Kuala Lumpur,22900.0
+Mercedes-Benz,Mercedes-Benz A45 AMG,2015.0,9.0,2.0,97500.0,Automatic,Kuala Lumpur,142800.0
+Mercedes-Benz,Mercedes-Benz A250,2014.0,10.0,2.0,107500.0,Automatic,Kuala Lumpur,78800.0
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,99800.0
+Honda,Honda City,2017.0,7.0,1.5,102500.0,Automatic,Penang,60800.0
+Ford,Ford Ranger,2013.0,11.0,3.2,127500.0,Automatic,Selangor,43800.0
+Citroen,Citroen C4,2016.0,8.0,1.6,67500.0,Automatic,Selangor,43800.0
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,87500.0,Automatic,Selangor,166800.0
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.5,62500.0,Manual,Selangor,51800.0
+Volkswagen,Volkswagen Golf,2013.0,11.0,2.0,77500.0,Automatic,Selangor,81800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.2,72500.0,Automatic,Penang,89800.0
+Subaru,Subaru Forester,2016.0,8.0,2.0,87500.0,Automatic,Selangor,42800.0
+Subaru,Subaru XV,2014.0,10.0,2.0,97500.0,Automatic,Penang,36800.0
+Honda,Honda CR-V,2018.0,6.0,2.0,62500.0,Automatic,Penang,95800.0
+Honda,Honda CR-V,2015.0,9.0,2.0,132500.0,Automatic,Penang,58800.0
+Perodua,Perodua Myvi,2016.0,8.0,1.5,97500.0,Automatic,Penang,34800.0
+Mercedes-Benz,Mercedes-Benz GLA250,2015.0,9.0,2.0,82500.0,Automatic,Penang,110800.0
+Volvo,Volvo V40,2016.0,8.0,2.0,82500.0,Automatic,Kuala Lumpur,61800.0
+Kia,Kia Cerato,2013.0,11.0,2.0,102500.0,Automatic,Kuala Lumpur,28800.0
+BMW,BMW X5,2014.0,10.0,3.0,87500.0,Automatic,Johor,108800.0
+Mercedes-Benz,Mercedes-Benz GLA200,2015.0,9.0,1.6,82500.0,Automatic,Penang,98500.0
+Peugeot,Peugeot 5008,2015.0,9.0,1.6,137500.0,Automatic,Kuala Lumpur,27800.0
+Nissan,Nissan Serena,2018.0,6.0,2.0,82500.0,Automatic,Kuala Lumpur,81800.0
+BMW,BMW X5,2017.0,7.0,2.0,77500.0,Automatic,Kuala Lumpur,92800.0
+Kia,Kia Cerato,2017.0,7.0,1.6,117500.0,Automatic,Kuala Lumpur,49800.0
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,77500.0,Automatic,Kuala Lumpur,27888.0
+Mercedes-Benz,Mercedes-Benz C350 e,2018.0,6.0,2.0,87500.0,Automatic,Penang,109800.0
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,97500.0,Automatic,Selangor,63999.0
+Kia,Kia Rio,2017.0,7.0,1.4,77500.0,Automatic,Selangor,22999.0
+Subaru,Subaru XV,2013.0,11.0,2.0,92500.0,Automatic,Kuala Lumpur,28700.0
+Mazda,Mazda 6,2014.0,10.0,2.0,92500.0,Automatic,Selangor,41999.0
+Mazda,Mazda 6,2015.0,9.0,2.0,97500.0,Automatic,Selangor,62999.0
+Mitsubishi,Mitsubishi ASX,2014.0,10.0,2.0,97500.0,Automatic,Selangor,35999.0
+Mazda,Mazda 6,2016.0,8.0,2.0,87500.0,Automatic,Selangor,59999.0
+Honda,Honda Civic,2015.0,9.0,1.8,87500.0,Automatic,Penang,52800.0
+Perodua,Perodua AXIA,2019.0,5.0,1.0,87500.0,Automatic,Selangor,28800.0
+Toyota,Toyota Hilux,2018.0,6.0,2.4,87500.0,Automatic,Selangor,90800.0
+Honda,Honda City,2015.0,9.0,1.5,87500.0,Automatic,Selangor,45800.0
+Proton,Proton Saga,2014.0,10.0,1.3,97500.0,Automatic,Selangor,15800.0
+Perodua,Perodua Alza,2013.0,11.0,1.5,142500.0,Automatic,Penang,27000.0
+Mazda,Mazda 6,2013.0,11.0,2.5,95965.0,Automatic,Selangor,49700.0
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,57500.0,Automatic,Johor,218800.0
+Land,Land Rover Range Rover Evoque,2013.0,11.0,2.0,67500.0,Automatic,Johor,88000.0
+BMW,BMW 520i,2013.0,11.0,2.0,87500.0,Automatic,Johor,63000.0
+BMW,BMW 530i,2017.0,7.0,2.0,102500.0,Automatic,Selangor,139900.0
+Subaru,Subaru XV,2015.0,9.0,2.0,77500.0,Automatic,Kuala Lumpur,37800.0
+Mercedes-Benz,Mercedes-Benz C200,2012.0,12.0,1.8,87500.0,Automatic,Kuala Lumpur,42800.0
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,27500.0,Automatic,Selangor,247888.0
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,32500.0,Automatic,Selangor,238888.0
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,92500.0,Automatic,Selangor,142000.0
+Honda,Honda Civic,2013.0,11.0,2.0,102500.0,Automatic,Kuala Lumpur,39800.0
+Honda,Honda HR-V,2015.0,9.0,1.8,102500.0,Automatic,Penang,49800.0
+Volkswagen,Volkswagen Jetta,2014.0,10.0,1.4,92500.0,Automatic,Penang,26800.0
+Mazda,Mazda 2,2016.0,8.0,1.5,87500.0,Automatic,Penang,46800.0
+Mazda,Mazda CX-5,2014.0,10.0,2.0,97500.0,Automatic,Penang,53800.0
+Perodua,Perodua Bezza,2017.0,7.0,1.3,112500.0,Automatic,Penang,32800.0
+Nissan,Nissan Sylphy,2014.0,10.0,1.8,122500.0,Automatic,Penang,35800.0
+Honda,Honda CR-V,2017.0,7.0,1.5,87500.0,Automatic,Penang,98800.0
+Proton,Proton X70,2019.0,5.0,1.8,87500.0,Automatic,Penang,63800.0
+Toyota,Toyota Granace,2020.0,4.0,2.8,17500.0,Automatic,Kuala Lumpur,298000.0
+Mazda,Mazda CX-3,2018.0,6.0,2.0,52500.0,Automatic,Selangor,82999.0
+MINI,MINI 3 Door,2018.0,6.0,2.0,37500.0,Automatic,Selangor,149999.0
+Honda,Honda Jazz,2019.0,5.0,1.5,32500.0,Automatic,Selangor,62999.0
+Honda,Honda Civic,2020.0,4.0,1.8,27500.0,Automatic,Selangor,92999.0
+Nissan,Nissan Almera,2016.0,8.0,1.5,97500.0,Automatic,Selangor,29999.0
+Lexus,Lexus IS250,2015.0,9.0,2.5,82500.0,Automatic,Selangor,139999.0
+Perodua,Perodua Alza,2014.0,10.0,1.5,92500.0,Automatic,Selangor,33800.0
+Proton,Proton Preve,2013.0,11.0,1.6,132500.0,Automatic,Selangor,18800.0
+Honda,Honda Accord,2015.0,9.0,2.4,117500.0,Automatic,Selangor,57800.0
+Honda,Honda City,2017.0,7.0,1.5,72500.0,Automatic,Selangor,51800.0
+Proton,Proton Saga,2013.0,11.0,1.3,117500.0,Automatic,Selangor,14300.0
+BMW,BMW X1,2019.0,5.0,2.0,32500.0,Automatic,Johor,115000.0
+BMW,BMW 530i,2019.0,5.0,2.0,57500.0,Automatic,Johor,190000.0
+Volkswagen,Volkswagen Tiguan,2019.0,5.0,1.4,67500.0,Automatic,Johor,89800.0
+Toyota,Toyota Alphard,2022.0,2.0,2.5,27500.0,Automatic,Kuala Lumpur,238500.0
+Kia,Kia Cerato,2013.0,11.0,1.6,142500.0,Automatic,Kuala Lumpur,25800.0
+Mazda,Mazda 6,2013.0,11.0,2.5,127500.0,Automatic,Kuala Lumpur,42800.0
+Volkswagen,Volkswagen Beetle,2013.0,11.0,1.2,127500.0,Automatic,Kuala Lumpur,45800.0
+Volkswagen,Volkswagen Beetle,2013.0,11.0,1.2,127500.0,Automatic,Kuala Lumpur,44800.0
+Mercedes-Benz,Mercedes-Benz C200,2017.0,7.0,2.0,57500.0,Automatic,Selangor,133000.0
+Haval,Haval H2,2019.0,5.0,1.5,52500.0,Automatic,Selangor,45800.0
+Land,Land Rover Range Rover Sport,2017.0,7.0,5.0,42500.0,Automatic,Kuala Lumpur,499999.0
+Mercedes-Benz,Mercedes-Benz GLA200,2015.0,9.0,1.6,82500.0,Automatic,Kuala Lumpur,79800.0
+Lexus,Lexus RX200t,2017.0,7.0,2.0,67500.0,Automatic,Selangor,219999.0
+Ford,Ford MUSTANG,2021.0,3.0,2.3,37500.0,Automatic,Kuala Lumpur,278000.0
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,137500.0,Automatic,Selangor,155800.0
+Toyota,Toyota Camry,2017.0,7.0,2.5,87500.0,Automatic,Kuala Lumpur,79800.0
+Volkswagen,Volkswagen Tiguan,2020.0,4.0,1.4,67500.0,Automatic,Kuala Lumpur,85800.0
+Kia,Kia Cerato,2013.0,11.0,2.0,127500.0,Automatic,Kuala Lumpur,28800.0
+Mercedes-Benz,Mercedes-Benz A250,2014.0,10.0,2.0,107500.0,Automatic,Kuala Lumpur,83800.0
+Toyota,Toyota Granace,2021.0,3.0,2.8,12500.0,Automatic,Kuala Lumpur,308000.0
+Toyota,Toyota Noah,2022.0,2.0,2.0,7500.0,Automatic,Kuala Lumpur,178000.0
+Toyota,Toyota Granace,2021.0,3.0,2.8,7500.0,Automatic,Kuala Lumpur,308000.0
+Toyota,Toyota Noah,2022.0,2.0,2.0,2500.0,Automatic,Kuala Lumpur,188000.0
+Lexus,Lexus RX300,2021.0,3.0,2.0,17500.0,Automatic,Kuala Lumpur,298000.0
+Toyota,Toyota Noah,2022.0,2.0,2.0,2500.0,Automatic,Kuala Lumpur,178000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Kuala Lumpur,285000.0
+Perodua,Perodua Myvi,2014.0,10.0,1.3,77500.0,Manual,Kuala Lumpur,16800.0
+Mercedes-Benz,Mercedes-Benz A250,2013.0,11.0,2.0,87500.0,Automatic,Selangor,73888.0
+Mazda,Mazda 2,2015.0,9.0,1.5,107500.0,Automatic,Penang,41800.0
+Proton,Proton Perdana,2015.0,9.0,2.0,97500.0,Automatic,Penang,37800.0
+Volkswagen,Volkswagen Jetta,2013.0,11.0,1.4,122500.0,Automatic,Penang,22800.0
+MINI,MINI Clubman,2017.0,7.0,2.0,42500.0,Automatic,Selangor,188888.0
+Mazda,Mazda CX-8,2021.0,3.0,2.5,72500.0,Automatic,Kuala Lumpur,135800.0
+Mercedes-Benz,Mercedes-Benz C350 e,2016.0,8.0,2.0,97500.0,Automatic,Kuala Lumpur,99999.0
+Audi,Audi Q3,2016.0,8.0,1.4,77500.0,Automatic,Selangor,69588.0
+Mercedes-Benz,Mercedes-Benz A45 AMG,2015.0,9.0,2.0,82500.0,Automatic,Selangor,163800.0
+Renault,Renault Koleos,2016.0,8.0,2.5,62500.0,Automatic,Selangor,58888.0
+Proton,Proton Saga,2014.0,10.0,1.3,107500.0,Automatic,Selangor,15800.0
+Proton,Proton Saga,2019.0,5.0,1.3,72500.0,Automatic,Selangor,27800.0
+Honda,Honda City,2016.0,8.0,1.5,87500.0,Automatic,Selangor,45800.0
+Perodua,Perodua Myvi,2018.0,6.0,1.3,67500.0,Automatic,Selangor,37800.0
+Honda,Honda Accord,2013.0,11.0,2.0,132500.0,Automatic,Penang,44800.0
+Toyota,Toyota Vios,2013.0,11.0,1.5,117500.0,Automatic,Selangor,31999.0
+Land,Land Rover Range Rover Sport,2014.0,10.0,3.0,87500.0,Automatic,Selangor,199999.0
+Kia,Kia Sportage,2014.0,10.0,2.0,122500.0,Automatic,Selangor,37999.0
+Kia,Kia Optima K5,2013.0,11.0,2.0,97500.0,Automatic,Selangor,36999.0
+Hyundai,Hyundai Tucson,2014.0,10.0,2.0,92500.0,Automatic,Selangor,35999.0
+Volkswagen,Volkswagen Golf,2013.0,11.0,2.0,102500.0,Automatic,Selangor,85888.0
+BMW,BMW 320i,2015.0,9.0,2.0,82500.0,Automatic,Johor,79800.0
+Honda,Honda Civic,2019.0,5.0,1.8,72500.0,Automatic,Johor,89800.0
+Honda,Honda Civic,2016.0,8.0,1.5,67500.0,Automatic,Johor,86800.0
+Mercedes-Benz,Mercedes-Benz A200,2014.0,10.0,1.6,97500.0,Automatic,Johor,75800.0
+Proton,Proton Perdana,2017.0,7.0,2.4,72500.0,Automatic,Kuala Lumpur,44800.0
+Mitsubishi,Mitsubishi Triton,2020.0,4.0,2.4,92500.0,Automatic,Kuala Lumpur,91800.0
+Honda,Honda Accord,2016.0,8.0,2.0,82500.0,Automatic,Kuala Lumpur,56800.0
+Volkswagen,Volkswagen Passat,2017.0,7.0,1.8,57500.0,Automatic,Kuala Lumpur,53800.0
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,57500.0,Automatic,Kuala Lumpur,151800.0
+Honda,Honda City,2014.0,10.0,1.5,142500.0,Automatic,Kuala Lumpur,35800.0
+Peugeot,Peugeot 208,2014.0,10.0,1.6,97500.0,Automatic,Penang,19800.0
+BMW,BMW X1,2017.0,7.0,2.0,122500.0,Automatic,Penang,88800.0
+Mercedes-Benz,Mercedes-Benz GLC200,2017.0,7.0,2.0,87500.0,Automatic,Penang,159800.0
+Honda,Honda Jazz,2018.0,6.0,1.5,87500.0,Automatic,Penang,59800.0
+MINI,MINI Countryman,2017.0,7.0,2.0,87500.0,Automatic,Penang,136800.0
+Audi,Audi Q5,2014.0,10.0,2.0,87500.0,Automatic,Selangor,45800.0
+Toyota,Toyota Harrier,2015.0,9.0,2.0,82500.0,Automatic,Kuala Lumpur,94800.0
+Mitsubishi,Mitsubishi ASX,2014.0,10.0,2.0,92500.0,Automatic,Selangor,33999.0
+Mercedes-Benz,Mercedes-Benz E300,2015.0,9.0,2.1,132500.0,Automatic,Johor,65800.0
+Hyundai,Hyundai Sonata,2013.0,11.0,2.0,107500.0,Automatic,Selangor,27999.0
+Proton,Proton X70,2020.0,4.0,1.8,72500.0,Automatic,Selangor,72800.0
+Isuzu,Isuzu D-Max,2016.0,8.0,2.5,77500.0,Manual,Selangor,53800.0
+Toyota,Toyota Granace,2020.0,4.0,2.8,32500.0,Automatic,Kuala Lumpur,298000.0
+Audi,Audi Q7,2020.0,4.0,3.0,37500.0,Automatic,Kuala Lumpur,438000.0
+Mazda,Mazda 3,2016.0,8.0,2.0,107500.0,Automatic,Penang,49900.0
+Honda,Honda HR-V,2015.0,9.0,1.8,107500.0,Automatic,Penang,54800.0
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,107500.0,Automatic,Penang,101800.0
+Toyota,Toyota Vios,2014.0,10.0,1.5,92500.0,Automatic,Penang,43800.0
+MINI,MINI 2.0,2017.0,7.0,2.0,57500.0,Automatic,Penang,158800.0
+Honda,Honda City,2014.0,10.0,1.5,77500.0,Automatic,Penang,39800.0
+Mazda,Mazda CX-5,2016.0,8.0,2.0,132500.0,Automatic,Selangor,63999.0
+Toyota,Toyota Harrier,2014.0,10.0,2.0,82500.0,Automatic,Selangor,104999.0
+BMW,BMW 330e,2018.0,6.0,2.0,102500.0,Automatic,Penang,89800.0
+Honda,Honda Jazz,2017.0,7.0,1.5,107500.0,Automatic,Penang,56800.0
+Lexus,Lexus RX300,2018.0,6.0,2.0,107500.0,Automatic,Penang,218000.0
+Honda,Honda Jazz,2015.0,9.0,1.5,87500.0,Automatic,Selangor,49999.0
+Toyota,Toyota Vios,2014.0,10.0,1.5,92500.0,Automatic,Selangor,37999.0
+Nissan,Nissan X-Trail,2015.0,9.0,2.0,77500.0,Automatic,Selangor,44800.0
+Mercedes-Benz,Mercedes-Benz E250,2017.0,7.0,2.0,52500.0,Automatic,Penang,185000.0
+Toyota,Toyota Alphard,2014.0,10.0,2.4,142500.0,Automatic,Penang,109800.0
+Honda,Honda Civic,2013.0,11.0,2.0,97500.0,Automatic,Penang,39800.0
+BMW,BMW X5,2015.0,9.0,3.0,87500.0,Automatic,Johor,125800.0
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,72500.0,Automatic,Kuala Lumpur,62800.0
+BMW,BMW 320i,2014.0,10.0,2.0,122500.0,Automatic,Penang,64800.0
+Mazda,Mazda CX-3,2016.0,8.0,2.0,42500.0,Automatic,Johor,59999.0
+BMW,BMW 330e,2017.0,7.0,2.0,67500.0,Automatic,Johor,79999.0
+Nissan,Nissan Navara,2012.0,12.0,2.5,107500.0,Automatic,Kuala Lumpur,33800.0
+BMW,BMW X6,2017.0,7.0,3.0,117500.0,Automatic,Kuala Lumpur,178000.0
+BMW,BMW 530e,2019.0,5.0,2.0,42500.0,Automatic,Johor,162000.0
+Mitsubishi,Mitsubishi Triton,2016.0,8.0,2.4,72500.0,Automatic,Kuala Lumpur,65800.0
+BMW,BMW 328i,2015.0,9.0,2.0,122500.0,Automatic,Kuala Lumpur,79800.0
+Honda,Honda City,2018.0,6.0,1.5,112500.0,Automatic,Kuala Lumpur,58800.0
+Mitsubishi,Mitsubishi Triton,2018.0,6.0,2.4,107500.0,Automatic,Penang,77000.0
+Honda,Honda City,2019.0,5.0,1.5,52500.0,Automatic,Kuala Lumpur,59800.0
+Porsche,Porsche Cayenne,2019.0,5.0,2.9,12500.0,Automatic,Kuala Lumpur,638800.0
+Honda,Honda City,2014.0,10.0,1.5,97500.0,Automatic,Selangor,39800.0
+Mazda,Mazda CX-5,2014.0,10.0,2.0,92500.0,Automatic,Selangor,47800.0
+Mazda,Mazda 6,2013.0,11.0,2.0,92500.0,Automatic,Melaka,48800.0
+Porsche,Porsche Macan,2015.0,9.0,3.0,92500.0,Automatic,Selangor,189900.0
+Mercedes-Benz,Mercedes-Benz C180,2016.0,8.0,1.6,47500.0,Automatic,Penang,105000.0
+Toyota,Toyota Harrier,2015.0,9.0,2.0,66000.0,Automatic,Selangor,100000.0
+Lexus,Lexus ES250,2014.0,10.0,2.5,82500.0,Automatic,Selangor,85800.0
+Nissan,Nissan Navara,2015.0,9.0,2.5,72500.0,Manual,Selangor,45800.0
+Nissan,Nissan Navara,2018.0,6.0,2.5,67500.0,Manual,Selangor,54800.0
+Toyota,Toyota Vellfire,2014.0,10.0,3.5,77500.0,Automatic,Penang,112000.0
+Lexus,Lexus RX350,2013.0,11.0,3.5,132500.0,Automatic,Selangor,79900.0
+Mazda,Mazda CX-5,2014.0,10.0,2.0,147500.0,Automatic,Selangor,39900.0
+Nissan,Nissan Serena,2019.0,5.0,2.0,112500.0,Automatic,Kuala Lumpur,90800.0
+Audi,Audi A3,2015.0,9.0,1.4,57500.0,Automatic,Johor,55999.0
+Toyota,Toyota Alphard,2020.0,4.0,2.5,67500.0,Automatic,Kuala Lumpur,235000.0
+Mazda,Mazda 6,2015.0,9.0,2.5,102500.0,Automatic,Kuala Lumpur,75800.0
+Mazda,Mazda 6,2017.0,7.0,2.5,62500.0,Automatic,Johor,89999.0
+Toyota,Toyota Sienta,2016.0,8.0,1.5,72500.0,Automatic,Selangor,53800.0
+Honda,Honda City,2013.0,11.0,1.5,92500.0,Automatic,Selangor,25999.0
+Audi,Audi A3,2014.0,10.0,1.4,147500.0,Automatic,Selangor,43800.0
+Land,Land Rover,2015.0,9.0,5.0,97500.0,Automatic,Kuala Lumpur,268686.0
+Ford,Ford Ranger,2014.0,10.0,2.2,102500.0,Manual,Selangor,42800.0
+Ford,Ford Ranger,2015.0,9.0,2.2,87500.0,Manual,Selangor,49800.0
+Peugeot,Peugeot 3008,2015.0,9.0,1.6,72500.0,Automatic,Selangor,26800.0
+Toyota,Toyota Harrier,2015.0,9.0,2.0,77500.0,Automatic,Selangor,91888.0
+Nissan,Nissan Navara,2016.0,8.0,2.5,87500.0,Manual,Selangor,46800.0
+Honda,Honda Accord,2014.0,10.0,2.0,112500.0,Automatic,Penang,53800.0
+Mercedes-Benz,Mercedes-Benz E200,2014.0,10.0,2.0,82500.0,Automatic,Penang,86800.0
+Audi,Audi A6,2013.0,11.0,2.0,132500.0,Automatic,Selangor,41888.0
+BMW,BMW 320i,2013.0,11.0,2.0,92500.0,Automatic,Selangor,50888.0
+Mercedes-Benz,Mercedes-Benz GLC43,2018.0,6.0,3.0,97500.0,Automatic,Selangor,187999.0
+Nissan,Nissan Serena,2015.0,9.0,2.0,107500.0,Automatic,Selangor,56800.0
+Honda,Honda HR-V,2016.0,8.0,1.8,82500.0,Automatic,Kuala Lumpur,46800.0
+Mercedes-Benz,Mercedes-Benz A200,2018.0,6.0,1.3,97500.0,Automatic,Selangor,136800.0
+Audi,Audi A7,2018.0,6.0,3.0,42500.0,Automatic,Perak,329800.0
+Toyota,Toyota Vellfire,2013.0,11.0,3.5,97500.0,Automatic,Selangor,86888.0
+Kia,Kia Sportage,2018.0,6.0,2.0,47500.0,Automatic,Penang,68800.0
+Perodua,Perodua AXIA,2017.0,7.0,1.0,92500.0,Automatic,Penang,32800.0
+Honda,Honda City,2019.0,5.0,1.5,77500.0,Automatic,Penang,62800.0
+Perodua,Perodua Myvi,2020.0,4.0,1.5,72500.0,Automatic,Penang,48800.0
+BMW,BMW X1,2016.0,8.0,2.0,87500.0,Automatic,Penang,82800.0
+Lexus,Lexus RX300,2020.0,4.0,2.0,12500.0,Automatic,Kuala Lumpur,288000.0
+Toyota,Toyota Alphard,2019.0,5.0,2.5,22500.0,Automatic,Selangor,248888.0
+Porsche,Porsche Cayenne,2019.0,5.0,2.9,12500.0,Automatic,Kuala Lumpur,638800.0
+Lexus,Lexus RX300,2020.0,4.0,2.0,32500.0,Automatic,Selangor,289000.0
+Toyota,Toyota Rush,2019.0,5.0,1.5,117500.0,Automatic,Kuala Lumpur,61800.0
+Honda,Honda Civic,2017.0,7.0,1.8,112500.0,Automatic,Kuala Lumpur,70800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.5,72500.0,Automatic,Selangor,98800.0
+Toyota,Toyota Noah,2018.0,6.0,2.0,32500.0,Automatic,Selangor,141800.0
+Toyota,Toyota Hilux,2016.0,8.0,2.5,82500.0,Manual,Kuala Lumpur,55800.0
+Volkswagen,Volkswagen Tiguan,2021.0,3.0,1.4,47500.0,Automatic,Kuala Lumpur,116800.0
+Proton,Proton Iriz,2020.0,4.0,1.6,42500.0,Automatic,Kuala Lumpur,33800.0
+Perodua,Perodua AXIA,2020.0,4.0,1.0,72500.0,Automatic,Kuala Lumpur,26800.0
+Toyota,Toyota Fortuner,2017.0,7.0,2.7,77500.0,Automatic,Selangor,115888.0
+Nissan,Nissan Serena,2015.0,9.0,2.0,77500.0,Automatic,Kuala Lumpur,51800.0
+Toyota,Toyota Vellfire,2013.0,11.0,3.5,122500.0,Automatic,Kuala Lumpur,79800.0
+Land,Land Rover Range Rover Sport,2019.0,5.0,3.0,32500.0,Automatic,Kuala Lumpur,355800.0
+Isuzu,Isuzu D-Max,2013.0,11.0,2.5,112500.0,Automatic,Penang,49800.0
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,57500.0,Automatic,Penang,59800.0
+Honda,Honda Accord,2016.0,8.0,2.0,82500.0,Automatic,Johor,79800.0
+Nissan,Nissan Teana,2014.0,10.0,2.0,92500.0,Automatic,Penang,46800.0
+Mercedes-Benz,Mercedes-Benz C200,2013.0,11.0,1.8,122500.0,Automatic,Penang,53800.0
+Mercedes-Benz,Mercedes-Benz C200,2018.0,6.0,1.5,92500.0,Automatic,Johor,151000.0
+Toyota,Toyota Harrier,2017.0,7.0,2.0,42500.0,Automatic,Selangor,159888.0
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,72500.0,Automatic,Penang,169800.0
+BMW,BMW 740Le,2019.0,5.0,3.0,32500.0,Automatic,Selangor,310000.0
+Honda,Honda HR-V,2015.0,9.0,1.8,107500.0,Automatic,Penang,52800.0
+Land,Land Rover Range Rover Evoque,2013.0,11.0,2.0,107500.0,Automatic,Penang,78800.0
+Mercedes-Benz,Mercedes-Benz GLE43,2019.0,5.0,3.0,12500.0,Automatic,Kuala Lumpur,415000.0
+BMW,BMW X4,2016.0,8.0,2.0,92500.0,Automatic,Selangor,119888.0
+Perodua,Perodua Alza,2019.0,5.0,1.5,92500.0,Automatic,Penang,49800.0
+Perodua,Perodua Myvi,2016.0,8.0,1.5,62500.0,Automatic,Penang,34900.0
+Honda,Honda Accord,2016.0,8.0,2.0,77500.0,Automatic,Penang,75000.0
+Ford,Ford MUSTANG,2016.0,8.0,2.3,72500.0,Automatic,Selangor,169999.0
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,57500.0,Automatic,Johor,115999.0
+Suzuki,Suzuki Grand Vitara,2012.0,12.0,2.0,122500.0,Automatic,Kuala Lumpur,20800.0
+Toyota,Toyota Sienta,2017.0,7.0,1.5,77500.0,Automatic,Penang,63800.0
+Lexus,Lexus CT200h,2013.0,11.0,1.8,137500.0,Automatic,Kuala Lumpur,45800.0
+Perodua,Perodua Myvi,2018.0,6.0,1.5,82500.0,Automatic,Penang,44800.0
+Lexus,Lexus NX200t,2016.0,8.0,2.0,122500.0,Automatic,Penang,148800.0
+Kia,Kia Rio,2013.0,11.0,1.4,92500.0,Automatic,Penang,29800.0
+Honda,Honda HR-V,2015.0,9.0,1.8,132500.0,Automatic,Penang,61800.0
+BMW,BMW 330i,2021.0,3.0,2.0,92500.0,Automatic,Selangor,210000.0
+BMW,BMW M135i,2022.0,2.0,2.0,12500.0,Automatic,Selangor,320000.0
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.4,72500.0,Automatic,Selangor,72999.0
+Lexus,Lexus RX350,2017.0,7.0,3.5,67500.0,Automatic,Selangor,238888.0
+Volvo,Volvo XC60,2015.0,9.0,2.0,92500.0,Automatic,Selangor,76888.0
+Mazda,Mazda CX-5,2018.0,6.0,2.0,102500.0,Automatic,Selangor,96800.0
+BMW,BMW X3,2019.0,5.0,2.0,72500.0,Automatic,Kuala Lumpur,168500.0
+Honda,Honda City,2013.0,11.0,1.5,97500.0,Automatic,Selangor,27999.0
+Perodua,Perodua Myvi,2020.0,4.0,1.5,67500.0,Automatic,Kuala Lumpur,39800.0
+BMW,BMW 318i,2018.0,6.0,1.5,72500.0,Automatic,Kuala Lumpur,83800.0
+Peugeot,Peugeot 2008,2014.0,10.0,1.6,122500.0,Automatic,Kuala Lumpur,20800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.2,62500.0,Automatic,Kuala Lumpur,80800.0
+Mercedes-Benz,Mercedes-Benz E250,2015.0,9.0,2.0,87500.0,Automatic,Kuala Lumpur,97800.0
+Mercedes-Benz,Mercedes-Benz C200,2018.0,6.0,2.0,132500.0,Automatic,Kuala Lumpur,133800.0
+Perodua,Perodua AXIA,2014.0,10.0,1.0,57500.0,Automatic,Selangor,24800.0
+Proton,Proton Saga,2013.0,11.0,1.3,97500.0,Automatic,Selangor,14800.0
+Proton,Proton Inspira,2014.0,10.0,2.0,92500.0,Automatic,Kuala Lumpur,26800.0
+Honda,Honda CR-V,2015.0,9.0,2.0,102500.0,Automatic,Selangor,60800.0
+Toyota,Toyota Vellfire,2018.0,6.0,3.5,87500.0,Automatic,Kuala Lumpur,198500.0
+Hyundai,Hyundai Sonata,2014.0,10.0,2.0,122500.0,Automatic,Kuala Lumpur,29800.0
+Mercedes-Benz,Mercedes-Benz E300,2015.0,9.0,2.1,87500.0,Automatic,Selangor,59999.0
+Perodua,Perodua Alza,2015.0,9.0,1.5,87500.0,Automatic,Selangor,37999.0
+BMW,BMW 528i,2014.0,10.0,2.0,87500.0,Automatic,Johor,85999.0
+Kia,Kia Cerato,2018.0,6.0,1.6,57500.0,Automatic,Johor,48999.0
+Honda,Honda CR-V,2014.0,10.0,2.4,82500.0,Automatic,Johor,47999.0
+Honda,Honda CR-V,2015.0,9.0,2.4,82500.0,Automatic,Johor,57999.0
+BMW,BMW 330e,2017.0,7.0,2.0,62500.0,Automatic,Johor,73999.0
+Volkswagen,Volkswagen Passat,2015.0,9.0,1.8,87500.0,Automatic,Johor,32999.0
+Hyundai,Hyundai Tucson,2015.0,9.0,2.0,87500.0,Automatic,Johor,35999.0
+Subaru,Subaru Forester,2016.0,8.0,2.0,87500.0,Automatic,Johor,45999.0
+Mercedes-Benz,Mercedes-Benz A250,2015.0,9.0,2.0,12500.0,Automatic,Selangor,109900.0
+Proton,Proton X70,2019.0,5.0,1.8,52500.0,Automatic,Kuala Lumpur,61800.0
+Isuzu,Isuzu D-Max,2017.0,7.0,2.5,92500.0,Manual,Kuala Lumpur,49800.0
+Kia,Kia Sportage,2016.0,8.0,2.0,62500.0,Automatic,Kuala Lumpur,44800.0
+BMW,BMW 320i,2015.0,9.0,2.0,122500.0,Automatic,Selangor,85888.0
+Mercedes-Benz,Mercedes-Benz S500L,2013.0,11.0,4.7,112500.0,Automatic,Selangor,199900.0
+Mercedes-Benz,Mercedes-Benz S400L,2014.0,10.0,3.5,117500.0,Automatic,Johor,108800.0
+Mercedes-Benz,Mercedes-Benz E300,2015.0,9.0,2.1,92500.0,Automatic,Johor,63999.0
+Toyota,Toyota Innova,2018.0,6.0,2.0,92500.0,Automatic,Johor,79999.0
+Volkswagen,Volkswagen Beetle,2018.0,6.0,1.2,42500.0,Automatic,Perak,92800.0
+Honda,Honda HR-V,2015.0,9.0,1.8,132500.0,Automatic,Kuala Lumpur,45800.0
+BMW,BMW X3,2018.0,6.0,2.0,48000.0,Automatic,Kuala Lumpur,165000.0
+Isuzu,Isuzu D-Max,2019.0,5.0,2.5,52500.0,Manual,Selangor,53800.0
+Mazda,Mazda CX-3,2017.0,7.0,2.0,82500.0,Automatic,Selangor,69800.0
+Honda,Honda City,2017.0,7.0,1.5,92500.0,Automatic,Selangor,45999.0
+Mazda,Mazda 3,2016.0,8.0,2.0,92500.0,Automatic,Selangor,45999.0
+MINI,MINI 3 Door,2019.0,5.0,2.0,52500.0,Automatic,Johor,149999.0
+Mazda,Mazda CX-5,2019.0,5.0,2.2,62500.0,Automatic,Kuala Lumpur,87800.0
+Perodua,Perodua Alza,2013.0,11.0,1.5,117500.0,Automatic,Selangor,26800.0
+Honda,Honda CR-V,2017.0,7.0,2.0,137500.0,Automatic,Selangor,68800.0
+Proton,Proton X70,2019.0,5.0,1.8,52500.0,Automatic,Penang,69800.0
+Volkswagen,Volkswagen Jetta,2017.0,7.0,1.4,67500.0,Automatic,Selangor,55999.0
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,72500.0,Automatic,Selangor,157999.0
+Mercedes-Benz,Mercedes-Benz E250,2016.0,8.0,2.0,92500.0,Automatic,Penang,123000.0
+Toyota,Toyota Vellfire,2017.0,7.0,3.5,77500.0,Automatic,Penang,198000.0
+Mercedes-Benz,Mercedes-Benz CLA250,2015.0,9.0,2.0,107500.0,Automatic,Penang,122000.0
+Isuzu,Isuzu D-Max,2016.0,8.0,2.5,87500.0,Manual,Selangor,41800.0
+Volkswagen,Volkswagen Golf,2015.0,9.0,1.4,87500.0,Automatic,Selangor,60888.0
+Kia,Kia Cerato,2015.0,9.0,1.6,97500.0,Automatic,Johor,35999.0
+Ford,Ford Ranger,2015.0,9.0,2.2,117500.0,Automatic,Penang,50800.0
+Ford,Ford Ranger,2015.0,9.0,2.2,127500.0,Manual,Penang,56800.0
+Mazda,Mazda BT-50,2014.0,10.0,2.5,142500.0,Manual,Selangor,21900.0
+Nissan,Nissan Navara,2016.0,8.0,2.5,82500.0,Automatic,Selangor,66999.0
+Nissan,Nissan Serena,2017.0,7.0,2.0,82500.0,Automatic,Selangor,63999.0
+Mazda,Mazda CX-5,2015.0,9.0,2.5,77500.0,Automatic,Selangor,55800.0
+Mercedes-Benz,Mercedes-Benz E300,2019.0,5.0,2.0,42500.0,Automatic,Kuala Lumpur,249000.0
+Mercedes-Benz,Mercedes-Benz S400L,2015.0,9.0,3.0,97500.0,Automatic,Johor,129800.0
+Mercedes-Benz,Mercedes-Benz S400L,2015.0,9.0,3.5,97500.0,Automatic,Johor,129999.0
+BMW,BMW 520i,2016.0,8.0,2.0,87500.0,Automatic,Johor,109800.0
+Honda,Honda Civic,2013.0,11.0,2.0,102500.0,Automatic,Kuala Lumpur,36800.0
+Mazda,Mazda Biante,2014.0,10.0,2.0,92500.0,Automatic,Selangor,49999.0
+Audi,Audi A5,2014.0,10.0,2.0,107500.0,Automatic,Selangor,79888.0
+Toyota,Toyota Corolla Altis,2016.0,8.0,1.8,82500.0,Automatic,Kedah,70800.0
+Honda,Honda HR-V,2017.0,7.0,1.8,77500.0,Automatic,Kedah,69800.0
+Kia,Kia Rio,2013.0,11.0,1.4,102500.0,Automatic,Selangor,21999.0
+Perodua,Perodua AXIA,2017.0,7.0,1.0,77500.0,Automatic,Selangor,31999.0
+Honda,Honda CR-V,2017.0,7.0,1.5,82500.0,Automatic,Selangor,95800.0
+Honda,Honda City,2018.0,6.0,1.5,62500.0,Automatic,Kuala Lumpur,59800.0
+Honda,Honda HR-V,2017.0,7.0,1.8,82500.0,Automatic,Penang,59500.0
+Honda,Honda CR-V,2012.0,12.0,2.0,117500.0,Automatic,Selangor,33800.0
+Mazda,Mazda CX-3,2016.0,8.0,2.0,82500.0,Automatic,Johor,63999.0
+Subaru,Subaru XV,2019.0,5.0,2.0,52500.0,Automatic,Johor,75999.0
+BMW,BMW 318i,2016.0,8.0,1.5,57500.0,Automatic,Johor,67999.0
+Subaru,Subaru XV,2018.0,6.0,2.0,62500.0,Automatic,Johor,65999.0
+Ford,Ford Ranger,2013.0,11.0,2.2,132500.0,Manual,Kuala Lumpur,34800.0
+Peugeot,Peugeot 208,2015.0,9.0,1.6,82500.0,Automatic,Selangor,18999.0
+Toyota,Toyota Vellfire,2017.0,7.0,2.5,87500.0,Automatic,Selangor,169900.0
+Toyota,Toyota Corolla Altis,2017.0,7.0,1.8,107500.0,Automatic,Kuala Lumpur,65800.0
+Inokom,Inokom Elantra,2014.0,10.0,1.6,147500.0,Automatic,Kuala Lumpur,22800.0
+Honda,Honda Accord,2015.0,9.0,2.4,92500.0,Automatic,Kuala Lumpur,48800.0
+Honda,Honda Accord,2017.0,7.0,2.0,92500.0,Automatic,Selangor,79800.0
+Nissan,Nissan Navara,2019.0,5.0,2.5,72500.0,Automatic,Kuala Lumpur,66800.0
+Kia,Kia Cerato,2014.0,10.0,1.6,92500.0,Automatic,Selangor,26999.0
+Mitsubishi,Mitsubishi ASX,2016.0,8.0,2.0,72500.0,Automatic,Selangor,45999.0
+MINI,MINI 3 Door,2015.0,9.0,2.0,62500.0,Automatic,Selangor,98888.0
+Honda,Honda HR-V,2015.0,9.0,1.8,82500.0,Automatic,Selangor,62888.0
+Ford,Ford MUSTANG,2022.0,2.0,2.3,17500.0,Automatic,Kuala Lumpur,298000.0
+Peugeot,Peugeot 508,2015.0,9.0,1.6,77500.0,Automatic,Johor,27999.0
+Lexus,Lexus RX300,2020.0,4.0,2.0,32500.0,Automatic,Kuala Lumpur,325000.0
+Toyota,Toyota Alphard,2022.0,2.0,3.5,7500.0,Automatic,Kuala Lumpur,490000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,17500.0,Automatic,Kuala Lumpur,298000.0
+Subaru,Subaru XV,2014.0,10.0,2.0,87500.0,Automatic,Kuala Lumpur,33800.0
+Kia,Kia Cerato,2014.0,10.0,1.6,112500.0,Automatic,Kuala Lumpur,29800.0
+Honda,Honda Jazz,2018.0,6.0,1.5,62500.0,Automatic,Selangor,56800.0
+Mazda,Mazda CX-5,2016.0,8.0,2.0,87500.0,Automatic,Selangor,63800.0
+Kia,Kia Carnival,2017.0,7.0,2.2,92500.0,Automatic,Penang,99800.0
+Toyota,Toyota Innova,2013.0,11.0,2.0,132500.0,Automatic,Kuala Lumpur,33800.0
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,22500.0,Automatic,Selangor,121800.0
+Lexus,Lexus ES250,2015.0,9.0,2.5,47500.0,Automatic,Selangor,96800.0
+Toyota,Toyota Harrier,2017.0,7.0,2.0,72500.0,Automatic,Johor,139800.0
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,82500.0,Automatic,Johor,160999.0
+Honda,Honda City,2018.0,6.0,1.5,57500.0,Automatic,Johor,51999.0
+Hyundai,Hyundai Tucson,2015.0,9.0,2.0,67500.0,Automatic,Johor,59999.0
+Honda,Honda Accord,2020.0,4.0,1.5,87500.0,Automatic,Johor,139999.0
+Perodua,Perodua Aruz,2021.0,3.0,1.5,72500.0,Automatic,Johor,59999.0
+Nissan,Nissan Navara,2016.0,8.0,2.5,57500.0,Automatic,Johor,67999.0
+Honda,Honda BR-V,2017.0,7.0,1.5,57500.0,Automatic,Johor,49999.0
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,92500.0,Automatic,Selangor,49999.0
+Toyota,Toyota Vellfire,2014.0,10.0,2.4,77500.0,Automatic,Selangor,119999.0
+BMW,BMW 520i,2012.0,12.0,2.0,127500.0,Automatic,Penang,56900.0
+Rover,Rover Range,2013.0,11.0,2.0,107500.0,Automatic,Penang,99900.0
+Porsche,Porsche Cayenne,2016.0,8.0,3.6,97500.0,Automatic,Kuala Lumpur,198500.0
+Land,Land Rover Range Rover Sport,2017.0,7.0,5.0,92500.0,Automatic,Kuala Lumpur,268500.0
+Lexus,Lexus RX450h,2017.0,7.0,3.5,52500.0,Automatic,Selangor,248800.0
+Nissan,Nissan Almera,2017.0,7.0,1.5,67500.0,Automatic,Johor,34999.0
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,67500.0,Automatic,Johor,55999.0
+Mazda,Mazda CX-5,2015.0,9.0,2.0,62500.0,Automatic,Johor,51999.0
+Toyota,Toyota Alphard,2018.0,6.0,3.5,97500.0,Automatic,Kuala Lumpur,198500.0
+Honda,Honda CR-V,2015.0,9.0,2.4,102500.0,Automatic,Selangor,65800.0
+Toyota,Toyota Vellfire,2014.0,10.0,2.4,42500.0,Automatic,Selangor,106800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.0,52500.0,Automatic,Selangor,115888.0
+Honda,Honda Civic,2018.0,6.0,1.5,92500.0,Automatic,Johor,99990.0
+Mercedes-Benz,Mercedes-Benz C200,2015.0,9.0,2.0,97500.0,Automatic,Johor,119000.0
+Honda,Honda Civic,2018.0,6.0,1.5,77500.0,Automatic,Penang,91800.0
+Honda,Honda Jazz,2013.0,11.0,1.5,72500.0,Automatic,Selangor,34800.0
+Perodua,Perodua Myvi,2018.0,6.0,1.5,57500.0,Automatic,Johor,46800.0
+Honda,Honda Odyssey,2014.0,10.0,2.4,92500.0,Automatic,Selangor,85800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.5,62500.0,Automatic,Selangor,98800.0
+Toyota,Toyota Camry,2016.0,8.0,2.5,57500.0,Automatic,Johor,72999.0
+Volkswagen,Volkswagen Passat,2017.0,7.0,1.8,67500.0,Automatic,Johor,59999.0
+Lexus,Lexus NX300,2019.0,5.0,2.0,12500.0,Automatic,Kuala Lumpur,209000.0
+Honda,Honda CR-V,2019.0,5.0,1.5,87500.0,Automatic,Selangor,106800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.0,97500.0,Automatic,Selangor,96800.0
+Volkswagen,Volkswagen Beetle,2018.0,6.0,1.2,77500.0,Automatic,Johor,99800.0
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,92500.0,Automatic,Johor,59888.0
+Lexus,Lexus LX570,2016.0,8.0,5.7,62500.0,Automatic,Kuala Lumpur,388800.0
+Volkswagen,Volkswagen Golf,2012.0,12.0,2.0,127500.0,Automatic,Penang,55800.0
+Nissan,Nissan Teana,2015.0,9.0,2.0,92500.0,Automatic,Selangor,45999.0
+Toyota,Toyota Vios,2013.0,11.0,1.5,92500.0,Automatic,Selangor,37999.0
+Perodua,Perodua AXIA,2017.0,7.0,1.0,72500.0,Automatic,Selangor,26999.0
+BMW,BMW 118i,2017.0,7.0,1.5,77500.0,Automatic,Selangor,69999.0
+Honda,Honda BR-V,2018.0,6.0,1.5,97500.0,Automatic,Kuala Lumpur,53800.0
+Honda,Honda CR-V,2016.0,8.0,2.4,82500.0,Automatic,Selangor,65800.0
+Mazda,Mazda CX-5,2015.0,9.0,2.0,97500.0,Automatic,Selangor,55800.0
+Honda,Honda Jazz,2016.0,8.0,1.5,72500.0,Automatic,Selangor,46999.0
+Volkswagen,Volkswagen Golf,2014.0,10.0,2.0,132500.0,Automatic,Perak,95800.0
+Perodua,Perodua Alza,2016.0,8.0,1.5,92500.0,Manual,Kuala Lumpur,25800.0
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,107500.0,Automatic,Penang,63800.0
+Nissan,Nissan X-Trail,2017.0,7.0,2.0,82500.0,Automatic,Kuala Lumpur,47800.0
+Toyota,Toyota Corolla Altis,2014.0,10.0,1.8,102500.0,Automatic,Selangor,48800.0
+Lexus,Lexus NX300,2020.0,4.0,2.0,42500.0,Automatic,Kuala Lumpur,223000.0
+Mitsubishi,Mitsubishi Outlander,2020.0,4.0,2.4,57500.0,Automatic,Johor,99999.0
+Nissan,Nissan Grand Livina,2015.0,9.0,1.6,77500.0,Automatic,Johor,32999.0
+Proton,Proton X70,2019.0,5.0,1.8,97500.0,Automatic,Johor,59999.0
+Inokom,Inokom Elantra,2014.0,10.0,1.6,87500.0,Automatic,Kuala Lumpur,22800.0
+Honda,Honda CR-V,2016.0,8.0,2.4,102500.0,Automatic,Selangor,65800.0
+Perodua,Perodua Myvi,2013.0,11.0,1.5,122500.0,Automatic,Selangor,27300.0
+BMW,BMW 220i,2015.0,9.0,2.0,62500.0,Automatic,Selangor,63800.0
+Peugeot,Peugeot 2008,2019.0,5.0,1.2,62500.0,Automatic,Kuala Lumpur,43999.0
+Kia,Kia Sorento,2017.0,7.0,2.4,52500.0,Automatic,Johor,69999.0
+Toyota,Toyota Hilux,2017.0,7.0,2.8,92500.0,Automatic,Selangor,89800.0
+Mercedes-Benz,Mercedes-Benz A250,2018.0,6.0,2.0,72500.0,Automatic,Selangor,169999.0
+Porsche,Porsche 718,2021.0,3.0,2.0,2500.0,Automatic,Kuala Lumpur,488000.0
+BMW,BMW X1,2018.0,6.0,2.0,67500.0,Automatic,Selangor,89800.0
+Perodua,Perodua Bezza,2018.0,6.0,1.3,57500.0,Automatic,Kuala Lumpur,32800.0
+Porsche,Porsche Macan,2019.0,5.0,2.0,22500.0,Automatic,Kuala Lumpur,279000.0
+Toyota,Toyota Land Cruiser Prado,2014.0,10.0,2.7,92500.0,Automatic,Selangor,149888.0
+Subaru,Subaru Forester,2017.0,7.0,2.0,72500.0,Automatic,Johor,49999.0
+Isuzu,Isuzu D-Max,2018.0,6.0,2.5,57500.0,Manual,Selangor,59800.0
+Mercedes-Benz,Mercedes-Benz GLA250,2015.0,9.0,2.0,77500.0,Automatic,Kuala Lumpur,99888.0
+Mercedes-Benz,Mercedes-Benz GLC300,2019.0,5.0,2.0,32500.0,Automatic,Selangor,269900.0
+Volkswagen,Volkswagen Polo,2015.0,9.0,1.6,27500.0,Automatic,Selangor,32800.0
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,82500.0,Automatic,Johor,33888.0
+Audi,Audi A3,2015.0,9.0,1.4,57500.0,Automatic,Johor,54999.0
+Volvo,Volvo V40,2014.0,10.0,2.0,67500.0,Automatic,Johor,45999.0
+Honda,Honda HR-V,2016.0,8.0,1.8,82500.0,Automatic,Selangor,59999.0
+Toyota,Toyota Vellfire,2015.0,9.0,2.4,112500.0,Automatic,Selangor,109999.0
+Porsche,Porsche 718,2018.0,6.0,2.0,37500.0,Automatic,Selangor,398000.0
+Perodua,Perodua AXIA,2017.0,7.0,1.0,62500.0,Automatic,Selangor,28999.0
+Mazda,Mazda CX-5,2014.0,10.0,2.0,82500.0,Automatic,Kuala Lumpur,43800.0
+Kia,Kia Sportage,2017.0,7.0,2.0,72500.0,Automatic,Kuala Lumpur,57800.0
+BMW,BMW 730Li,2014.0,10.0,3.0,97500.0,Automatic,Kuala Lumpur,128500.0
+Honda,Honda City,2018.0,6.0,1.5,72500.0,Automatic,Selangor,61800.0
+Honda,Honda Jazz,2015.0,9.0,1.5,97500.0,Automatic,Selangor,47800.0
+Lexus,Lexus LS500,2018.0,6.0,3.4,47500.0,Automatic,Kuala Lumpur,478800.0
+Lexus,Lexus RX200t,2016.0,8.0,2.0,77500.0,Automatic,Kuala Lumpur,198800.0
+Mercedes-Benz,Mercedes-Benz E250,2015.0,9.0,2.0,87500.0,Automatic,Selangor,137999.0
+Mercedes-Benz,Mercedes-Benz A250,2018.0,6.0,2.0,72500.0,Automatic,Selangor,169999.0
+Mazda,Mazda 2,2017.0,7.0,1.5,82500.0,Automatic,Selangor,49999.0
+Honda,Honda City,2018.0,6.0,1.5,47500.0,Automatic,Selangor,49999.0
+Toyota,Toyota Vios,2014.0,10.0,1.5,72500.0,Automatic,Selangor,39999.0
+Honda,Honda City,2016.0,8.0,1.5,62500.0,Automatic,Selangor,47999.0
+Toyota,Toyota Vios,2015.0,9.0,1.5,82500.0,Automatic,Selangor,46999.0
+Lexus,Lexus RX300,2021.0,3.0,2.0,27500.0,Automatic,Selangor,348000.0
+Toyota,Toyota Land Cruiser,2022.0,2.0,3.3,12500.0,Automatic,Selangor,555000.0
+Honda,Honda City,2017.0,7.0,1.5,62500.0,Automatic,Johor,62800.0
+Subaru,Subaru XV,2017.0,7.0,2.0,77500.0,Automatic,Kuala Lumpur,45800.0
+MINI,MINI Countryman,2018.0,6.0,2.0,27500.0,Automatic,Selangor,159888.0
+Land,Land Rover,2022.0,2.0,3.0,2500.0,Automatic,Kuala Lumpur,1130000.0
+Perodua,Perodua Myvi,2013.0,11.0,1.3,77500.0,Automatic,Penang,23800.0
+Subaru,Subaru XV,2017.0,7.0,2.0,92500.0,Automatic,Johor,56800.0
+Hyundai,Hyundai Elantra,2015.0,9.0,1.6,92500.0,Automatic,Selangor,26999.0
+Nissan,Nissan X-Trail,2018.0,6.0,2.0,52500.0,Automatic,Selangor,59999.0
+Toyota,Toyota Harrier,2020.0,4.0,2.0,47500.0,Automatic,Kuala Lumpur,189000.0
+Honda,Honda CR-V,2016.0,8.0,2.0,97500.0,Automatic,Selangor,63800.0
+Mercedes-Benz,Mercedes-Benz C250,2016.0,8.0,2.0,62500.0,Automatic,Penang,149000.0
+Hyundai,Hyundai Ioniq,2017.0,7.0,1.6,62500.0,Automatic,Johor,45999.0
+Ford,Ford MUSTANG,2017.0,7.0,2.3,52500.0,Automatic,Penang,199000.0
+BMW,BMW 520i,2013.0,11.0,2.0,92500.0,Automatic,Penang,68000.0
+Perodua,Perodua Myvi,2020.0,4.0,1.5,92500.0,Automatic,Selangor,45800.0
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,82500.0,Automatic,Kuala Lumpur,108500.0
+Honda,Honda Accord,2013.0,11.0,2.0,97500.0,Automatic,Selangor,48800.0
+Land,Land Rover,2019.0,5.0,3.0,22500.0,Automatic,Kuala Lumpur,529686.0
+BMW,BMW 520i,2016.0,8.0,2.0,72500.0,Automatic,Johor,109999.0
+Land,Land Rover Range Rover Evoque,2016.0,8.0,2.0,82500.0,Automatic,Selangor,109999.0
+Toyota,Toyota Harrier,2015.0,9.0,2.0,77500.0,Automatic,Selangor,129888.0
+Honda,Honda Civic,2020.0,4.0,1.5,42500.0,Automatic,Selangor,111999.0
+Nissan,Nissan Almera,2013.0,11.0,1.5,117500.0,Automatic,Penang,22000.0
+Perodua,Perodua Alza,2015.0,9.0,1.5,162500.0,Automatic,Penang,34000.0
+Toyota,Toyota Vios,2018.0,6.0,1.5,72500.0,Automatic,Selangor,56800.0
+Mitsubishi,Mitsubishi Triton,2016.0,8.0,2.4,67500.0,Automatic,Selangor,64800.0
+Ford,Ford Ranger,2019.0,5.0,2.0,52500.0,Automatic,Kuala Lumpur,148800.0
+Toyota,Toyota Harrier,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,115800.0
+Honda,Honda Jazz,2015.0,9.0,1.5,72500.0,Automatic,Johor,62000.0
+Land,Land Rover,2015.0,9.0,5.0,92500.0,Automatic,Kuala Lumpur,258500.0
+Honda,Honda CR-V,2015.0,9.0,2.0,87500.0,Automatic,Selangor,59999.0
+Mercedes-Benz,Mercedes-Benz GLA250,2017.0,7.0,2.0,37500.0,Automatic,Selangor,145888.0
+Ford,Ford MUSTANG,2017.0,7.0,2.3,42500.0,Automatic,Selangor,182999.0
+Toyota,Toyota Vios,2014.0,10.0,1.5,97500.0,Automatic,Selangor,44800.0
+Ford,Ford Ranger,2020.0,4.0,2.0,72500.0,Automatic,Selangor,79800.0
+Hyundai,Hyundai Sonata,2014.0,10.0,2.0,72500.0,Automatic,Kuala Lumpur,45800.0
+Porsche,Porsche Boxster,2014.0,10.0,2.7,27500.0,Automatic,Penang,248000.0
+Proton,Proton Iriz,2015.0,9.0,1.6,92500.0,Automatic,Kuala Lumpur,19800.0
+BMW,BMW 428i,2013.0,11.0,2.0,122500.0,Automatic,Selangor,92999.0
+Honda,Honda HR-V,2016.0,8.0,1.8,72500.0,Automatic,Selangor,59999.0
+BMW,BMW X1,2018.0,6.0,2.0,88300.0,Automatic,Kuala Lumpur,117000.0
+Perodua,Perodua Myvi,2013.0,11.0,1.3,97500.0,Automatic,Selangor,21999.0
+BMW,BMW X3,2018.0,6.0,2.0,87500.0,Automatic,Selangor,149999.0
+Volkswagen,Volkswagen Beetle,2013.0,11.0,1.2,82500.0,Automatic,Selangor,55999.0
+Toyota,Toyota Noah,2018.0,6.0,2.0,27500.0,Automatic,Selangor,139888.0
+Lexus,Lexus RX300,2019.0,5.0,2.0,11000.0,Automatic,Kuala Lumpur,253000.0
+Toyota,Toyota Estima,2014.0,10.0,2.4,92500.0,Automatic,Johor,116800.0
+BMW,BMW 840i,2020.0,4.0,3.0,32500.0,Automatic,Kuala Lumpur,398000.0
+BMW,BMW 320i,2015.0,9.0,2.0,77500.0,Automatic,Selangor,66800.0
+Mercedes-Benz,Mercedes-Benz C200,2017.0,7.0,2.0,112500.0,Automatic,Selangor,113800.0
+Toyota,Toyota Estima,2017.0,7.0,2.4,37500.0,Automatic,Johor,169800.0
+Toyota,Toyota Estima,2019.0,5.0,2.4,32500.0,Automatic,Kuala Lumpur,169000.0
+Toyota,Toyota Alphard,2017.0,7.0,2.5,62500.0,Automatic,Selangor,189800.0
+Perodua,Perodua Myvi,2013.0,11.0,1.3,102500.0,Automatic,Selangor,22999.0
+Isuzu,Isuzu D-Max,2015.0,9.0,2.5,122500.0,Manual,Selangor,39999.0
+Honda,Honda Civic,2016.0,8.0,1.8,77500.0,Automatic,Selangor,77999.0
+Proton,Proton X70,2018.0,6.0,1.8,67500.0,Automatic,Selangor,65999.0
+Perodua,Perodua AXIA,2015.0,9.0,1.0,37500.0,Automatic,Selangor,26999.0
+Perodua,Perodua Myvi,2015.0,9.0,1.5,117500.0,Automatic,Selangor,34999.0
+Mercedes-Benz,Mercedes-Benz GLA250,2017.0,7.0,2.0,67500.0,Automatic,Selangor,142999.0
+Honda,Honda Jazz,2017.0,7.0,1.5,67500.0,Automatic,Selangor,54300.0
+Mercedes-Benz,Mercedes-Benz GLA200,2018.0,6.0,1.6,72500.0,Automatic,Selangor,119800.0
+Honda,Honda Jazz,2015.0,9.0,1.5,92500.0,Automatic,Kuala Lumpur,41800.0
+Nissan,Nissan Navara,2016.0,8.0,2.5,72500.0,Automatic,Kuala Lumpur,59800.0
+Mercedes-Benz,Mercedes-Benz GLC250,2016.0,8.0,2.0,57500.0,Automatic,Selangor,159888.0
+Porsche,Porsche Macan,2019.0,5.0,2.0,27500.0,Automatic,Kuala Lumpur,323000.0
+Perodua,Perodua Myvi,2013.0,11.0,1.5,142500.0,Automatic,Selangor,27300.0
+Mercedes-Benz,Mercedes-Benz A250,2015.0,9.0,2.0,117500.0,Automatic,Penang,108000.0
+Lexus,Lexus IS300,2021.0,3.0,2.0,7500.0,Automatic,Selangor,283000.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,27500.0,Automatic,Kuala Lumpur,265800.0
+Mazda,Mazda CX-5,2015.0,9.0,2.0,97500.0,Automatic,Selangor,52800.0
+Ford,Ford MUSTANG,2021.0,3.0,2.3,22500.0,Automatic,Kuala Lumpur,288000.0
+Isuzu,Isuzu D-Max,2017.0,7.0,2.5,72500.0,Manual,Selangor,52800.0
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,47500.0,Automatic,Johor,35000.0
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,67500.0,Automatic,Johor,62888.0
+Toyota,Toyota Alphard,2014.0,10.0,2.4,57500.0,Automatic,Johor,125800.0
+Nissan,Nissan Navara,2018.0,6.0,2.5,82500.0,Manual,Kuala Lumpur,61800.0
+Honda,Honda CR-V,2015.0,9.0,2.4,87500.0,Automatic,Selangor,65800.0
+Toyota,Toyota Harrier,2015.0,9.0,2.0,67500.0,Automatic,Selangor,99800.0
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,52500.0,Automatic,Kuala Lumpur,209000.0
+Toyota,Toyota FJ Cruiser,2013.0,11.0,4.0,117500.0,Automatic,Selangor,148888.0
+Subaru,Subaru XV,2017.0,7.0,2.0,77500.0,Automatic,Kuala Lumpur,48800.0
+Mercedes-Benz,Mercedes-Benz GLC43,2018.0,6.0,3.0,37500.0,Automatic,Selangor,255000.0
+Toyota,Toyota GR86,2022.0,2.0,2.4,2500.0,Automatic,Selangor,229000.0
+Lexus,Lexus NX300,2018.0,6.0,2.0,37500.0,Automatic,Selangor,199000.0
+Toyota,Toyota Alphard,2021.0,3.0,3.5,2500.0,Automatic,Selangor,439000.0
+Volkswagen,Volkswagen Vento,2016.0,8.0,1.6,107500.0,Automatic,Penang,29800.0
+MINI,MINI Countryman,2018.0,6.0,2.0,62000.0,Automatic,Kuala Lumpur,175000.0
+Toyota,Toyota Vellfire,2016.0,8.0,2.5,57500.0,Automatic,Selangor,195888.0
+Toyota,Toyota Land Cruiser Prado,2021.0,3.0,2.8,42500.0,Automatic,Selangor,293000.0
+Ford,Ford MUSTANG,2021.0,3.0,2.3,12500.0,Automatic,Kuala Lumpur,293000.0
+Lexus,Lexus RX300,2021.0,3.0,2.0,17500.0,Automatic,Kuala Lumpur,278000.0
+Volkswagen,Volkswagen Tiguan,2018.0,6.0,1.4,32500.0,Automatic,Johor,95888.0
+Toyota,Toyota Alphard,2019.0,5.0,2.5,57500.0,Automatic,Kuala Lumpur,218000.0
+Peugeot,Peugeot 308,2013.0,11.0,1.6,72500.0,Automatic,Penang,16800.0
+Inokom,Inokom Santa,2015.0,9.0,2.4,117500.0,Automatic,Kuala Lumpur,42800.0
+Honda,Honda City,2019.0,5.0,1.5,72500.0,Automatic,Kuala Lumpur,52800.0
+Honda,Honda CR-V,2018.0,6.0,2.0,97500.0,Automatic,Selangor,96800.0
+BMW,BMW 528i,2016.0,8.0,2.0,92500.0,Automatic,Selangor,112888.0
+Proton,Proton Exora,2018.0,6.0,1.6,82500.0,Automatic,Selangor,39888.0
+Ford,Ford MUSTANG,2018.0,6.0,2.3,47500.0,Automatic,Kuala Lumpur,223000.0
+Proton,Proton Perdana,2017.0,7.0,2.0,82500.0,Automatic,Selangor,41800.0
+Perodua,Perodua Myvi,2019.0,5.0,1.5,107500.0,Automatic,Selangor,48800.0
+Audi,Audi A3,2016.0,8.0,1.4,72500.0,Automatic,Selangor,54800.0
+Mercedes-Benz,Mercedes-Benz A180,2020.0,4.0,1.3,52500.0,Automatic,Kuala Lumpur,149000.0
+Mercedes-Benz,Mercedes-Benz S400L,2015.0,9.0,3.5,72500.0,Automatic,Penang,145000.0
+BMW,BMW 528i,2012.0,12.0,2.0,97500.0,Automatic,Penang,71000.0
+Toyota,Toyota Vellfire,2021.0,3.0,2.5,37500.0,Automatic,Kuala Lumpur,235000.0
+Toyota,Toyota Alphard,2020.0,4.0,2.5,72500.0,Automatic,Kuala Lumpur,248000.0
+Mercedes-Benz,Mercedes-Benz C250,2016.0,8.0,2.0,107500.0,Automatic,Penang,155000.0
+Isuzu,Isuzu D-Max,2014.0,10.0,2.5,92500.0,Manual,Selangor,39800.0
+Toyota,Toyota Land Cruiser,2021.0,3.0,3.3,2500.0,Automatic,Kuala Lumpur,558000.0
+Mitsubishi,Mitsubishi Triton,2015.0,9.0,2.5,87500.0,Automatic,Selangor,59800.0
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,32500.0,Automatic,Selangor,236900.0
+Hyundai,Hyundai Grand Starex,2015.0,9.0,2.5,137500.0,Automatic,Johor,69875.0
+Hyundai,Hyundai Grand Starex,2019.0,5.0,2.5,77500.0,Automatic,Johor,126875.0
+BMW,BMW X5,2019.0,5.0,2.0,67500.0,Automatic,Kuala Lumpur,111800.0
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,32500.0,Automatic,Johor,36888.0
+Volkswagen,Volkswagen Polo,2016.0,8.0,1.6,82369.0,Automatic,Selangor,36800.0
+Mazda,Mazda 8,2014.0,10.0,2.3,82500.0,Automatic,Johor,55999.0
+BMW,BMW 316i,2015.0,9.0,1.6,62500.0,Automatic,Johor,57999.0
+Hyundai,Hyundai Ioniq,2018.0,6.0,1.6,47500.0,Automatic,Johor,43999.0
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,77500.0,Automatic,Johor,30999.0
+Hyundai,Hyundai Elantra,2018.0,6.0,2.0,57500.0,Automatic,Johor,55999.0
+Volkswagen,Volkswagen Tiguan,2018.0,6.0,1.4,47500.0,Automatic,Johor,79999.0
+Peugeot,Peugeot 2008,2015.0,9.0,1.6,77500.0,Automatic,Johor,24999.0
+Volkswagen,Volkswagen Passat,2016.0,8.0,1.8,52500.0,Automatic,Johor,59999.0
+Volkswagen,Volkswagen Vento,2017.0,7.0,1.2,82500.0,Automatic,Johor,29999.0
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,52500.0,Automatic,Johor,69999.0
+Toyota,Toyota Camry,2017.0,7.0,2.5,72500.0,Automatic,Johor,76999.0
+BMW,BMW 220i,2015.0,9.0,2.0,122500.0,Automatic,Selangor,58800.0
+Mitsubishi,Mitsubishi Triton,2015.0,9.0,2.5,87500.0,Automatic,Johor,61999.0
+Honda,Honda City,2019.0,5.0,1.5,92500.0,Automatic,Johor,58999.0
+Honda,Honda City,2017.0,7.0,1.5,52500.0,Automatic,Johor,56999.0
+Mitsubishi,Mitsubishi Triton,2022.0,2.0,2.5,57500.0,Manual,Johor,69999.0
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,32500.0,Automatic,Johor,69999.0
+Honda,Honda Civic,2016.0,8.0,1.5,67500.0,Automatic,Johor,84999.0
+Honda,Honda City,2018.0,6.0,1.5,77500.0,Automatic,Johor,51999.0
+Proton,Proton Preve,2018.0,6.0,1.6,72500.0,Automatic,Johor,29999.0
+Honda,Honda CR-V,2017.0,7.0,1.5,82500.0,Automatic,Selangor,92800.0
+Honda,Honda CR-V,2016.0,8.0,2.0,102500.0,Automatic,Selangor,63800.0
+Volkswagen,Volkswagen Jetta,2014.0,10.0,1.4,87500.0,Automatic,Johor,29999.0
+Volkswagen,Volkswagen Jetta,2014.0,10.0,1.4,82500.0,Automatic,Johor,27999.0
+Mazda,Mazda 3,2016.0,8.0,2.0,87500.0,Automatic,Johor,57999.0
+Mazda,Mazda Biante,2016.0,8.0,2.0,92500.0,Automatic,Johor,65999.0
+Mazda,Mazda 6,2015.0,9.0,2.5,87500.0,Automatic,Johor,68999.0
+Volkswagen,Volkswagen Vento,2019.0,5.0,1.2,62500.0,Automatic,Johor,38999.0
+Peugeot,Peugeot 3008,2019.0,5.0,1.6,52500.0,Automatic,Johor,75999.0
+Hyundai,Hyundai Grand Starex,2020.0,4.0,2.5,67500.0,Automatic,Johor,148875.0
+Toyota,Toyota Camry,2013.0,11.0,2.5,112500.0,Automatic,Penang,65800.0
+Honda,Honda BR-V,2018.0,6.0,1.5,62500.0,Automatic,Johor,52999.0
+Mazda,Mazda 3,2014.0,10.0,2.0,107500.0,Automatic,Johor,42999.0
+Mazda,Mazda CX-5,2016.0,8.0,2.2,92500.0,Automatic,Johor,58999.0
+Mercedes-Benz,Mercedes-Benz E250,2016.0,8.0,2.0,77500.0,Automatic,Johor,159999.0
+Honda,Honda City,2019.0,5.0,1.5,52500.0,Automatic,Johor,62999.0
+Honda,Honda BR-V,2018.0,6.0,1.5,72500.0,Automatic,Johor,52999.0
+Toyota,Toyota Alphard,2020.0,4.0,3.5,12500.0,Automatic,Selangor,328000.0
+Lexus,Lexus NX300,2019.0,5.0,2.0,32500.0,Automatic,Selangor,238000.0
+BMW,BMW X1,2015.0,9.0,2.0,72500.0,Automatic,Johor,55999.0
+Ford,Ford Ranger,2017.0,7.0,3.2,77500.0,Automatic,Johor,63999.0
+Toyota,Toyota Corolla Altis,2017.0,7.0,1.8,62500.0,Automatic,Johor,69999.0
+Audi,Audi A3,2014.0,10.0,1.4,107500.0,Automatic,Johor,49999.0
+Hyundai,Hyundai Grand Starex,2017.0,7.0,2.5,122500.0,Automatic,Johor,118875.0
+Toyota,Toyota Camry,2016.0,8.0,2.5,72500.0,Automatic,Johor,72999.0
+Toyota,Toyota Vios,2019.0,5.0,1.5,62500.0,Automatic,Johor,59999.0
+Mazda,Mazda 6,2016.0,8.0,2.5,82500.0,Automatic,Johor,79999.0
+Mazda,Mazda 3,2015.0,9.0,2.0,82500.0,Automatic,Johor,49999.0
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,77500.0,Automatic,Johor,38888.0
+Hyundai,Hyundai Grand Starex,2016.0,8.0,2.5,107500.0,Automatic,Johor,108875.0
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,62500.0,Automatic,Johor,168000.0
+Nissan,Nissan X-Trail,2015.0,9.0,2.0,42500.0,Automatic,Selangor,68888.0
+Honda,Honda Civic,2018.0,6.0,1.5,52500.0,Automatic,Kuala Lumpur,77800.0
+Proton,Proton X70,2018.0,6.0,1.8,72500.0,Automatic,Johor,62999.0
+Honda,Honda City,2018.0,6.0,1.5,62500.0,Automatic,Johor,52999.0
+Nissan,Nissan Sylphy,2014.0,10.0,1.8,87500.0,Automatic,Johor,31999.0
+Honda,Honda Civic,2018.0,6.0,1.5,102500.0,Automatic,Selangor,86000.0
+Honda,Honda City,2014.0,10.0,1.5,87500.0,Automatic,Johor,39999.0
+Perodua,Perodua Alza,2016.0,8.0,1.5,82500.0,Automatic,Johor,37999.0
+Honda,Honda CR-V,2016.0,8.0,2.4,87500.0,Automatic,Johor,60999.0
+Mazda,Mazda CX-5,2016.0,8.0,2.2,77500.0,Automatic,Johor,58999.0
+Hyundai,Hyundai Sonata,2015.0,9.0,2.0,77500.0,Automatic,Johor,40999.0
+Mazda,Mazda CX-5,2014.0,10.0,2.5,92500.0,Automatic,Johor,52999.0
+Mazda,Mazda CX-5,2015.0,9.0,2.0,87500.0,Automatic,Johor,54999.0
+Proton,Proton Exora,2021.0,3.0,1.6,32500.0,Automatic,Johor,45999.0
+BMW,BMW X1,2013.0,11.0,2.0,92500.0,Automatic,Johor,39999.0
+Inokom,Inokom Santa,2014.0,10.0,2.4,92500.0,Automatic,Johor,49999.0
+Proton,Proton Saga,2021.0,3.0,1.3,32500.0,Automatic,Johor,29999.0
+Proton,Proton Iriz,2020.0,4.0,1.6,42500.0,Automatic,Johor,36999.0
+Toyota,Toyota Camry,2013.0,11.0,2.0,87500.0,Automatic,Johor,49999.0
+Nissan,Nissan Serena,2016.0,8.0,2.0,87500.0,Automatic,Johor,57999.0
+Perodua,Perodua Myvi,2020.0,4.0,1.5,32500.0,Automatic,Selangor,49800.0
+Volkswagen,Volkswagen Tiguan,2013.0,11.0,2.0,137500.0,Automatic,Selangor,36788.0
+Mazda,Mazda CX-5,2018.0,6.0,2.0,72500.0,Automatic,Selangor,99788.0
+Volvo,Volvo XC60,2016.0,8.0,2.0,112500.0,Automatic,Selangor,83788.0
+Ford,Ford Kuga,2013.0,11.0,1.6,87500.0,Automatic,Selangor,29788.0
+Volvo,Volvo V40,2016.0,8.0,2.0,107500.0,Automatic,Selangor,62788.0
+Audi,Audi Q3,2014.0,10.0,2.0,112500.0,Automatic,Selangor,53688.0
+Proton,Proton Exora,2017.0,7.0,1.6,62500.0,Automatic,Johor,28999.0
+Kia,Kia Sorento,2017.0,7.0,2.4,87500.0,Automatic,Johor,69999.0
+Honda,Honda BR-V,2017.0,7.0,1.5,72500.0,Automatic,Johor,49999.0
+Mazda,Mazda CX-5,2017.0,7.0,2.2,42500.0,Automatic,Johor,89999.0
+Proton,Proton Iriz,2019.0,5.0,1.6,22500.0,Automatic,Johor,33999.0
+Volkswagen,Volkswagen Passat,2018.0,6.0,1.8,57500.0,Automatic,Johor,69999.0
+Proton,Proton X70,2019.0,5.0,1.8,47500.0,Automatic,Johor,62999.0
+Proton,Proton Ertiga,2017.0,7.0,1.4,42500.0,Automatic,Johor,34999.0
+Nissan,Nissan Navara,2017.0,7.0,2.5,62500.0,Automatic,Johor,69999.0
+Proton,Proton Perdana,2016.0,8.0,2.0,62500.0,Automatic,Johor,47999.0
+Audi,Audi A3,2015.0,9.0,1.4,67500.0,Automatic,Johor,54999.0
+Nissan,Nissan Teana,2015.0,9.0,2.0,72500.0,Automatic,Johor,47999.0
+Hyundai,Hyundai Elantra,2015.0,9.0,1.6,107500.0,Automatic,Selangor,29988.0
+Haval,Haval H1,2019.0,5.0,1.5,37500.0,Automatic,Selangor,32788.0
+Proton,Proton Preve,2018.0,6.0,1.6,42500.0,Automatic,Johor,32999.0
+Mazda,Mazda 3,2014.0,10.0,2.0,97500.0,Automatic,Johor,45999.0
+Honda,Honda Accord,2016.0,8.0,2.0,77500.0,Automatic,Johor,61999.0
+Volvo,Volvo V40,2015.0,9.0,1.6,72500.0,Automatic,Johor,42999.0
+Hyundai,Hyundai Grand Starex,2013.0,11.0,2.5,112500.0,Automatic,Johor,67875.0
+Kia,Kia Sportage,2017.0,7.0,2.0,72500.0,Automatic,Johor,59999.0
+Peugeot,Peugeot 508,2017.0,7.0,1.6,62500.0,Automatic,Johor,49999.0
+Peugeot,Peugeot 508,2015.0,9.0,1.6,92500.0,Automatic,Johor,29999.0
+Honda,Honda CR-V,2015.0,9.0,2.4,87500.0,Automatic,Johor,60999.0
+Kia,Kia Cerato,2018.0,6.0,1.6,52500.0,Automatic,Johor,52999.0
+Nissan,Nissan X-Trail,2016.0,8.0,2.0,72500.0,Automatic,Johor,49999.0
+Mazda,Mazda 6,2015.0,9.0,2.0,72500.0,Automatic,Johor,60999.0
+Honda,Honda BR-V,2018.0,6.0,1.5,57500.0,Automatic,Johor,52999.0
+Toyota,Toyota Vios,2020.0,4.0,1.5,97500.0,Automatic,Selangor,69800.0
+Mazda,Mazda CX-5,2018.0,6.0,2.2,52500.0,Automatic,Johor,91999.0
+Proton,Proton Perdana,2017.0,7.0,2.4,52500.0,Automatic,Johor,55999.0
+Toyota,Toyota Camry,2013.0,11.0,2.5,82500.0,Automatic,Johor,57999.0
+Volkswagen,Volkswagen Passat,2013.0,11.0,1.8,92500.0,Automatic,Johor,27999.0
+Hyundai,Hyundai Elantra,2015.0,9.0,1.8,72500.0,Automatic,Johor,36999.0
+Perodua,Perodua Bezza,2016.0,8.0,1.3,52500.0,Automatic,Johor,31999.0
+Toyota,Toyota Alphard,2021.0,3.0,2.5,32500.0,Automatic,Selangor,318000.0
+Mazda,Mazda 6,2016.0,8.0,2.0,97500.0,Automatic,Selangor,70800.0
+Mazda,Mazda Biante,2016.0,8.0,2.0,42500.0,Automatic,Johor,65999.0
+Peugeot,Peugeot 208,2014.0,10.0,1.6,72500.0,Automatic,Johor,20999.0
+Honda,Honda Accord,2015.0,9.0,2.0,82500.0,Automatic,Johor,57999.0
+Mazda,Mazda CX-5,2014.0,10.0,2.5,107500.0,Automatic,Selangor,52999.0
+Mercedes-Benz,Mercedes-Benz S400L,2014.0,10.0,3.5,67500.0,Automatic,Selangor,123000.0
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,77500.0,Automatic,Kuala Lumpur,178888.0
+Volkswagen,Volkswagen Passat,2014.0,10.0,1.8,102500.0,Automatic,Johor,34999.0
+Porsche,Porsche 718,2018.0,6.0,2.0,12500.0,Automatic,Johor,312800.0
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,132500.0,Automatic,Johor,152800.0
+Honda,Honda Civic,2017.0,7.0,1.5,57500.0,Automatic,Kuala Lumpur,84800.0
+Honda,Honda BR-V,2017.0,7.0,1.5,77500.0,Automatic,Johor,53999.0
+Honda,Honda BR-V,2017.0,7.0,1.5,77500.0,Automatic,Johor,54999.0
+Perodua,Perodua Aruz,2019.0,5.0,1.5,67500.0,Automatic,Johor,54999.0
+Volkswagen,Volkswagen Cross Touran,2014.0,10.0,1.4,82500.0,Automatic,Johor,31999.0
+Ford,Ford Fiesta,2013.0,11.0,1.5,72500.0,Automatic,Selangor,21999.0
+Honda,Honda Jazz,2015.0,9.0,1.5,97500.0,Automatic,Selangor,50999.0
+Toyota,Toyota Fortuner,2017.0,7.0,2.7,72500.0,Automatic,Selangor,102999.0
+Kia,Kia Picanto,2013.0,11.0,1.2,87500.0,Manual,Johor,19999.0
+Ford,Ford Focus,2013.0,11.0,2.0,52500.0,Automatic,Johor,25999.0
+Mazda,Mazda 3,2014.0,10.0,2.0,72500.0,Automatic,Johor,48999.0
+Mercedes-Benz,Mercedes-Benz A200,2015.0,9.0,1.6,82500.0,Automatic,Selangor,94999.0
+Perodua,Perodua Alza,2019.0,5.0,1.5,37500.0,Automatic,Johor,49999.0
+Mercedes-Benz,Mercedes-Benz A45 AMG,2014.0,10.0,2.0,47500.0,Automatic,Selangor,139000.0
+Honda,Honda Accord,2016.0,8.0,2.4,112500.0,Automatic,Johor,96800.0
+Hyundai,Hyundai Grand Starex,2016.0,8.0,2.5,47500.0,Automatic,Johor,107875.0
+Kia,Kia Sorento,2018.0,6.0,2.2,107500.0,Automatic,Kuala Lumpur,68800.0
+Ford,Ford EcoSport,2017.0,7.0,1.5,57500.0,Automatic,Kuala Lumpur,31888.0
+Honda,Honda HR-V,2016.0,8.0,1.8,87500.0,Automatic,Selangor,63800.0
+Audi,Audi A4,2014.0,10.0,1.8,92500.0,Automatic,Kuala Lumpur,49800.0
+Proton,Proton Perdana,2015.0,9.0,2.0,67500.0,Automatic,Selangor,33000.0
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,87500.0,Automatic,Kuala Lumpur,93800.0
+Nissan,Nissan Livina,2014.0,10.0,1.6,72500.0,Automatic,Penang,26800.0
+Jaguar,Jaguar F-Pace,2018.0,6.0,2.0,32500.0,Automatic,Kuala Lumpur,199999.0
+Renault,Renault Clio,2014.0,10.0,1.6,47500.0,Automatic,Kuala Lumpur,68000.0
+Toyota,Toyota Vios,2014.0,10.0,1.5,117500.0,Automatic,Johor,43800.0
+Perodua,Perodua Myvi,2018.0,6.0,1.5,77500.0,Automatic,Selangor,42800.0
+Proton,Proton Persona,2018.0,6.0,1.6,102500.0,Automatic,Selangor,30800.0
+BMW,BMW 530i,2018.0,6.0,2.0,47500.0,Automatic,Johor,203800.0
+BMW,BMW 328i,2013.0,11.0,2.0,92500.0,Automatic,Kuala Lumpur,84800.0
+Volkswagen,Volkswagen Golf,2013.0,11.0,2.0,137500.0,Automatic,Kuala Lumpur,82800.0
+BMW,BMW 328i,2012.0,12.0,2.0,87500.0,Automatic,Selangor,60800.0
+Ssangyong,Ssangyong Stavic,2013.0,11.0,2.0,102500.0,Automatic,Selangor,27800.0
+Mercedes-Benz,Mercedes-Benz B200,2013.0,11.0,1.6,87500.0,Automatic,Selangor,48800.0
+Mazda,Mazda 3,2014.0,10.0,2.0,97500.0,Automatic,Kedah,51800.0
+Honda,Honda HR-V,2016.0,8.0,1.8,102500.0,Automatic,Kedah,69800.0
+Honda,Honda Civic,2015.0,9.0,2.0,87500.0,Automatic,Kedah,57800.0
+Mazda,Mazda CX-5,2014.0,10.0,2.0,97500.0,Automatic,Kedah,58800.0
+Toyota,Toyota Vios,2016.0,8.0,1.5,77500.0,Automatic,Kedah,51800.0
+Mazda,Mazda 2,2017.0,7.0,1.5,72500.0,Automatic,Kedah,50800.0
+Land,Land Rover Range Rover Evoque,2012.0,12.0,2.0,127500.0,Automatic,Kuala Lumpur,72800.0
+Subaru,Subaru XV,2014.0,10.0,2.0,77500.0,Automatic,Kuala Lumpur,36800.0
+MINI,MINI Countryman,2015.0,9.0,1.6,62500.0,Automatic,Kuala Lumpur,86800.0
+Isuzu,Isuzu D-Max,2018.0,6.0,2.5,37500.0,Automatic,Selangor,70800.0
+BMW,BMW 116i,2013.0,11.0,1.6,87500.0,Automatic,Selangor,44800.0
+Mazda,Mazda CX-5,2013.0,11.0,2.0,137500.0,Automatic,Penang,52000.0

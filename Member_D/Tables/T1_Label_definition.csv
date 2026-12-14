@@ -1,0 +1,4 @@
+﻿reference,rule,all_n,train_n,test_n
+Underpriced,d < -0.15,261,205,56
+Fair,-0.15 <= d <= 0.15,519,405,114
+Overpriced,d > 0.15,188,164,24

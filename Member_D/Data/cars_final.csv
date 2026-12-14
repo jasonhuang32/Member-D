@@ -1,0 +1,969 @@
+brand,model,year,car_age,engine_size,mileage,gear_type,state,price,mileage_per_year,log_price,brand_group,region,body_type
+BMW,BMW 528i,2013.0,11.0,2.0,147500.0,Automatic,Selangor,87888.0,13409.09090909091,11.383829933635276,European,Klang Valley,Sedan
+Honda,Honda Civic,2017.0,7.0,1.8,102500.0,Automatic,Kuala Lumpur,70800.0,14642.857142857143,11.167628403875849,Japanese,Klang Valley,Sedan
+BMW,BMW 328i,2012.0,12.0,2.0,137500.0,Automatic,Kuala Lumpur,45800.0,11458.333333333334,10.732061203925053,European,Klang Valley,Sedan
+Toyota,Toyota Corolla Altis,2014.0,10.0,2.0,122500.0,Automatic,Kuala Lumpur,49800.0,12250.0,10.815790343132422,Japanese,Klang Valley,Sedan
+Honda,Honda Accord,2013.0,11.0,2.4,122500.0,Automatic,Kuala Lumpur,45800.0,11136.363636363636,10.732061203925053,Japanese,Klang Valley,Sedan
+BMW,BMW 520i,2013.0,11.0,2.0,137500.0,Automatic,Penang,62800.0,12500.0,11.047726275896391,European,Northern,Sedan
+BMW,BMW 520i,2016.0,8.0,2.0,62500.0,Automatic,Penang,119800.0,7812.5,11.693587311874056,European,Northern,Sedan
+Toyota,Toyota Harrier,2018.0,6.0,2.0,107500.0,Automatic,Penang,149800.0,17916.666666666668,11.917063025610398,Japanese,Northern,SUV
+BMW,BMW X1,2017.0,7.0,2.0,122500.0,Automatic,Penang,87800.0,17500.0,11.382828169079987,European,Northern,SUV
+BMW,BMW X4,2019.0,5.0,2.0,72500.0,Automatic,Penang,245800.0,14500.0,12.412277544454046,European,Northern,SUV
+Honda,Honda HR-V,2015.0,9.0,1.8,107500.0,Automatic,Penang,54500.0,11944.444444444445,10.905974329106854,Japanese,Northern,SUV
+Toyota,Toyota Vellfire,2017.0,7.0,2.5,47500.0,Automatic,Selangor,155800.0,6785.714285714285,11.956334830883424,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2016.0,8.0,2.5,47500.0,Automatic,Selangor,155800.0,5937.5,11.956334830883424,Japanese,Klang Valley,MPV
+Perodua,Perodua Myvi,2016.0,8.0,1.3,102500.0,Automatic,Penang,28000.0,12812.5,10.239995502805316,National,Northern,Hatchback
+Honda,Honda CR-V,2015.0,9.0,2.4,62500.0,Automatic,Johor,59999.0,6944.444444444444,11.002099841204238,Japanese,Southern,SUV
+Honda,Honda CR-V,2016.0,8.0,2.0,92500.0,Automatic,Penang,69800.0,11562.5,11.153403615295403,Japanese,Northern,SUV
+Honda,Honda City,2017.0,7.0,1.5,62500.0,Automatic,Johor,45999.0,8928.57142857143,10.736396675471232,Japanese,Southern,Sedan
+Honda,Honda City,2015.0,9.0,1.5,72500.0,Automatic,Penang,44800.0,8055.555555555556,10.709985739582528,Japanese,Northern,Sedan
+Toyota,Toyota Harrier,2016.0,8.0,2.0,72500.0,Automatic,Kuala Lumpur,96888.0,9062.5,11.48132127234323,Japanese,Klang Valley,SUV
+BMW,BMW 328i,2012.0,12.0,2.0,117500.0,Automatic,Selangor,58500.0,9791.666666666666,10.97679912709094,European,Klang Valley,Sedan
+Volvo,Volvo XC60,2015.0,9.0,2.0,92500.0,Automatic,Selangor,76800.0,10277.777777777777,11.248972939884327,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz S400L,2014.0,10.0,3.5,87500.0,Automatic,Selangor,99900.0,8750.0,11.511934974596555,European,Klang Valley,Sedan
+Toyota,Toyota Alphard,2014.0,10.0,3.5,97500.0,Automatic,Johor,105800.0,9750.0,11.569315250157509,Japanese,Southern,MPV
+Volvo,Volvo XC40,2019.0,5.0,2.0,82500.0,Automatic,Selangor,131900.0,16500.0,11.789806920177805,European,Klang Valley,SUV
+Honda,Honda HR-V,2015.0,9.0,1.8,77500.0,Automatic,Kuala Lumpur,49800.0,8611.111111111111,10.815790343132422,Japanese,Klang Valley,SUV
+Mazda,Mazda CX-5,2018.0,6.0,2.5,92500.0,Automatic,Kuala Lumpur,93800.0,15416.666666666666,11.448930795918299,Japanese,Klang Valley,SUV
+BMW,BMW X1,2016.0,8.0,2.0,47500.0,Automatic,Kuala Lumpur,77800.0,5937.5,11.261909563554315,European,Klang Valley,SUV
+Ford,Ford Ranger,2016.0,8.0,2.2,102500.0,Manual,Kuala Lumpur,55800.0,12812.5,10.929547069355774,American,Klang Valley,Pickup
+Toyota,Toyota Alphard,2017.0,7.0,2.5,87500.0,Automatic,Selangor,181999.0,12500.0,12.111761966058932,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2020.0,4.0,2.5,42500.0,Automatic,Selangor,242999.0,10625.0,12.400816722322686,Japanese,Klang Valley,MPV
+Nissan,Nissan X-Trail,2018.0,6.0,2.0,67500.0,Automatic,Selangor,47800.0,11250.0,10.774801838762809,Japanese,Klang Valley,SUV
+Toyota,Toyota Harrier,2020.0,4.0,2.0,22500.0,Automatic,Kuala Lumpur,208000.0,5625.0,12.245298166364206,Japanese,Klang Valley,SUV
+Toyota,Toyota Harrier,2021.0,3.0,2.0,27500.0,Automatic,Kuala Lumpur,213000.0,9166.666666666666,12.269052139516223,Japanese,Klang Valley,SUV
+Toyota,Toyota Vellfire,2019.0,5.0,3.5,17500.0,Automatic,Kuala Lumpur,308000.0,3500.0,12.637858308703688,Japanese,Klang Valley,MPV
+Toyota,Toyota Vellfire,2021.0,3.0,3.5,2500.0,Automatic,Kuala Lumpur,318000.0,833.3333333333334,12.669809806411457,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,22500.0,Automatic,Kuala Lumpur,283000.0,7500.0,12.553205710188037,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2022.0,2.0,2.5,12500.0,Automatic,Kuala Lumpur,293000.0,6250.0,12.587931300962664,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Kuala Lumpur,298000.0,4166.666666666667,12.604852121186608,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Kuala Lumpur,283000.0,4166.666666666667,12.553205710188037,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,7500.0,Automatic,Kuala Lumpur,283000.0,2500.0,12.553205710188037,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,17500.0,Automatic,Kuala Lumpur,295000.0,5833.333333333333,12.59473402514672,Japanese,Klang Valley,MPV
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,47500.0,Automatic,Kuala Lumpur,233000.0,9500.0,12.358798024384122,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Penang,298000.0,4166.666666666667,12.604852121186608,Japanese,Northern,MPV
+BMW,BMW 528i,2013.0,11.0,2.0,92500.0,Automatic,Penang,58000.0,8409.09090909091,10.968215530759236,European,Northern,Sedan
+BMW,BMW X1,2014.0,10.0,2.0,118777.0,Automatic,Selangor,49800.0,11877.7,10.815790343132422,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C200K,2008.0,16.0,1.8,127500.0,Automatic,Selangor,42800.0,7968.75,10.664316745782925,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,72500.0,Automatic,Kuala Lumpur,125800.0,9062.5,11.74245657234248,European,Klang Valley,Sedan
+Porsche,Porsche Macan,2019.0,5.0,3.0,72500.0,Automatic,Kuala Lumpur,248500.0,14500.0,12.423202148655593,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz S450L,2019.0,5.0,3.0,112500.0,Automatic,Kuala Lumpur,318500.0,22500.0,12.671380893706852,European,Klang Valley,Sedan
+Ford,Ford MUSTANG,2020.0,4.0,5.0,12500.0,Automatic,Kuala Lumpur,278800.0,3125.0,12.538253544662647,American,Klang Valley,Coupe
+Land Rover,Land Rover,2018.0,6.0,3.0,82500.0,Automatic,Kuala Lumpur,228500.0,13750.0,12.339295865674435,European,Klang Valley,SUV
+Porsche,Porsche Cayman,2014.0,10.0,2.7,67500.0,Automatic,Kuala Lumpur,228500.0,6750.0,12.339295865674435,European,Klang Valley,Coupe
+MINI,MINI 5,2017.0,7.0,1.5,77500.0,Automatic,Kuala Lumpur,108500.0,11071.42857142857,11.59451466851004,European,Klang Valley,Hatchback
+Land Rover,Land Rover Range Rover Sport,2016.0,8.0,3.0,87500.0,Automatic,Kuala Lumpur,258500.0,10937.5,12.462654841395091,European,Klang Valley,SUV
+Porsche,Porsche Macan,2014.0,10.0,3.0,87500.0,Automatic,Kuala Lumpur,228500.0,8750.0,12.339295865674435,European,Klang Valley,SUV
+Toyota,Toyota Harrier,2021.0,3.0,2.0,27500.0,Automatic,Kuala Lumpur,177000.0,9166.666666666666,12.083910661257521,Japanese,Klang Valley,SUV
+Perodua,Perodua Myvi,2013.0,11.0,1.3,107500.0,Automatic,Selangor,22800.0,9772.727272727272,10.034559673629849,National,Klang Valley,Hatchback
+Honda,Honda Jazz,2014.0,10.0,1.5,92500.0,Automatic,Selangor,41800.0,9250.0,10.640675541671662,Japanese,Klang Valley,Hatchback
+Honda,Honda Civic,2018.0,6.0,1.5,102500.0,Automatic,Selangor,86800.0,17083.333333333332,11.371373421319406,Japanese,Klang Valley,Sedan
+Toyota,Toyota Camry,2016.0,8.0,2.5,127500.0,Automatic,Selangor,65800.0,15937.5,11.094390314766315,Japanese,Klang Valley,Sedan
+Mazda,Mazda CX-3,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,59800.0,11562.5,10.998777662206932,Japanese,Klang Valley,SUV
+Suzuki,Suzuki Jimny,2015.0,9.0,1.3,87500.0,Automatic,Kuala Lumpur,81888.0,9722.222222222223,11.313119950686437,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz E250,2015.0,9.0,2.0,112500.0,Automatic,Johor,105000.0,12500.0,11.561725152903833,European,Southern,Coupe
+Mercedes-Benz,Mercedes-Benz E200,2014.0,10.0,2.0,87500.0,Automatic,Johor,77000.0,8750.0,11.251573687764477,European,Southern,Sedan
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,97500.0,Automatic,Johor,95000.0,10833.333333333334,11.461642696843066,European,Southern,Coupe
+Honda,Honda CR-V,2018.0,6.0,1.5,77500.0,Automatic,Kuala Lumpur,95800.0,12916.666666666666,11.470028402317833,Japanese,Klang Valley,SUV
+BMW,BMW 330e,2018.0,6.0,2.0,82500.0,Automatic,Kuala Lumpur,79800.0,13750.0,11.287291314687705,European,Klang Valley,Sedan
+Porsche,Porsche Macan,2015.0,9.0,3.6,27500.0,Automatic,Selangor,239000.0,3055.5555555555557,12.384223015005313,European,Klang Valley,SUV
+BMW,BMW 330e,2017.0,7.0,2.0,147500.0,Automatic,Penang,81800.0,21071.428571428572,11.31204474745499,European,Northern,Sedan
+Mercedes-Benz,Mercedes-Benz C180,2018.0,6.0,1.6,97500.0,Automatic,Penang,139800.0,16250.0,11.847975261832087,European,Northern,Sedan
+BMW,BMW X3,2018.0,6.0,2.0,92500.0,Automatic,Penang,158800.0,15416.666666666666,11.975407125004564,European,Northern,SUV
+MINI,MINI Countryman,2019.0,5.0,2.0,62500.0,Automatic,Penang,159800.0,12500.0,11.98168457011701,European,Northern,SUV
+BMW,BMW 740Le,2017.0,7.0,2.0,67500.0,Automatic,Penang,178800.0,9642.857142857143,12.094028734547074,European,Northern,Sedan
+Lexus,Lexus RX200t,2017.0,7.0,2.0,62500.0,Automatic,Penang,199800.0,8928.57142857143,12.20507715018907,Japanese,Northern,SUV
+BMW,BMW 330e,2017.0,7.0,2.0,67500.0,Automatic,Penang,95500.0,9642.857142857143,11.466891997618188,European,Northern,Sedan
+MINI,MINI Clubman,2016.0,8.0,2.0,102500.0,Automatic,Selangor,107800.0,12812.5,11.588042213851855,European,Klang Valley,Wagon
+Mercedes-Benz,Mercedes-Benz CLA180,2014.0,10.0,1.6,97500.0,Automatic,Johor,98800.0,9750.0,11.500863005142227,European,Southern,Coupe
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,72500.0,Automatic,Johor,170000.0,9062.5,12.04355959836804,European,Southern,Sedan
+Inokom,Inokom Santa,2015.0,9.0,2.2,132500.0,Automatic,Kuala Lumpur,49800.0,14722.222222222223,10.815790343132422,Korean,Klang Valley,SUV
+Mazda,Mazda 6,2013.0,11.0,2.5,117500.0,Automatic,Kuala Lumpur,38800.0,10681.818181818182,10.566201298475118,Japanese,Klang Valley,Sedan
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.4,117500.0,Automatic,Kuala Lumpur,75800.0,16785.714285714286,11.235866764155578,Japanese,Klang Valley,Pickup
+Hyundai,Hyundai Grand Starex,2017.0,7.0,2.5,122500.0,Automatic,Kuala Lumpur,83800.0,17500.0,11.336200219573199,Korean,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz S400L,2016.0,8.0,3.5,132500.0,Automatic,Kuala Lumpur,115800.0,16562.5,11.659628479662329,European,Klang Valley,Sedan
+Toyota,Toyota Vellfire,2016.0,8.0,2.5,92500.0,Automatic,Johor,183800.0,11562.5,12.121608929585332,Japanese,Southern,MPV
+Toyota,Toyota Alphard,2019.0,5.0,2.5,47500.0,Automatic,Johor,239800.0,9500.0,12.38756469170864,Japanese,Southern,MPV
+Mercedes-Benz,Mercedes-Benz CLA200,2014.0,10.0,1.6,122500.0,Automatic,Selangor,83800.0,12250.0,11.336200219573199,European,Klang Valley,Coupe
+Honda,Honda CR-V,2015.0,9.0,2.4,122500.0,Automatic,Penang,65800.0,13611.111111111111,11.094390314766315,Japanese,Northern,SUV
+Mercedes-Benz,Mercedes-Benz G350,2017.0,7.0,3.0,22500.0,Automatic,Selangor,438800.0,3214.285714285714,12.991801286323186,European,Klang Valley,SUV
+Toyota,Toyota Hilux,2018.0,6.0,2.4,72500.0,Automatic,Selangor,85800.0,12083.333333333334,11.359785940419789,Japanese,Klang Valley,Pickup
+Lexus,Lexus LX570,2016.0,8.0,5.7,67500.0,Automatic,Selangor,378800.0,8437.5,12.844766280206098,Japanese,Klang Valley,SUV
+BMW,BMW 330e,2019.0,5.0,2.0,92500.0,Automatic,Kuala Lumpur,93800.0,18500.0,11.448930795918299,European,Klang Valley,Sedan
+Nissan,Nissan X-Trail,2015.0,9.0,2.5,102500.0,Automatic,Kuala Lumpur,43800.0,11388.888888888889,10.687411927154141,Japanese,Klang Valley,SUV
+Toyota,Toyota Camry,2017.0,7.0,2.0,82500.0,Automatic,Kuala Lumpur,91800.0,11785.714285714286,11.427378469795439,Japanese,Klang Valley,Sedan
+Kia,Kia Cerato,2014.0,10.0,1.6,132500.0,Automatic,Kuala Lumpur,27800.0,13250.0,10.2328272702548,Korean,Klang Valley,Sedan
+Mazda,Mazda 6,2013.0,11.0,2.0,137500.0,Automatic,Kuala Lumpur,38800.0,12500.0,10.566201298475118,Japanese,Klang Valley,Sedan
+Honda,Honda City,2015.0,9.0,1.5,117500.0,Automatic,Kuala Lumpur,38800.0,13055.555555555555,10.566201298475118,Japanese,Klang Valley,Sedan
+BMW,BMW 328i,2013.0,11.0,2.0,127500.0,Automatic,Selangor,69888.0,11590.90909090909,11.154663548170214,European,Klang Valley,Sedan
+BMW,BMW X6,2014.0,10.0,3.0,72500.0,Automatic,Selangor,84888.0,7250.0,11.349099799712105,European,Klang Valley,SUV
+Honda,Honda Accord,2014.0,10.0,2.4,127500.0,Automatic,Kuala Lumpur,49800.0,12750.0,10.815790343132422,Japanese,Klang Valley,Sedan
+Mazda,Mazda 6,2014.0,10.0,2.5,97500.0,Automatic,Kuala Lumpur,45800.0,9750.0,10.732061203925053,Japanese,Klang Valley,Sedan
+Toyota,Toyota Harrier,2014.0,10.0,2.0,92500.0,Automatic,Selangor,99888.0,9250.0,11.511814848463972,Japanese,Klang Valley,SUV
+Mazda,Mazda 6,2019.0,5.0,2.5,107500.0,Automatic,Kuala Lumpur,110800.0,21500.0,11.61549107852535,Japanese,Klang Valley,Sedan
+Volkswagen,Volkswagen Tiguan,2022.0,2.0,1.4,62500.0,Automatic,Kuala Lumpur,135800.0,31250.0,11.81894585784987,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz CLA250,2013.0,11.0,2.0,92500.0,Automatic,Kuala Lumpur,91800.0,8409.09090909091,11.427378469795439,European,Klang Valley,Coupe
+Mercedes-Benz,Mercedes-Benz C180,2018.0,6.0,1.6,67500.0,Automatic,Penang,155800.0,11250.0,11.956334830883424,European,Northern,Sedan
+BMW,BMW 330e,2017.0,7.0,2.0,137500.0,Automatic,Penang,78800.0,19642.85714285714,11.274680966120778,European,Northern,Sedan
+Mercedes-Benz,Mercedes-Benz E250,2017.0,7.0,2.0,102500.0,Automatic,Penang,175800.0,14642.857142857143,12.077107952499174,European,Northern,Sedan
+BMW,BMW X1,2019.0,5.0,2.0,67500.0,Automatic,Penang,125800.0,13500.0,11.74245657234248,European,Northern,SUV
+Toyota,Toyota Alphard,2017.0,7.0,2.5,72500.0,Automatic,Johor,196800.0,10357.142857142857,12.189948344888194,Japanese,Southern,MPV
+Toyota,Toyota Alphard,2015.0,9.0,2.5,97500.0,Automatic,Johor,186800.0,10833.333333333334,12.137799158081608,Japanese,Southern,MPV
+Maxus,Maxus G10,2019.0,5.0,2.0,107500.0,Automatic,Selangor,109900.0,21500.0,11.60733523953139,Chinese,Klang Valley,MPV
+Toyota,Toyota Granace,2020.0,4.0,2.8,12500.0,Automatic,Kuala Lumpur,298000.0,3125.0,12.604852121186608,Japanese,Klang Valley,MPV
+Toyota,Toyota Land Cruiser,2022.0,2.0,3.3,7500.0,Automatic,Kuala Lumpur,588000.0,3750.0,13.28448392755959,Japanese,Klang Valley,SUV
+Toyota,Toyota Harrier,2020.0,4.0,2.0,27500.0,Automatic,Kuala Lumpur,198000.0,6875.0,12.19602736016897,Japanese,Klang Valley,SUV
+Toyota,Toyota Vellfire,2021.0,3.0,2.5,27500.0,Automatic,Kuala Lumpur,236000.0,9166.666666666666,12.371591321286905,Japanese,Klang Valley,MPV
+Toyota,Toyota Vellfire,2019.0,5.0,3.5,42500.0,Automatic,Kuala Lumpur,308000.0,8500.0,12.637858308703688,Japanese,Klang Valley,MPV
+Mazda,Mazda CX-5,2013.0,11.0,2.0,127500.0,Automatic,Selangor,41800.0,11590.90909090909,10.640675541671662,Japanese,Klang Valley,SUV
+BMW,BMW X3,2015.0,9.0,2.0,82500.0,Automatic,Selangor,75888.0,9166.666666666666,11.23702702534448,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz A180,2016.0,8.0,1.6,72500.0,Automatic,Selangor,99888.0,9062.5,11.511814848463972,European,Klang Valley,Hatchback
+Mitsubishi,Mitsubishi Triton,2013.0,11.0,2.5,142500.0,Automatic,Penang,44800.0,12954.545454545454,10.709985739582528,Japanese,Northern,Pickup
+Mercedes-Benz,Mercedes-Benz GLA200,2019.0,5.0,1.6,87500.0,Automatic,Selangor,136800.0,17500.0,11.82628259408539,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C180,2018.0,6.0,1.6,92500.0,Automatic,Selangor,115900.0,15416.666666666666,11.660491657418318,European,Klang Valley,Sedan
+Nissan,Nissan X-Trail,2016.0,8.0,2.5,92500.0,Automatic,Selangor,42999.0,11562.5,10.668955394675699,Japanese,Klang Valley,SUV
+Kia,Kia Rio,2014.0,10.0,1.4,77500.0,Automatic,Kuala Lumpur,22999.0,7750.0,10.043249494911286,Korean,Klang Valley,Hatchback
+BMW,BMW 528i,2012.0,12.0,2.0,107500.0,Automatic,Penang,65800.0,8958.333333333334,11.094390314766315,European,Northern,Sedan
+Toyota,Toyota GR,2020.0,4.0,3.0,17500.0,Automatic,Selangor,329800.0,4375.0,12.70624472124373,Japanese,Klang Valley,Coupe
+Mercedes-Benz,Mercedes-Benz C43 AMG,2018.0,6.0,3.0,42500.0,Automatic,Kuala Lumpur,213800.0,7083.333333333333,12.272800954830618,European,Klang Valley,Sedan
+BMW,BMW 428i,2015.0,9.0,2.0,47500.0,Automatic,Kuala Lumpur,135800.0,5277.777777777777,11.81894585784987,European,Klang Valley,Coupe
+Inokom,Inokom Santa,2013.0,11.0,2.2,97500.0,Automatic,Kuala Lumpur,35800.0,8863.636363636364,10.485731104959568,Korean,Klang Valley,SUV
+Mazda,Mazda CX-5,2020.0,4.0,2.0,107500.0,Automatic,Kuala Lumpur,105800.0,26875.0,11.569315250157509,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz A200,2017.0,7.0,1.6,77500.0,Automatic,Kuala Lumpur,101800.0,11071.42857142857,11.530775206233024,European,Klang Valley,Hatchback
+BMW,BMW 330e,2019.0,5.0,2.0,92500.0,Automatic,Kuala Lumpur,93800.0,18500.0,11.448930795918299,European,Klang Valley,Sedan
+Toyota,Toyota Innova,2017.0,7.0,2.0,97500.0,Automatic,Kuala Lumpur,71800.0,13928.57142857143,11.181653682515929,Japanese,Klang Valley,MPV
+BMW,BMW 330e,2017.0,7.0,2.0,112500.0,Automatic,Kuala Lumpur,73800.0,16071.42857142857,11.209127560632263,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz C350 e,2018.0,6.0,2.0,137500.0,Automatic,Kuala Lumpur,110800.0,22916.666666666668,11.61549107852535,European,Klang Valley,Sedan
+Hyundai,Hyundai Grand Starex,2015.0,9.0,2.5,127500.0,Automatic,Kuala Lumpur,66800.0,14166.666666666666,11.109473329472568,Korean,Klang Valley,MPV
+Inokom,Inokom Santa,2013.0,11.0,2.2,112500.0,Automatic,Kuala Lumpur,35800.0,10227.272727272728,10.485731104959568,Korean,Klang Valley,SUV
+Toyota,Toyota Camry,2017.0,7.0,2.5,112500.0,Automatic,Kuala Lumpur,76800.0,16071.42857142857,11.248972939884327,Japanese,Klang Valley,Sedan
+BMW,BMW 520i,2014.0,10.0,2.0,132500.0,Automatic,Selangor,73800.0,13250.0,11.209127560632263,European,Klang Valley,Sedan
+Honda,Honda City,2019.0,5.0,1.5,52500.0,Automatic,Kuala Lumpur,56800.0,10500.0,10.947309210188068,Japanese,Klang Valley,Sedan
+Honda,Honda Civic,2017.0,7.0,1.8,92500.0,Automatic,Penang,76800.0,13214.285714285714,11.248972939884327,Japanese,Northern,Sedan
+Honda,Honda HR-V,2015.0,9.0,1.8,97500.0,Automatic,Selangor,50800.0,10833.333333333334,10.835671318412196,Japanese,Klang Valley,SUV
+Mazda,Mazda CX-5,2016.0,8.0,2.5,82500.0,Automatic,Selangor,65800.0,10312.5,11.094390314766315,Japanese,Klang Valley,SUV
+Honda,Honda CR-V,2016.0,8.0,2.0,92500.0,Automatic,Selangor,63800.0,11562.5,11.063524143191238,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz GLA200,2019.0,5.0,1.6,62500.0,Automatic,Selangor,137999.0,12500.0,11.835008964139341,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz CLA250,2016.0,8.0,2.0,82500.0,Automatic,Selangor,122999.0,10312.5,11.719939634354555,European,Klang Valley,Coupe
+Mercedes-Benz,Mercedes-Benz GLC200,2018.0,6.0,2.0,82500.0,Automatic,Selangor,149999.0,13750.0,11.918390573078392,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C300,2016.0,8.0,2.0,72500.0,Automatic,Selangor,169999.0,9062.5,12.043553716032399,European,Klang Valley,Coupe
+Audi,Audi Q5,2014.0,10.0,2.0,112500.0,Automatic,Kuala Lumpur,50800.0,11250.0,10.835671318412196,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C300,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,135900.0,11562.5,11.819681958463892,European,Klang Valley,Sedan
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.4,82500.0,Automatic,Kuala Lumpur,76800.0,11785.714285714286,11.248972939884327,Japanese,Klang Valley,Pickup
+Peugeot,Peugeot 3008,2016.0,8.0,1.6,77500.0,Automatic,Kuala Lumpur,25800.0,9687.5,10.158168529848494,European,Klang Valley,SUV
+MINI,MINI Countryman,2014.0,10.0,1.6,112500.0,Automatic,Kuala Lumpur,67800.0,11250.0,11.124332223082254,European,Klang Valley,SUV
+Toyota,Toyota Rush,2013.0,11.0,1.5,107500.0,Automatic,Kuala Lumpur,29800.0,9772.727272727272,10.30229722897745,Japanese,Klang Valley,SUV
+Inokom,Inokom Elantra,2013.0,11.0,1.8,127500.0,Automatic,Kuala Lumpur,25800.0,11590.90909090909,10.158168529848494,Korean,Klang Valley,Sedan
+Audi,Audi A4,2016.0,8.0,2.0,82500.0,Automatic,Kuala Lumpur,109800.0,10312.5,11.606424915484219,European,Klang Valley,Sedan
+Toyota,Toyota Prius C,2013.0,11.0,1.5,137500.0,Automatic,Penang,28800.0,12500.0,10.268165387743457,Japanese,Northern,Hatchback
+BMW,BMW 530i,2017.0,7.0,2.0,92500.0,Automatic,Penang,158800.0,13214.285714285714,11.975407125004564,European,Northern,Sedan
+BMW,BMW 318i,2016.0,8.0,1.5,97500.0,Automatic,Penang,69800.0,12187.5,11.153403615295403,European,Northern,Sedan
+BMW,BMW X3,2019.0,5.0,2.0,82500.0,Automatic,Penang,169800.0,16500.0,12.04238244212355,European,Northern,SUV
+Mercedes-Benz,Mercedes-Benz B200,2013.0,11.0,1.6,127500.0,Automatic,Penang,48000.0,11590.90909090909,10.778977123006351,European,Northern,Hatchback
+Honda,Honda HR-V,2015.0,9.0,1.8,112500.0,Automatic,Selangor,54800.0,12500.0,10.911463720944793,Japanese,Klang Valley,SUV
+Toyota,Toyota Vios,2017.0,7.0,1.5,72500.0,Automatic,Penang,51000.0,10357.142857142857,10.839600519357369,Japanese,Northern,Sedan
+BMW,BMW 528i,2014.0,10.0,2.0,97500.0,Automatic,Penang,98000.0,9750.0,11.49273296168228,European,Northern,Sedan
+Audi,Audi A4,2013.0,11.0,2.0,97500.0,Automatic,Kuala Lumpur,49800.0,8863.636363636364,10.815790343132422,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2013.0,11.0,1.8,147500.0,Automatic,Kuala Lumpur,44800.0,13409.09090909091,10.709985739582528,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,87500.0,Automatic,Johor,141800.0,10937.5,11.862179945241476,European,Southern,Sedan
+Mercedes-Benz,Mercedes-Benz C350 e,2017.0,7.0,2.0,77500.0,Automatic,Selangor,96800.0,11071.42857142857,11.480412603789821,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz CLA180,2016.0,8.0,1.6,107500.0,Automatic,Selangor,124800.0,13437.5,11.734475747705874,European,Klang Valley,Coupe
+BMW,BMW 330e,2018.0,6.0,2.0,112500.0,Automatic,Penang,89800.0,18750.0,11.405351390085748,European,Northern,Sedan
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,107500.0,Automatic,Penang,103800.0,11944.444444444445,11.550230883578887,European,Northern,Coupe
+Mazda,Mazda CX-5,2017.0,7.0,2.0,102500.0,Automatic,Penang,69800.0,14642.857142857143,11.153403615295403,Japanese,Northern,SUV
+BMW,BMW 530i,2017.0,7.0,2.0,107500.0,Automatic,Penang,158800.0,15357.142857142857,11.975407125004564,European,Northern,Sedan
+Honda,Honda Accord,2017.0,7.0,2.0,142500.0,Automatic,Penang,82800.0,20357.14285714286,11.324195417595107,Japanese,Northern,Sedan
+BMW,BMW X3,2018.0,6.0,2.0,147500.0,Automatic,Penang,145800.0,24583.333333333332,11.889997957243736,European,Northern,SUV
+BMW,BMW 330i,2019.0,5.0,2.0,72500.0,Automatic,Penang,189800.0,14500.0,12.153731433847984,European,Northern,Sedan
+BMW,BMW 520i,2019.0,5.0,2.0,77500.0,Automatic,Penang,189800.0,15500.0,12.153731433847984,European,Northern,Sedan
+Mercedes-Benz,Mercedes-Benz C250,2014.0,10.0,2.0,107500.0,Automatic,Kuala Lumpur,109888.0,10750.0,11.607226044390464,European,Klang Valley,Sedan
+Toyota,Toyota GR,2020.0,4.0,2.0,57500.0,Automatic,Penang,268000.0,14375.0,12.498745990829315,Japanese,Northern,Coupe
+Toyota,Toyota Vios,2014.0,10.0,1.5,92500.0,Automatic,Penang,36800.0,9250.0,10.513280297700861,Japanese,Northern,Sedan
+Kia,Kia Cerato,2013.0,11.0,1.6,107500.0,Automatic,Kuala Lumpur,26800.0,9772.727272727272,10.196194479235656,Korean,Klang Valley,Sedan
+Nissan,Nissan Navara,2018.0,6.0,2.5,127500.0,Automatic,Kuala Lumpur,72800.0,21250.0,11.195484970354173,Japanese,Klang Valley,Pickup
+Nissan,Nissan Serena,2015.0,9.0,2.0,137500.0,Automatic,Kuala Lumpur,51800.0,15277.777777777777,10.85516473308054,Japanese,Klang Valley,MPV
+Nissan,Nissan Teana,2015.0,9.0,2.0,72500.0,Automatic,Selangor,45999.0,8055.555555555556,10.736396675471232,Japanese,Klang Valley,Sedan
+BMW,BMW X6,2020.0,4.0,3.0,17500.0,Automatic,Kuala Lumpur,538800.0,4375.0,13.197101579492868,European,Klang Valley,SUV
+Toyota,Toyota Harrier,2021.0,3.0,2.0,17500.0,Automatic,Kuala Lumpur,208000.0,5833.333333333333,12.245298166364206,Japanese,Klang Valley,SUV
+Audi,Audi Q7,2020.0,4.0,3.0,27500.0,Automatic,Kuala Lumpur,438000.0,6875.0,12.989976472461,European,Klang Valley,SUV
+Audi,Audi Q7,2020.0,4.0,3.0,42500.0,Automatic,Kuala Lumpur,438000.0,10625.0,12.989976472461,European,Klang Valley,SUV
+Honda,Honda Accord,2013.0,11.0,2.4,117500.0,Automatic,Penang,49800.0,10681.818181818182,10.815790343132422,Japanese,Northern,Sedan
+Land Rover,Land Rover,2017.0,7.0,5.0,47500.0,Automatic,Kuala Lumpur,650000.0,6785.714285714285,13.384729180332174,European,Klang Valley,SUV
+Honda,Honda Civic,2017.0,7.0,1.8,132500.0,Automatic,Selangor,72800.0,18928.571428571428,11.195484970354173,Japanese,Klang Valley,Sedan
+Volkswagen,Volkswagen Passat,2013.0,11.0,1.8,77500.0,Automatic,Selangor,25800.0,7045.454545454545,10.158168529848494,European,Klang Valley,Sedan
+Toyota,Toyota Harrier,2014.0,10.0,2.0,87500.0,Automatic,Selangor,92999.0,8750.0,11.440354772135393,Japanese,Klang Valley,SUV
+BMW,BMW X3,2018.0,6.0,2.0,57500.0,Automatic,Penang,159800.0,9583.333333333334,11.98168457011701,European,Northern,SUV
+BMW,BMW 318i,2016.0,8.0,1.5,97500.0,Automatic,Penang,69800.0,12187.5,11.153403615295403,European,Northern,Sedan
+Mazda,Mazda CX-3,2016.0,8.0,2.0,87500.0,Automatic,Kuala Lumpur,61800.0,10937.5,11.031674824544641,Japanese,Klang Valley,SUV
+Volvo,Volvo XC90,2016.0,8.0,2.0,82500.0,Automatic,Selangor,139900.0,10312.5,11.848690308590857,European,Klang Valley,SUV
+MINI,MINI Countryman,2013.0,11.0,1.6,97500.0,Automatic,Penang,65800.0,8863.636363636364,11.094390314766315,European,Northern,SUV
+Honda,Honda Jazz,2015.0,9.0,1.5,87500.0,Automatic,Penang,51800.0,9722.222222222223,10.85516473308054,Japanese,Northern,Hatchback
+Honda,Honda Civic,2017.0,7.0,1.8,92500.0,Automatic,Penang,75800.0,13214.285714285714,11.235866764155578,Japanese,Northern,Sedan
+Perodua,Perodua AXIA,2018.0,6.0,1.0,147500.0,Automatic,Penang,27800.0,24583.333333333332,10.2328272702548,National,Northern,Hatchback
+MINI,MINI 3 Door,2019.0,5.0,2.0,42500.0,Automatic,Penang,178800.0,8500.0,12.094028734547074,European,Northern,Hatchback
+Honda,Honda HR-V,2016.0,8.0,1.8,77500.0,Automatic,Penang,56800.0,9687.5,10.947309210188068,Japanese,Northern,SUV
+Honda,Honda Jazz,2014.0,10.0,1.5,97500.0,Automatic,Penang,49800.0,9750.0,10.815790343132422,Japanese,Northern,Hatchback
+Toyota,Toyota Corolla Altis,2015.0,9.0,1.8,92500.0,Automatic,Penang,55800.0,10277.777777777777,10.929547069355774,Japanese,Northern,Sedan
+Proton,Proton Iriz,2020.0,4.0,1.6,57500.0,Automatic,Penang,35800.0,14375.0,10.485731104959568,National,Northern,Hatchback
+Toyota,Toyota Vios,2014.0,10.0,1.5,132500.0,Automatic,Penang,39800.0,13250.0,10.591647316585027,Japanese,Northern,Sedan
+BMW,BMW X3,2015.0,9.0,2.0,142500.0,Automatic,Penang,75800.0,15833.333333333334,11.235866764155578,European,Northern,SUV
+Honda,Honda Accord,2016.0,8.0,2.0,107500.0,Automatic,Penang,78800.0,13437.5,11.274680966120778,Japanese,Northern,Sedan
+Honda,Honda HR-V,2019.0,5.0,1.8,32500.0,Automatic,Penang,83500.0,6500.0,11.332613886815139,Japanese,Northern,SUV
+Toyota,Toyota Hilux,2017.0,7.0,2.4,52500.0,Automatic,Penang,93888.0,7500.0,11.449868512434344,Japanese,Northern,Pickup
+Peugeot,Peugeot 408,2013.0,11.0,2.0,102500.0,Automatic,Selangor,10800.0,9318.181818181818,9.287394001418473,European,Klang Valley,Sedan
+Honda,Honda Civic,2014.0,10.0,1.5,127500.0,Automatic,Kuala Lumpur,24800.0,12750.0,10.118639253920785,Japanese,Klang Valley,Sedan
+Nissan,Nissan Serena,2019.0,5.0,2.0,68476.0,Automatic,Selangor,89900.0,13695.2,11.40646434386837,Japanese,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz E250,2013.0,11.0,2.0,122500.0,Automatic,Selangor,81800.0,11136.363636363636,11.31204474745499,European,Klang Valley,Sedan
+BMW,BMW X1,2014.0,10.0,2.0,77500.0,Automatic,Selangor,54800.0,7750.0,10.911463720944793,European,Klang Valley,SUV
+Nissan,Nissan Grand Livina,2008.0,16.0,1.6,137500.0,Automatic,Selangor,16800.0,8593.75,9.729193687429403,Japanese,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz C250,2010.0,14.0,1.8,147500.0,Automatic,Selangor,35900.0,10535.714285714286,10.488520429241627,European,Klang Valley,Sedan
+BMW,BMW 320i,2014.0,10.0,2.0,112500.0,Automatic,Selangor,62800.0,11250.0,11.047726275896391,European,Klang Valley,Sedan
+Volvo,Volvo S60,2012.0,12.0,1.6,122500.0,Automatic,Kuala Lumpur,22900.0,10208.333333333334,10.038935856711177,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz A45 AMG,2015.0,9.0,2.0,97500.0,Automatic,Kuala Lumpur,142800.0,10833.333333333334,11.869207331664223,European,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz A250,2014.0,10.0,2.0,107500.0,Automatic,Kuala Lumpur,78800.0,10750.0,11.274680966120778,European,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,99800.0,11562.5,11.510933482289435,European,Klang Valley,Sedan
+Honda,Honda City,2017.0,7.0,1.5,102500.0,Automatic,Penang,60800.0,14642.857142857143,11.015361515187424,Japanese,Northern,Sedan
+Ford,Ford Ranger,2013.0,11.0,3.2,127500.0,Automatic,Selangor,43800.0,11590.90909090909,10.687411927154141,American,Klang Valley,Pickup
+Citroen,Citroen C4,2016.0,8.0,1.6,67500.0,Automatic,Selangor,43800.0,8437.5,10.687411927154141,Other,Klang Valley,MPV
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,87500.0,Automatic,Selangor,166800.0,9722.222222222223,12.02455676409265,Japanese,Klang Valley,MPV
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.5,62500.0,Manual,Selangor,51800.0,8928.57142857143,10.85516473308054,Japanese,Klang Valley,Pickup
+Volkswagen,Volkswagen Golf,2013.0,11.0,2.0,77500.0,Automatic,Selangor,81800.0,7045.454545454545,11.31204474745499,European,Klang Valley,Hatchback
+Mazda,Mazda CX-5,2018.0,6.0,2.2,72500.0,Automatic,Penang,89800.0,12083.333333333334,11.405351390085748,Japanese,Northern,SUV
+Subaru,Subaru Forester,2016.0,8.0,2.0,87500.0,Automatic,Selangor,42800.0,10937.5,10.664316745782925,Japanese,Klang Valley,SUV
+Subaru,Subaru XV,2014.0,10.0,2.0,97500.0,Automatic,Penang,36800.0,9750.0,10.513280297700861,Japanese,Northern,SUV
+Honda,Honda CR-V,2018.0,6.0,2.0,62500.0,Automatic,Penang,95800.0,10416.666666666666,11.470028402317833,Japanese,Northern,SUV
+Honda,Honda CR-V,2015.0,9.0,2.0,132500.0,Automatic,Penang,58800.0,14722.222222222223,10.981914140544825,Japanese,Northern,SUV
+Perodua,Perodua Myvi,2016.0,8.0,1.5,97500.0,Automatic,Penang,34800.0,12187.5,10.457401400981889,National,Northern,Hatchback
+Mercedes-Benz,Mercedes-Benz GLA250,2015.0,9.0,2.0,82500.0,Automatic,Penang,110800.0,9166.666666666666,11.61549107852535,European,Northern,SUV
+Volvo,Volvo V40,2016.0,8.0,2.0,82500.0,Automatic,Kuala Lumpur,61800.0,10312.5,11.031674824544641,European,Klang Valley,Hatchback
+Kia,Kia Cerato,2013.0,11.0,2.0,102500.0,Automatic,Kuala Lumpur,28800.0,9318.181818181818,10.268165387743457,Korean,Klang Valley,Sedan
+BMW,BMW X5,2014.0,10.0,3.0,87500.0,Automatic,Johor,108800.0,8750.0,11.597275804538212,European,Southern,SUV
+Mercedes-Benz,Mercedes-Benz GLA200,2015.0,9.0,1.6,82500.0,Automatic,Penang,98500.0,9166.666666666666,11.49782197939291,European,Northern,SUV
+Peugeot,Peugeot 5008,2015.0,9.0,1.6,137500.0,Automatic,Kuala Lumpur,27800.0,15277.777777777777,10.2328272702548,European,Klang Valley,MPV
+Nissan,Nissan Serena,2018.0,6.0,2.0,82500.0,Automatic,Kuala Lumpur,81800.0,13750.0,11.31204474745499,Japanese,Klang Valley,MPV
+BMW,BMW X5,2017.0,7.0,2.0,77500.0,Automatic,Kuala Lumpur,92800.0,11071.42857142857,11.438212694578302,European,Klang Valley,SUV
+Kia,Kia Cerato,2017.0,7.0,1.6,117500.0,Automatic,Kuala Lumpur,49800.0,16785.714285714286,10.815790343132422,Korean,Klang Valley,Sedan
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,77500.0,Automatic,Kuala Lumpur,27888.0,8611.111111111111,10.23598762483351,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz C350 e,2018.0,6.0,2.0,87500.0,Automatic,Penang,109800.0,14583.333333333334,11.606424915484219,European,Northern,Sedan
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,97500.0,Automatic,Selangor,63999.0,16250.0,11.06663836234181,European,Klang Valley,SUV
+Kia,Kia Rio,2017.0,7.0,1.4,77500.0,Automatic,Selangor,22999.0,11071.42857142857,10.043249494911286,Korean,Klang Valley,Sedan
+Subaru,Subaru XV,2013.0,11.0,2.0,92500.0,Automatic,Kuala Lumpur,28700.0,8409.09090909091,10.264687244346277,Japanese,Klang Valley,SUV
+Mazda,Mazda 6,2014.0,10.0,2.0,92500.0,Automatic,Selangor,41999.0,9250.0,10.645424897265505,Japanese,Klang Valley,Sedan
+Mazda,Mazda 6,2015.0,9.0,2.0,97500.0,Automatic,Selangor,62999.0,10833.333333333334,11.05089000537367,Japanese,Klang Valley,Sedan
+Mitsubishi,Mitsubishi ASX,2014.0,10.0,2.0,97500.0,Automatic,Selangor,35999.0,9750.0,10.491274217438248,Japanese,Klang Valley,SUV
+Mazda,Mazda 6,2016.0,8.0,2.0,87500.0,Automatic,Selangor,59999.0,10937.5,11.002099841204238,Japanese,Klang Valley,Sedan
+Honda,Honda Civic,2015.0,9.0,1.8,87500.0,Automatic,Penang,52800.0,9722.222222222223,10.874285408908944,Japanese,Northern,Sedan
+Perodua,Perodua AXIA,2019.0,5.0,1.0,87500.0,Automatic,Selangor,28800.0,17500.0,10.268165387743457,National,Klang Valley,Hatchback
+Toyota,Toyota Hilux,2018.0,6.0,2.4,87500.0,Automatic,Selangor,90800.0,14583.333333333334,11.416425577744599,Japanese,Klang Valley,Pickup
+Honda,Honda City,2015.0,9.0,1.5,87500.0,Automatic,Selangor,45800.0,9722.222222222223,10.732061203925053,Japanese,Klang Valley,Sedan
+Proton,Proton Saga,2014.0,10.0,1.3,97500.0,Automatic,Selangor,15800.0,9750.0,9.6678285081515,National,Klang Valley,Sedan
+Perodua,Perodua Alza,2013.0,11.0,1.5,142500.0,Automatic,Penang,27000.0,12954.545454545454,10.203629181337648,National,Northern,MPV
+Mazda,Mazda 6,2013.0,11.0,2.5,95965.0,Automatic,Selangor,49700.0,8724.09090909091,10.813780332606648,Japanese,Klang Valley,Sedan
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,57500.0,Automatic,Johor,218800.0,11500.0,12.295917919903431,Japanese,Southern,MPV
+Land Rover,Land Rover Range Rover Evoque,2013.0,11.0,2.0,67500.0,Automatic,Johor,88000.0,6136.363636363636,11.385103457032141,European,Southern,SUV
+BMW,BMW 520i,2013.0,11.0,2.0,87500.0,Automatic,Johor,63000.0,7954.545454545455,11.050905878263567,European,Southern,Sedan
+BMW,BMW 530i,2017.0,7.0,2.0,102500.0,Automatic,Selangor,139900.0,14642.857142857143,11.848690308590857,European,Klang Valley,Sedan
+Subaru,Subaru XV,2015.0,9.0,2.0,77500.0,Automatic,Kuala Lumpur,37800.0,8611.111111111111,10.540090836284206,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C200,2012.0,12.0,1.8,87500.0,Automatic,Kuala Lumpur,42800.0,7291.666666666667,10.664316745782925,European,Klang Valley,Sedan
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,27500.0,Automatic,Selangor,247888.0,5500.0,12.420736344307842,Japanese,Klang Valley,MPV
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,32500.0,Automatic,Selangor,238888.0,6500.0,12.383754287883797,Japanese,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,92500.0,Automatic,Selangor,142000.0,18500.0,11.863589378812122,European,Klang Valley,Sedan
+Honda,Honda Civic,2013.0,11.0,2.0,102500.0,Automatic,Kuala Lumpur,39800.0,9318.181818181818,10.591647316585027,Japanese,Klang Valley,Sedan
+Honda,Honda HR-V,2015.0,9.0,1.8,102500.0,Automatic,Penang,49800.0,11388.888888888889,10.815790343132422,Japanese,Northern,SUV
+Volkswagen,Volkswagen Jetta,2014.0,10.0,1.4,92500.0,Automatic,Penang,26800.0,9250.0,10.196194479235656,European,Northern,Sedan
+Mazda,Mazda 2,2016.0,8.0,1.5,87500.0,Automatic,Penang,46800.0,10937.5,10.753659849198824,Japanese,Northern,Sedan
+Mazda,Mazda CX-5,2014.0,10.0,2.0,97500.0,Automatic,Penang,53800.0,9750.0,10.893047333337728,Japanese,Northern,SUV
+Perodua,Perodua Bezza,2017.0,7.0,1.3,112500.0,Automatic,Penang,32800.0,16071.42857142857,10.39821428171237,National,Northern,Sedan
+Nissan,Nissan Sylphy,2014.0,10.0,1.8,122500.0,Automatic,Penang,35800.0,12250.0,10.485731104959568,Japanese,Northern,Sedan
+Honda,Honda CR-V,2017.0,7.0,1.5,87500.0,Automatic,Penang,98800.0,12500.0,11.500863005142227,Japanese,Northern,SUV
+Proton,Proton X70,2019.0,5.0,1.8,87500.0,Automatic,Penang,63800.0,17500.0,11.063524143191238,National,Northern,SUV
+Toyota,Toyota Granace,2020.0,4.0,2.8,17500.0,Automatic,Kuala Lumpur,298000.0,4375.0,12.604852121186608,Japanese,Klang Valley,MPV
+Mazda,Mazda CX-3,2018.0,6.0,2.0,52500.0,Automatic,Selangor,82999.0,8750.0,11.326595886778735,Japanese,Klang Valley,SUV
+MINI,MINI 3 Door,2018.0,6.0,2.0,37500.0,Automatic,Selangor,149999.0,6250.0,11.918390573078392,European,Klang Valley,Hatchback
+Honda,Honda Jazz,2019.0,5.0,1.5,32500.0,Automatic,Selangor,62999.0,6500.0,11.05089000537367,Japanese,Klang Valley,Hatchback
+Honda,Honda Civic,2020.0,4.0,1.8,27500.0,Automatic,Selangor,92999.0,6875.0,11.440354772135393,Japanese,Klang Valley,Sedan
+Nissan,Nissan Almera,2016.0,8.0,1.5,97500.0,Automatic,Selangor,29999.0,12187.5,10.308952660644293,Japanese,Klang Valley,Sedan
+Lexus,Lexus IS250,2015.0,9.0,2.5,82500.0,Automatic,Selangor,139999.0,9166.666666666666,11.84939770159144,Japanese,Klang Valley,Sedan
+Perodua,Perodua Alza,2014.0,10.0,1.5,92500.0,Automatic,Selangor,33800.0,9250.0,10.428245666832275,National,Klang Valley,MPV
+Proton,Proton Preve,2013.0,11.0,1.6,132500.0,Automatic,Selangor,18800.0,12045.454545454546,9.841665338892785,National,Klang Valley,Sedan
+Honda,Honda Accord,2015.0,9.0,2.4,117500.0,Automatic,Selangor,57800.0,13055.555555555555,10.96476135554887,Japanese,Klang Valley,Sedan
+Honda,Honda City,2017.0,7.0,1.5,72500.0,Automatic,Selangor,51800.0,10357.142857142857,10.85516473308054,Japanese,Klang Valley,Sedan
+Proton,Proton Saga,2013.0,11.0,1.3,117500.0,Automatic,Selangor,14300.0,10681.818181818182,9.568084743872936,National,Klang Valley,Sedan
+BMW,BMW X1,2019.0,5.0,2.0,32500.0,Automatic,Johor,115000.0,6500.0,11.652696102959753,European,Southern,SUV
+BMW,BMW 530i,2019.0,5.0,2.0,57500.0,Automatic,Johor,190000.0,11500.0,12.154784614286667,European,Southern,Sedan
+Volkswagen,Volkswagen Tiguan,2019.0,5.0,1.4,67500.0,Automatic,Johor,89800.0,13500.0,11.405351390085748,European,Southern,SUV
+Toyota,Toyota Alphard,2022.0,2.0,2.5,27500.0,Automatic,Kuala Lumpur,238500.0,13750.0,12.38212878217386,Japanese,Klang Valley,MPV
+Kia,Kia Cerato,2013.0,11.0,1.6,142500.0,Automatic,Kuala Lumpur,25800.0,12954.545454545454,10.158168529848494,Korean,Klang Valley,Sedan
+Mazda,Mazda 6,2013.0,11.0,2.5,127500.0,Automatic,Kuala Lumpur,42800.0,11590.90909090909,10.664316745782925,Japanese,Klang Valley,Sedan
+Volkswagen,Volkswagen Beetle,2013.0,11.0,1.2,127500.0,Automatic,Kuala Lumpur,45800.0,11590.90909090909,10.732061203925053,European,Klang Valley,Coupe
+Volkswagen,Volkswagen Beetle,2013.0,11.0,1.2,127500.0,Automatic,Kuala Lumpur,44800.0,11590.90909090909,10.709985739582528,European,Klang Valley,Coupe
+Mercedes-Benz,Mercedes-Benz C200,2017.0,7.0,2.0,57500.0,Automatic,Selangor,133000.0,8214.285714285714,11.798111925972618,European,Klang Valley,Sedan
+Haval,Haval H2,2019.0,5.0,1.5,52500.0,Automatic,Selangor,45800.0,10500.0,10.732061203925053,Chinese,Klang Valley,SUV
+Land Rover,Land Rover Range Rover Sport,2017.0,7.0,5.0,42500.0,Automatic,Kuala Lumpur,499999.0,6071.428571428572,13.122363377404328,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz GLA200,2015.0,9.0,1.6,82500.0,Automatic,Kuala Lumpur,79800.0,9166.666666666666,11.287291314687705,European,Klang Valley,SUV
+Lexus,Lexus RX200t,2017.0,7.0,2.0,67500.0,Automatic,Selangor,219999.0,9642.857142857143,12.301382825334498,Japanese,Klang Valley,SUV
+Ford,Ford MUSTANG,2021.0,3.0,2.3,37500.0,Automatic,Kuala Lumpur,278000.0,12500.0,12.535379989788607,American,Klang Valley,Coupe
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,137500.0,Automatic,Selangor,155800.0,15277.777777777777,11.956334830883424,Japanese,Klang Valley,MPV
+Toyota,Toyota Camry,2017.0,7.0,2.5,87500.0,Automatic,Kuala Lumpur,79800.0,12500.0,11.287291314687705,Japanese,Klang Valley,Sedan
+Volkswagen,Volkswagen Tiguan,2020.0,4.0,1.4,67500.0,Automatic,Kuala Lumpur,85800.0,16875.0,11.359785940419789,European,Klang Valley,SUV
+Kia,Kia Cerato,2013.0,11.0,2.0,127500.0,Automatic,Kuala Lumpur,28800.0,11590.90909090909,10.268165387743457,Korean,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz A250,2014.0,10.0,2.0,107500.0,Automatic,Kuala Lumpur,83800.0,10750.0,11.336200219573199,European,Klang Valley,Hatchback
+Toyota,Toyota Granace,2021.0,3.0,2.8,12500.0,Automatic,Kuala Lumpur,308000.0,4166.666666666667,12.637858308703688,Japanese,Klang Valley,MPV
+Toyota,Toyota Noah,2022.0,2.0,2.0,7500.0,Automatic,Kuala Lumpur,178000.0,3750.0,12.08954444723597,Japanese,Klang Valley,MPV
+Toyota,Toyota Granace,2021.0,3.0,2.8,7500.0,Automatic,Kuala Lumpur,308000.0,2500.0,12.637858308703688,Japanese,Klang Valley,MPV
+Toyota,Toyota Noah,2022.0,2.0,2.0,2500.0,Automatic,Kuala Lumpur,188000.0,1250.0,12.144202560946876,Japanese,Klang Valley,MPV
+Lexus,Lexus RX300,2021.0,3.0,2.0,17500.0,Automatic,Kuala Lumpur,298000.0,5833.333333333333,12.604852121186608,Japanese,Klang Valley,SUV
+Toyota,Toyota Noah,2022.0,2.0,2.0,2500.0,Automatic,Kuala Lumpur,178000.0,1250.0,12.08954444723597,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,12500.0,Automatic,Kuala Lumpur,285000.0,4166.666666666667,12.560247968016562,Japanese,Klang Valley,MPV
+Perodua,Perodua Myvi,2014.0,10.0,1.3,77500.0,Manual,Kuala Lumpur,16800.0,7750.0,9.729193687429403,National,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz A250,2013.0,11.0,2.0,87500.0,Automatic,Selangor,73888.0,7954.545454545455,11.21031924606004,European,Klang Valley,Hatchback
+Mazda,Mazda 2,2015.0,9.0,1.5,107500.0,Automatic,Penang,41800.0,11944.444444444445,10.640675541671662,Japanese,Northern,Sedan
+Proton,Proton Perdana,2015.0,9.0,2.0,97500.0,Automatic,Penang,37800.0,10833.333333333334,10.540090836284206,National,Northern,Sedan
+Volkswagen,Volkswagen Jetta,2013.0,11.0,1.4,122500.0,Automatic,Penang,22800.0,11136.363636363636,10.034559673629849,European,Northern,Sedan
+MINI,MINI Clubman,2017.0,7.0,2.0,42500.0,Automatic,Selangor,188888.0,6071.428571428572,12.148914819925347,European,Klang Valley,Wagon
+Mazda,Mazda CX-8,2021.0,3.0,2.5,72500.0,Automatic,Kuala Lumpur,135800.0,24166.666666666668,11.81894585784987,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C350 e,2016.0,8.0,2.0,97500.0,Automatic,Kuala Lumpur,99999.0,12187.5,11.512925464970229,European,Klang Valley,Sedan
+Audi,Audi Q3,2016.0,8.0,1.4,77500.0,Automatic,Selangor,69588.0,9687.5,11.150361787854917,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz A45 AMG,2015.0,9.0,2.0,82500.0,Automatic,Selangor,163800.0,9166.666666666666,12.006407555388575,European,Klang Valley,Hatchback
+Renault,Renault Koleos,2016.0,8.0,2.5,62500.0,Automatic,Selangor,58888.0,7812.5,10.983409594982758,European,Klang Valley,SUV
+Proton,Proton Saga,2014.0,10.0,1.3,107500.0,Automatic,Selangor,15800.0,10750.0,9.6678285081515,National,Klang Valley,Sedan
+Proton,Proton Saga,2019.0,5.0,1.3,72500.0,Automatic,Selangor,27800.0,14500.0,10.2328272702548,National,Klang Valley,Sedan
+Honda,Honda City,2016.0,8.0,1.5,87500.0,Automatic,Selangor,45800.0,10937.5,10.732061203925053,Japanese,Klang Valley,Sedan
+Perodua,Perodua Myvi,2018.0,6.0,1.3,67500.0,Automatic,Selangor,37800.0,11250.0,10.540090836284206,National,Klang Valley,Hatchback
+Honda,Honda Accord,2013.0,11.0,2.0,132500.0,Automatic,Penang,44800.0,12045.454545454546,10.709985739582528,Japanese,Northern,Sedan
+Toyota,Toyota Vios,2013.0,11.0,1.5,117500.0,Automatic,Selangor,31999.0,10681.818181818182,10.373491181781864,Japanese,Klang Valley,Sedan
+Land Rover,Land Rover Range Rover Sport,2014.0,10.0,3.0,87500.0,Automatic,Selangor,199999.0,8750.0,12.206072645530174,European,Klang Valley,SUV
+Kia,Kia Sportage,2014.0,10.0,2.0,122500.0,Automatic,Selangor,37999.0,12250.0,10.545341438708522,Korean,Klang Valley,SUV
+Kia,Kia Optima K5,2013.0,11.0,2.0,97500.0,Automatic,Selangor,36999.0,8863.636363636364,10.51867319162636,Korean,Klang Valley,Sedan
+Hyundai,Hyundai Tucson,2014.0,10.0,2.0,92500.0,Automatic,Selangor,35999.0,9250.0,10.491274217438248,Korean,Klang Valley,SUV
+Volkswagen,Volkswagen Golf,2013.0,11.0,2.0,102500.0,Automatic,Selangor,85888.0,9318.181818181818,11.360811043893564,European,Klang Valley,Hatchback
+BMW,BMW 320i,2015.0,9.0,2.0,82500.0,Automatic,Johor,79800.0,9166.666666666666,11.287291314687705,European,Southern,Sedan
+Honda,Honda Civic,2019.0,5.0,1.8,72500.0,Automatic,Johor,89800.0,14500.0,11.405351390085748,Japanese,Southern,Sedan
+Honda,Honda Civic,2016.0,8.0,1.5,67500.0,Automatic,Johor,86800.0,8437.5,11.371373421319406,Japanese,Southern,Sedan
+Mercedes-Benz,Mercedes-Benz A200,2014.0,10.0,1.6,97500.0,Automatic,Johor,75800.0,9750.0,11.235866764155578,European,Southern,Hatchback
+Proton,Proton Perdana,2017.0,7.0,2.4,72500.0,Automatic,Kuala Lumpur,44800.0,10357.142857142857,10.709985739582528,National,Klang Valley,Sedan
+Mitsubishi,Mitsubishi Triton,2020.0,4.0,2.4,92500.0,Automatic,Kuala Lumpur,91800.0,23125.0,11.427378469795439,Japanese,Klang Valley,Pickup
+Honda,Honda Accord,2016.0,8.0,2.0,82500.0,Automatic,Kuala Lumpur,56800.0,10312.5,10.947309210188068,Japanese,Klang Valley,Sedan
+Volkswagen,Volkswagen Passat,2017.0,7.0,1.8,57500.0,Automatic,Kuala Lumpur,53800.0,8214.285714285714,10.893047333337728,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,57500.0,Automatic,Kuala Lumpur,151800.0,11500.0,11.930325731537252,European,Klang Valley,Sedan
+Honda,Honda City,2014.0,10.0,1.5,142500.0,Automatic,Kuala Lumpur,35800.0,14250.0,10.485731104959568,Japanese,Klang Valley,Sedan
+Peugeot,Peugeot 208,2014.0,10.0,1.6,97500.0,Automatic,Penang,19800.0,9750.0,9.893487720457795,European,Northern,Hatchback
+BMW,BMW X1,2017.0,7.0,2.0,122500.0,Automatic,Penang,88800.0,17500.0,11.394153190178114,European,Northern,SUV
+Mercedes-Benz,Mercedes-Benz GLC200,2017.0,7.0,2.0,87500.0,Automatic,Penang,159800.0,12500.0,11.98168457011701,European,Northern,SUV
+Honda,Honda Jazz,2018.0,6.0,1.5,87500.0,Automatic,Penang,59800.0,14583.333333333334,10.998777662206932,Japanese,Northern,Hatchback
+MINI,MINI Countryman,2017.0,7.0,2.0,87500.0,Automatic,Penang,136800.0,12500.0,11.82628259408539,European,Northern,SUV
+Audi,Audi Q5,2014.0,10.0,2.0,87500.0,Automatic,Selangor,45800.0,8750.0,10.732061203925053,European,Klang Valley,SUV
+Toyota,Toyota Harrier,2015.0,9.0,2.0,82500.0,Automatic,Kuala Lumpur,94800.0,9166.666666666666,11.459535236710686,Japanese,Klang Valley,SUV
+Mitsubishi,Mitsubishi ASX,2014.0,10.0,2.0,92500.0,Automatic,Selangor,33999.0,9250.0,10.4341158035983,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz E300,2015.0,9.0,2.1,132500.0,Automatic,Johor,65800.0,14722.222222222223,11.094390314766315,European,Southern,Sedan
+Hyundai,Hyundai Sonata,2013.0,11.0,2.0,107500.0,Automatic,Selangor,27999.0,9772.727272727272,10.239959789157341,Korean,Klang Valley,Sedan
+Proton,Proton X70,2020.0,4.0,1.8,72500.0,Automatic,Selangor,72800.0,18125.0,11.195484970354173,National,Klang Valley,SUV
+Isuzu,Isuzu D-Max,2016.0,8.0,2.5,77500.0,Manual,Selangor,53800.0,9687.5,10.893047333337728,Japanese,Klang Valley,Pickup
+Toyota,Toyota Granace,2020.0,4.0,2.8,32500.0,Automatic,Kuala Lumpur,298000.0,8125.0,12.604852121186608,Japanese,Klang Valley,MPV
+Audi,Audi Q7,2020.0,4.0,3.0,37500.0,Automatic,Kuala Lumpur,438000.0,9375.0,12.989976472461,European,Klang Valley,SUV
+Mazda,Mazda 3,2016.0,8.0,2.0,107500.0,Automatic,Penang,49900.0,13437.5,10.817796321618971,Japanese,Northern,Sedan
+Honda,Honda HR-V,2015.0,9.0,1.8,107500.0,Automatic,Penang,54800.0,11944.444444444445,10.911463720944793,Japanese,Northern,SUV
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,107500.0,Automatic,Penang,101800.0,11944.444444444445,11.530775206233024,European,Northern,Coupe
+Toyota,Toyota Vios,2014.0,10.0,1.5,92500.0,Automatic,Penang,43800.0,9250.0,10.687411927154141,Japanese,Northern,Sedan
+MINI,MINI 2.0,2017.0,7.0,2.0,57500.0,Automatic,Penang,158800.0,8214.285714285714,11.975407125004564,European,Northern,Convertible
+Honda,Honda City,2014.0,10.0,1.5,77500.0,Automatic,Penang,39800.0,7750.0,10.591647316585027,Japanese,Northern,Sedan
+Mazda,Mazda CX-5,2016.0,8.0,2.0,132500.0,Automatic,Selangor,63999.0,16562.5,11.06663836234181,Japanese,Klang Valley,SUV
+Toyota,Toyota Harrier,2014.0,10.0,2.0,82500.0,Automatic,Selangor,104999.0,8250.0,11.56171562913966,Japanese,Klang Valley,SUV
+BMW,BMW 330e,2018.0,6.0,2.0,102500.0,Automatic,Penang,89800.0,17083.333333333332,11.405351390085748,European,Northern,Sedan
+Honda,Honda Jazz,2017.0,7.0,1.5,107500.0,Automatic,Penang,56800.0,15357.142857142857,10.947309210188068,Japanese,Northern,Hatchback
+Lexus,Lexus RX300,2018.0,6.0,2.0,107500.0,Automatic,Penang,218000.0,17916.666666666668,12.292254928916668,Japanese,Northern,SUV
+Honda,Honda Jazz,2015.0,9.0,1.5,87500.0,Automatic,Selangor,49999.0,9722.222222222223,10.819778284410283,Japanese,Klang Valley,Hatchback
+Toyota,Toyota Vios,2014.0,10.0,1.5,92500.0,Automatic,Selangor,37999.0,9250.0,10.545341438708522,Japanese,Klang Valley,Sedan
+Nissan,Nissan X-Trail,2015.0,9.0,2.0,77500.0,Automatic,Selangor,44800.0,8611.111111111111,10.709985739582528,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz E250,2017.0,7.0,2.0,52500.0,Automatic,Penang,185000.0,7500.0,12.128116509451258,European,Northern,Sedan
+Toyota,Toyota Alphard,2014.0,10.0,2.4,142500.0,Automatic,Penang,109800.0,14250.0,11.606424915484219,Japanese,Northern,MPV
+Honda,Honda Civic,2013.0,11.0,2.0,97500.0,Automatic,Penang,39800.0,8863.636363636364,10.591647316585027,Japanese,Northern,Sedan
+BMW,BMW X5,2015.0,9.0,3.0,87500.0,Automatic,Johor,125800.0,9722.222222222223,11.74245657234248,European,Southern,SUV
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,72500.0,Automatic,Kuala Lumpur,62800.0,12083.333333333334,11.047726275896391,European,Klang Valley,SUV
+BMW,BMW 320i,2014.0,10.0,2.0,122500.0,Automatic,Penang,64800.0,12250.0,11.079076314320059,European,Northern,Sedan
+Mazda,Mazda CX-3,2016.0,8.0,2.0,42500.0,Automatic,Johor,59999.0,5312.5,11.002099841204238,Japanese,Southern,SUV
+BMW,BMW 330e,2017.0,7.0,2.0,67500.0,Automatic,Johor,79999.0,9642.857142857143,11.289781913656018,European,Southern,Sedan
+Nissan,Nissan Navara,2012.0,12.0,2.5,107500.0,Automatic,Kuala Lumpur,33800.0,8958.333333333334,10.428245666832275,Japanese,Klang Valley,Pickup
+BMW,BMW X6,2017.0,7.0,3.0,117500.0,Automatic,Kuala Lumpur,178000.0,16785.714285714286,12.08954444723597,European,Klang Valley,SUV
+BMW,BMW 530e,2019.0,5.0,2.0,42500.0,Automatic,Johor,162000.0,8500.0,11.995357787034976,European,Southern,Sedan
+Mitsubishi,Mitsubishi Triton,2016.0,8.0,2.4,72500.0,Automatic,Kuala Lumpur,65800.0,9062.5,11.094390314766315,Japanese,Klang Valley,Pickup
+BMW,BMW 328i,2015.0,9.0,2.0,122500.0,Automatic,Kuala Lumpur,79800.0,13611.111111111111,11.287291314687705,European,Klang Valley,Sedan
+Honda,Honda City,2018.0,6.0,1.5,112500.0,Automatic,Kuala Lumpur,58800.0,18750.0,10.981914140544825,Japanese,Klang Valley,Sedan
+Mitsubishi,Mitsubishi Triton,2018.0,6.0,2.4,107500.0,Automatic,Penang,77000.0,17916.666666666668,11.251573687764477,Japanese,Northern,Pickup
+Honda,Honda City,2019.0,5.0,1.5,52500.0,Automatic,Kuala Lumpur,59800.0,10500.0,10.998777662206932,Japanese,Klang Valley,Sedan
+Porsche,Porsche Cayenne,2019.0,5.0,2.9,12500.0,Automatic,Kuala Lumpur,638800.0,2500.0,13.36734826075696,European,Klang Valley,Coupe
+Honda,Honda City,2014.0,10.0,1.5,97500.0,Automatic,Selangor,39800.0,9750.0,10.591647316585027,Japanese,Klang Valley,Sedan
+Mazda,Mazda CX-5,2014.0,10.0,2.0,92500.0,Automatic,Selangor,47800.0,9250.0,10.774801838762809,Japanese,Klang Valley,SUV
+Mazda,Mazda 6,2013.0,11.0,2.0,92500.0,Automatic,Melaka,48800.0,8409.09090909091,10.795506083434564,Japanese,Southern,Sedan
+Porsche,Porsche Macan,2015.0,9.0,3.0,92500.0,Automatic,Selangor,189900.0,10277.777777777777,12.15425816271595,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C180,2016.0,8.0,1.6,47500.0,Automatic,Penang,105000.0,5937.5,11.561725152903833,European,Northern,Sedan
+Toyota,Toyota Harrier,2015.0,9.0,2.0,66000.0,Automatic,Selangor,100000.0,7333.333333333333,11.51293546492023,Japanese,Klang Valley,SUV
+Lexus,Lexus ES250,2014.0,10.0,2.5,82500.0,Automatic,Selangor,85800.0,8250.0,11.359785940419789,Japanese,Klang Valley,Sedan
+Nissan,Nissan Navara,2015.0,9.0,2.5,72500.0,Manual,Selangor,45800.0,8055.555555555556,10.732061203925053,Japanese,Klang Valley,Pickup
+Nissan,Nissan Navara,2018.0,6.0,2.5,67500.0,Manual,Selangor,54800.0,11250.0,10.911463720944793,Japanese,Klang Valley,Pickup
+Toyota,Toyota Vellfire,2014.0,10.0,3.5,77500.0,Automatic,Penang,112000.0,7750.0,11.626263078808801,Japanese,Northern,MPV
+Lexus,Lexus RX350,2013.0,11.0,3.5,132500.0,Automatic,Selangor,79900.0,12045.454545454546,11.288543647320601,Japanese,Klang Valley,SUV
+Mazda,Mazda CX-5,2014.0,10.0,2.0,147500.0,Automatic,Selangor,39900.0,14750.0,10.594156665220533,Japanese,Klang Valley,SUV
+Nissan,Nissan Serena,2019.0,5.0,2.0,112500.0,Automatic,Kuala Lumpur,90800.0,22500.0,11.416425577744599,Japanese,Klang Valley,MPV
+Audi,Audi A3,2015.0,9.0,1.4,57500.0,Automatic,Johor,55999.0,6388.888888888889,10.933106969717286,European,Southern,Sedan
+Toyota,Toyota Alphard,2020.0,4.0,2.5,67500.0,Automatic,Kuala Lumpur,235000.0,16875.0,12.367345048436391,Japanese,Klang Valley,MPV
+Mazda,Mazda 6,2015.0,9.0,2.5,102500.0,Automatic,Kuala Lumpur,75800.0,11388.888888888889,11.235866764155578,Japanese,Klang Valley,Sedan
+Mazda,Mazda 6,2017.0,7.0,2.5,62500.0,Automatic,Johor,89999.0,8928.57142857143,11.407564949312402,Japanese,Southern,Sedan
+Toyota,Toyota Sienta,2016.0,8.0,1.5,72500.0,Automatic,Selangor,53800.0,9062.5,10.893047333337728,Japanese,Klang Valley,MPV
+Honda,Honda City,2013.0,11.0,1.5,92500.0,Automatic,Selangor,25999.0,8409.09090909091,10.165851817003619,Japanese,Klang Valley,Sedan
+Audi,Audi A3,2014.0,10.0,1.4,147500.0,Automatic,Selangor,43800.0,14750.0,10.687411927154141,European,Klang Valley,Sedan
+Land Rover,Land Rover,2015.0,9.0,5.0,97500.0,Automatic,Kuala Lumpur,268686.0,10833.333333333334,12.501302412339022,European,Klang Valley,SUV
+Ford,Ford Ranger,2014.0,10.0,2.2,102500.0,Manual,Selangor,42800.0,10250.0,10.664316745782925,American,Klang Valley,Pickup
+Ford,Ford Ranger,2015.0,9.0,2.2,87500.0,Manual,Selangor,49800.0,9722.222222222223,10.815790343132422,American,Klang Valley,Pickup
+Peugeot,Peugeot 3008,2015.0,9.0,1.6,72500.0,Automatic,Selangor,26800.0,8055.555555555556,10.196194479235656,European,Klang Valley,SUV
+Toyota,Toyota Harrier,2015.0,9.0,2.0,77500.0,Automatic,Selangor,91888.0,8611.111111111111,11.428336605858721,Japanese,Klang Valley,SUV
+Nissan,Nissan Navara,2016.0,8.0,2.5,87500.0,Manual,Selangor,46800.0,10937.5,10.753659849198824,Japanese,Klang Valley,Pickup
+Honda,Honda Accord,2014.0,10.0,2.0,112500.0,Automatic,Penang,53800.0,11250.0,10.893047333337728,Japanese,Northern,Sedan
+Mercedes-Benz,Mercedes-Benz E200,2014.0,10.0,2.0,82500.0,Automatic,Penang,86800.0,8250.0,11.371373421319406,European,Northern,Sedan
+Audi,Audi A6,2013.0,11.0,2.0,132500.0,Automatic,Selangor,41888.0,12045.454545454546,10.642778541610305,European,Klang Valley,Sedan
+BMW,BMW 320i,2013.0,11.0,2.0,92500.0,Automatic,Selangor,50888.0,8409.09090909091,10.837402069163833,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz GLC43,2018.0,6.0,3.0,97500.0,Automatic,Selangor,187999.0,16250.0,12.144197241812087,European,Klang Valley,SUV
+Nissan,Nissan Serena,2015.0,9.0,2.0,107500.0,Automatic,Selangor,56800.0,11944.444444444445,10.947309210188068,Japanese,Klang Valley,MPV
+Honda,Honda HR-V,2016.0,8.0,1.8,82500.0,Automatic,Kuala Lumpur,46800.0,10312.5,10.753659849198824,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz A200,2018.0,6.0,1.3,97500.0,Automatic,Selangor,136800.0,16250.0,11.82628259408539,European,Klang Valley,Hatchback
+Audi,Audi A7,2018.0,6.0,3.0,42500.0,Automatic,Perak,329800.0,7083.333333333333,12.70624472124373,European,Northern,Hatchback
+Toyota,Toyota Vellfire,2013.0,11.0,3.5,97500.0,Automatic,Selangor,86888.0,8863.636363636364,11.37238672096279,Japanese,Klang Valley,MPV
+Kia,Kia Sportage,2018.0,6.0,2.0,47500.0,Automatic,Penang,68800.0,7916.666666666667,11.138973558699526,Korean,Northern,SUV
+Perodua,Perodua AXIA,2017.0,7.0,1.0,92500.0,Automatic,Penang,32800.0,13214.285714285714,10.39821428171237,National,Northern,Hatchback
+Honda,Honda City,2019.0,5.0,1.5,77500.0,Automatic,Penang,62800.0,15500.0,11.047726275896391,Japanese,Northern,Sedan
+Perodua,Perodua Myvi,2020.0,4.0,1.5,72500.0,Automatic,Penang,48800.0,18125.0,10.795506083434564,National,Northern,Hatchback
+BMW,BMW X1,2016.0,8.0,2.0,87500.0,Automatic,Penang,82800.0,10937.5,11.324195417595107,European,Northern,SUV
+Lexus,Lexus RX300,2020.0,4.0,2.0,12500.0,Automatic,Kuala Lumpur,288000.0,3125.0,12.570719231334277,Japanese,Klang Valley,SUV
+Toyota,Toyota Alphard,2019.0,5.0,2.5,22500.0,Automatic,Selangor,248888.0,4500.0,12.424762292923475,Japanese,Klang Valley,MPV
+Porsche,Porsche Cayenne,2019.0,5.0,2.9,12500.0,Automatic,Kuala Lumpur,638800.0,2500.0,13.36734826075696,European,Klang Valley,SUV
+Lexus,Lexus RX300,2020.0,4.0,2.0,32500.0,Automatic,Selangor,289000.0,8125.0,12.574185427296195,Japanese,Klang Valley,SUV
+Toyota,Toyota Rush,2019.0,5.0,1.5,117500.0,Automatic,Kuala Lumpur,61800.0,23500.0,11.031674824544641,Japanese,Klang Valley,SUV
+Honda,Honda Civic,2017.0,7.0,1.8,112500.0,Automatic,Kuala Lumpur,70800.0,16071.42857142857,11.167628403875849,Japanese,Klang Valley,Sedan
+Mazda,Mazda CX-5,2018.0,6.0,2.5,72500.0,Automatic,Selangor,98800.0,12083.333333333334,11.500863005142227,Japanese,Klang Valley,SUV
+Toyota,Toyota Noah,2018.0,6.0,2.0,32500.0,Automatic,Selangor,141800.0,5416.666666666667,11.862179945241476,Japanese,Klang Valley,MPV
+Toyota,Toyota Hilux,2016.0,8.0,2.5,82500.0,Manual,Kuala Lumpur,55800.0,10312.5,10.929547069355774,Japanese,Klang Valley,Pickup
+Volkswagen,Volkswagen Tiguan,2021.0,3.0,1.4,47500.0,Automatic,Kuala Lumpur,116800.0,15833.333333333334,11.66822691098345,European,Klang Valley,SUV
+Proton,Proton Iriz,2020.0,4.0,1.6,42500.0,Automatic,Kuala Lumpur,33800.0,10625.0,10.428245666832275,National,Klang Valley,Hatchback
+Perodua,Perodua AXIA,2020.0,4.0,1.0,72500.0,Automatic,Kuala Lumpur,26800.0,18125.0,10.196194479235656,National,Klang Valley,Hatchback
+Toyota,Toyota Fortuner,2017.0,7.0,2.7,77500.0,Automatic,Selangor,115888.0,11071.42857142857,11.660388115419002,Japanese,Klang Valley,SUV
+Nissan,Nissan Serena,2015.0,9.0,2.0,77500.0,Automatic,Kuala Lumpur,51800.0,8611.111111111111,10.85516473308054,Japanese,Klang Valley,MPV
+Toyota,Toyota Vellfire,2013.0,11.0,3.5,122500.0,Automatic,Kuala Lumpur,79800.0,11136.363636363636,11.287291314687705,Japanese,Klang Valley,MPV
+Land Rover,Land Rover Range Rover Sport,2019.0,5.0,3.0,32500.0,Automatic,Kuala Lumpur,355800.0,6500.0,12.782126864777657,European,Klang Valley,SUV
+Isuzu,Isuzu D-Max,2013.0,11.0,2.5,112500.0,Automatic,Penang,49800.0,10227.272727272728,10.815790343132422,Japanese,Northern,Pickup
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,57500.0,Automatic,Penang,59800.0,5750.0,10.998777662206932,European,Northern,Coupe
+Honda,Honda Accord,2016.0,8.0,2.0,82500.0,Automatic,Johor,79800.0,10312.5,11.287291314687705,Japanese,Southern,Sedan
+Nissan,Nissan Teana,2014.0,10.0,2.0,92500.0,Automatic,Penang,46800.0,9250.0,10.753659849198824,Japanese,Northern,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2013.0,11.0,1.8,122500.0,Automatic,Penang,53800.0,11136.363636363636,10.893047333337728,European,Northern,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2018.0,6.0,1.5,92500.0,Automatic,Johor,151000.0,15416.666666666666,11.92504173829169,European,Southern,Sedan
+Toyota,Toyota Harrier,2017.0,7.0,2.0,42500.0,Automatic,Selangor,159888.0,6071.428571428572,11.982235103460077,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,72500.0,Automatic,Penang,169800.0,14500.0,12.04238244212355,European,Northern,Sedan
+BMW,BMW 740Le,2019.0,5.0,3.0,32500.0,Automatic,Selangor,310000.0,6500.0,12.644330802262578,European,Klang Valley,Sedan
+Honda,Honda HR-V,2015.0,9.0,1.8,107500.0,Automatic,Penang,52800.0,11944.444444444445,10.874285408908944,Japanese,Northern,SUV
+Land Rover,Land Rover Range Rover Evoque,2013.0,11.0,2.0,107500.0,Automatic,Penang,78800.0,9772.727272727272,11.274680966120778,European,Northern,SUV
+Mercedes-Benz,Mercedes-Benz GLE43,2019.0,5.0,3.0,12500.0,Automatic,Kuala Lumpur,415000.0,2500.0,12.936036208848487,European,Klang Valley,Coupe
+BMW,BMW X4,2016.0,8.0,2.0,92500.0,Automatic,Selangor,119888.0,11562.5,11.694321593687683,European,Klang Valley,SUV
+Perodua,Perodua Alza,2019.0,5.0,1.5,92500.0,Automatic,Penang,49800.0,18500.0,10.815790343132422,National,Northern,MPV
+Perodua,Perodua Myvi,2016.0,8.0,1.5,62500.0,Automatic,Penang,34900.0,7812.5,10.460270761075149,National,Northern,Hatchback
+Honda,Honda Accord,2016.0,8.0,2.0,77500.0,Automatic,Penang,75000.0,9687.5,11.225256725762893,Japanese,Northern,Sedan
+Ford,Ford MUSTANG,2016.0,8.0,2.3,72500.0,Automatic,Selangor,169999.0,9062.5,12.043553716032399,American,Klang Valley,Coupe
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,57500.0,Automatic,Johor,115999.0,7187.5,11.661345470088502,European,Southern,Sedan
+Suzuki,Suzuki Grand Vitara,2012.0,12.0,2.0,122500.0,Automatic,Kuala Lumpur,20800.0,10208.333333333334,9.942756341456828,Japanese,Klang Valley,SUV
+Toyota,Toyota Sienta,2017.0,7.0,1.5,77500.0,Automatic,Penang,63800.0,11071.42857142857,11.063524143191238,Japanese,Northern,MPV
+Lexus,Lexus CT200h,2013.0,11.0,1.8,137500.0,Automatic,Kuala Lumpur,45800.0,12500.0,10.732061203925053,Japanese,Klang Valley,Hatchback
+Perodua,Perodua Myvi,2018.0,6.0,1.5,82500.0,Automatic,Penang,44800.0,13750.0,10.709985739582528,National,Northern,Hatchback
+Lexus,Lexus NX200t,2016.0,8.0,2.0,122500.0,Automatic,Penang,148800.0,15312.5,11.910365121788654,Japanese,Northern,SUV
+Kia,Kia Rio,2013.0,11.0,1.4,92500.0,Automatic,Penang,29800.0,8409.09090909091,10.30229722897745,Korean,Northern,Hatchback
+Honda,Honda HR-V,2015.0,9.0,1.8,132500.0,Automatic,Penang,61800.0,14722.222222222223,11.031674824544641,Japanese,Northern,SUV
+BMW,BMW 330i,2021.0,3.0,2.0,92500.0,Automatic,Selangor,210000.0,30833.333333333332,12.25486757159303,European,Klang Valley,Sedan
+BMW,BMW M135i,2022.0,2.0,2.0,12500.0,Automatic,Selangor,320000.0,6250.0,12.676079399771027,European,Klang Valley,Hatchback
+Mitsubishi,Mitsubishi Triton,2017.0,7.0,2.4,72500.0,Automatic,Selangor,72999.0,10357.142857142857,11.198214720130528,Japanese,Klang Valley,Pickup
+Lexus,Lexus RX350,2017.0,7.0,3.5,67500.0,Automatic,Selangor,238888.0,9642.857142857143,12.383754287883797,Japanese,Klang Valley,SUV
+Volvo,Volvo XC60,2015.0,9.0,2.0,92500.0,Automatic,Selangor,76888.0,10277.777777777777,11.250118102349248,European,Klang Valley,SUV
+Mazda,Mazda CX-5,2018.0,6.0,2.0,102500.0,Automatic,Selangor,96800.0,17083.333333333332,11.480412603789821,Japanese,Klang Valley,SUV
+BMW,BMW X3,2019.0,5.0,2.0,72500.0,Automatic,Kuala Lumpur,168500.0,14500.0,12.034696963475044,European,Klang Valley,SUV
+Honda,Honda City,2013.0,11.0,1.5,97500.0,Automatic,Selangor,27999.0,8863.636363636364,10.239959789157341,Japanese,Klang Valley,Sedan
+Perodua,Perodua Myvi,2020.0,4.0,1.5,67500.0,Automatic,Kuala Lumpur,39800.0,16875.0,10.591647316585027,National,Klang Valley,Hatchback
+BMW,BMW 318i,2018.0,6.0,1.5,72500.0,Automatic,Kuala Lumpur,83800.0,12083.333333333334,11.336200219573199,European,Klang Valley,Sedan
+Peugeot,Peugeot 2008,2014.0,10.0,1.6,122500.0,Automatic,Kuala Lumpur,20800.0,12250.0,9.942756341456828,European,Klang Valley,SUV
+Mazda,Mazda CX-5,2018.0,6.0,2.2,62500.0,Automatic,Kuala Lumpur,80800.0,10416.666666666666,11.299744620670225,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz E250,2015.0,9.0,2.0,87500.0,Automatic,Kuala Lumpur,97800.0,9722.222222222223,11.49069008091951,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2018.0,6.0,2.0,132500.0,Automatic,Kuala Lumpur,133800.0,22083.333333333332,11.80410890048989,European,Klang Valley,Sedan
+Perodua,Perodua AXIA,2014.0,10.0,1.0,57500.0,Automatic,Selangor,24800.0,5750.0,10.118639253920785,National,Klang Valley,Hatchback
+Proton,Proton Saga,2013.0,11.0,1.3,97500.0,Automatic,Selangor,14800.0,8863.636363636364,9.60245002503719,National,Klang Valley,Sedan
+Proton,Proton Inspira,2014.0,10.0,2.0,92500.0,Automatic,Kuala Lumpur,26800.0,9250.0,10.196194479235656,National,Klang Valley,Sedan
+Honda,Honda CR-V,2015.0,9.0,2.0,102500.0,Automatic,Selangor,60800.0,11388.888888888889,11.015361515187424,Japanese,Klang Valley,SUV
+Toyota,Toyota Vellfire,2018.0,6.0,3.5,87500.0,Automatic,Kuala Lumpur,198500.0,14583.333333333334,12.198549416880068,Japanese,Klang Valley,MPV
+Hyundai,Hyundai Sonata,2014.0,10.0,2.0,122500.0,Automatic,Kuala Lumpur,29800.0,12250.0,10.30229722897745,Korean,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz E300,2015.0,9.0,2.1,87500.0,Automatic,Selangor,59999.0,9722.222222222223,11.002099841204238,European,Klang Valley,Sedan
+Perodua,Perodua Alza,2015.0,9.0,1.5,87500.0,Automatic,Selangor,37999.0,9722.222222222223,10.545341438708522,National,Klang Valley,MPV
+BMW,BMW 528i,2014.0,10.0,2.0,87500.0,Automatic,Johor,85999.0,8750.0,11.362102575235644,European,Southern,Sedan
+Kia,Kia Cerato,2018.0,6.0,1.6,57500.0,Automatic,Johor,48999.0,9583.333333333334,10.799575577092764,Korean,Southern,Sedan
+Honda,Honda CR-V,2014.0,10.0,2.4,82500.0,Automatic,Johor,47999.0,8250.0,10.778956289890028,Japanese,Southern,SUV
+Honda,Honda CR-V,2015.0,9.0,2.4,82500.0,Automatic,Johor,57999.0,9166.666666666666,10.968198289528557,Japanese,Southern,SUV
+BMW,BMW 330e,2017.0,7.0,2.0,62500.0,Automatic,Johor,73999.0,8928.57142857143,11.211820372186306,European,Southern,Sedan
+Volkswagen,Volkswagen Passat,2015.0,9.0,1.8,87500.0,Automatic,Johor,32999.0,9722.222222222223,10.404262840448617,European,Southern,Sedan
+Hyundai,Hyundai Tucson,2015.0,9.0,2.0,87500.0,Automatic,Johor,35999.0,9722.222222222223,10.491274217438248,Korean,Southern,SUV
+Subaru,Subaru Forester,2016.0,8.0,2.0,87500.0,Automatic,Johor,45999.0,10937.5,10.736396675471232,Japanese,Southern,SUV
+Mercedes-Benz,Mercedes-Benz A250,2015.0,9.0,2.0,12500.0,Automatic,Selangor,109900.0,1388.888888888889,11.60733523953139,European,Klang Valley,Hatchback
+Proton,Proton X70,2019.0,5.0,1.8,52500.0,Automatic,Kuala Lumpur,61800.0,10500.0,11.031674824544641,National,Klang Valley,SUV
+Isuzu,Isuzu D-Max,2017.0,7.0,2.5,92500.0,Manual,Kuala Lumpur,49800.0,13214.285714285714,10.815790343132422,Japanese,Klang Valley,Pickup
+Kia,Kia Sportage,2016.0,8.0,2.0,62500.0,Automatic,Kuala Lumpur,44800.0,7812.5,10.709985739582528,Korean,Klang Valley,SUV
+BMW,BMW 320i,2015.0,9.0,2.0,122500.0,Automatic,Selangor,85888.0,13611.111111111111,11.360811043893564,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz S500L,2013.0,11.0,4.7,112500.0,Automatic,Selangor,199900.0,10227.272727272728,12.20557752297723,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz S400L,2014.0,10.0,3.5,117500.0,Automatic,Johor,108800.0,11750.0,11.597275804538212,European,Southern,Sedan
+Mercedes-Benz,Mercedes-Benz E300,2015.0,9.0,2.1,92500.0,Automatic,Johor,63999.0,10277.777777777777,11.06663836234181,European,Southern,Sedan
+Toyota,Toyota Innova,2018.0,6.0,2.0,92500.0,Automatic,Johor,79999.0,15416.666666666666,11.289781913656018,Japanese,Southern,MPV
+Volkswagen,Volkswagen Beetle,2018.0,6.0,1.2,42500.0,Automatic,Perak,92800.0,7083.333333333333,11.438212694578302,European,Northern,Coupe
+Honda,Honda HR-V,2015.0,9.0,1.8,132500.0,Automatic,Kuala Lumpur,45800.0,14722.222222222223,10.732061203925053,Japanese,Klang Valley,SUV
+BMW,BMW X3,2018.0,6.0,2.0,48000.0,Automatic,Kuala Lumpur,165000.0,8000.0,12.013706813470414,European,Klang Valley,SUV
+Isuzu,Isuzu D-Max,2019.0,5.0,2.5,52500.0,Manual,Selangor,53800.0,10500.0,10.893047333337728,Japanese,Klang Valley,Pickup
+Mazda,Mazda CX-3,2017.0,7.0,2.0,82500.0,Automatic,Selangor,69800.0,11785.714285714286,11.153403615295403,Japanese,Klang Valley,SUV
+Honda,Honda City,2017.0,7.0,1.5,92500.0,Automatic,Selangor,45999.0,13214.285714285714,10.736396675471232,Japanese,Klang Valley,Sedan
+Mazda,Mazda 3,2016.0,8.0,2.0,92500.0,Automatic,Selangor,45999.0,11562.5,10.736396675471232,Japanese,Klang Valley,Sedan
+MINI,MINI 3 Door,2019.0,5.0,2.0,52500.0,Automatic,Johor,149999.0,10500.0,11.918390573078392,European,Southern,Hatchback
+Mazda,Mazda CX-5,2019.0,5.0,2.2,62500.0,Automatic,Kuala Lumpur,87800.0,12500.0,11.382828169079987,Japanese,Klang Valley,SUV
+Perodua,Perodua Alza,2013.0,11.0,1.5,117500.0,Automatic,Selangor,26800.0,10681.818181818182,10.196194479235656,National,Klang Valley,MPV
+Honda,Honda CR-V,2017.0,7.0,2.0,137500.0,Automatic,Selangor,68800.0,19642.85714285714,11.138973558699526,Japanese,Klang Valley,SUV
+Proton,Proton X70,2019.0,5.0,1.8,52500.0,Automatic,Penang,69800.0,10500.0,11.153403615295403,National,Northern,SUV
+Volkswagen,Volkswagen Jetta,2017.0,7.0,1.4,67500.0,Automatic,Selangor,55999.0,9642.857142857143,10.933106969717286,European,Klang Valley,Sedan
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,72500.0,Automatic,Selangor,157999.0,8055.555555555556,11.970350312009105,Japanese,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz E250,2016.0,8.0,2.0,92500.0,Automatic,Penang,123000.0,11562.5,11.719947764402807,European,Northern,Sedan
+Toyota,Toyota Vellfire,2017.0,7.0,3.5,77500.0,Automatic,Penang,198000.0,11071.42857142857,12.19602736016897,Japanese,Northern,MPV
+Mercedes-Benz,Mercedes-Benz CLA250,2015.0,9.0,2.0,107500.0,Automatic,Penang,122000.0,11944.444444444445,11.711784520403112,European,Northern,Coupe
+Isuzu,Isuzu D-Max,2016.0,8.0,2.5,87500.0,Manual,Selangor,41800.0,10937.5,10.640675541671662,Japanese,Klang Valley,Pickup
+Volkswagen,Volkswagen Golf,2015.0,9.0,1.4,87500.0,Automatic,Selangor,60888.0,9722.222222222223,11.016807813409786,European,Klang Valley,Hatchback
+Kia,Kia Cerato,2015.0,9.0,1.6,97500.0,Automatic,Johor,35999.0,10833.333333333334,10.491274217438248,Korean,Southern,Sedan
+Ford,Ford Ranger,2015.0,9.0,2.2,117500.0,Automatic,Penang,50800.0,13055.555555555555,10.835671318412196,American,Northern,Pickup
+Ford,Ford Ranger,2015.0,9.0,2.2,127500.0,Manual,Penang,56800.0,14166.666666666666,10.947309210188068,American,Northern,Pickup
+Mazda,Mazda BT-50,2014.0,10.0,2.5,142500.0,Manual,Selangor,21900.0,14250.0,9.994287576862567,Japanese,Klang Valley,Pickup
+Nissan,Nissan Navara,2016.0,8.0,2.5,82500.0,Automatic,Selangor,66999.0,10312.5,11.112447898373103,Japanese,Klang Valley,Pickup
+Nissan,Nissan Serena,2017.0,7.0,2.0,82500.0,Automatic,Selangor,63999.0,11785.714285714286,11.06663836234181,Japanese,Klang Valley,MPV
+Mazda,Mazda CX-5,2015.0,9.0,2.5,77500.0,Automatic,Selangor,55800.0,8611.111111111111,10.929547069355774,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz E300,2019.0,5.0,2.0,42500.0,Automatic,Kuala Lumpur,249000.0,8500.0,12.425212191503038,European,Klang Valley,Coupe
+Mercedes-Benz,Mercedes-Benz S400L,2015.0,9.0,3.0,97500.0,Automatic,Johor,129800.0,10833.333333333334,11.773757787382696,European,Southern,Sedan
+Mercedes-Benz,Mercedes-Benz S400L,2015.0,9.0,3.5,97500.0,Automatic,Johor,129999.0,10833.333333333334,11.77528972943772,European,Southern,Sedan
+BMW,BMW 520i,2016.0,8.0,2.0,87500.0,Automatic,Johor,109800.0,10937.5,11.606424915484219,European,Southern,Sedan
+Honda,Honda Civic,2013.0,11.0,2.0,102500.0,Automatic,Kuala Lumpur,36800.0,9318.181818181818,10.513280297700861,Japanese,Klang Valley,Sedan
+Mazda,Mazda Biante,2014.0,10.0,2.0,92500.0,Automatic,Selangor,49999.0,9250.0,10.819778284410283,Japanese,Klang Valley,MPV
+Audi,Audi A5,2014.0,10.0,2.0,107500.0,Automatic,Selangor,79888.0,10750.0,11.28839345018658,European,Klang Valley,Coupe
+Toyota,Toyota Corolla Altis,2016.0,8.0,1.8,82500.0,Automatic,Kedah,70800.0,10312.5,11.167628403875849,Japanese,Northern,Sedan
+Honda,Honda HR-V,2017.0,7.0,1.8,77500.0,Automatic,Kedah,69800.0,11071.42857142857,11.153403615295403,Japanese,Northern,SUV
+Kia,Kia Rio,2013.0,11.0,1.4,102500.0,Automatic,Selangor,21999.0,9318.181818181818,9.998797732340453,Korean,Klang Valley,Hatchback
+Perodua,Perodua AXIA,2017.0,7.0,1.0,77500.0,Automatic,Selangor,31999.0,11071.42857142857,10.373491181781864,National,Klang Valley,Hatchback
+Honda,Honda CR-V,2017.0,7.0,1.5,82500.0,Automatic,Selangor,95800.0,11785.714285714286,11.470028402317833,Japanese,Klang Valley,SUV
+Honda,Honda City,2018.0,6.0,1.5,62500.0,Automatic,Kuala Lumpur,59800.0,10416.666666666666,10.998777662206932,Japanese,Klang Valley,Sedan
+Honda,Honda HR-V,2017.0,7.0,1.8,82500.0,Automatic,Penang,59500.0,11785.714285714286,10.993748398115178,Japanese,Northern,SUV
+Honda,Honda CR-V,2012.0,12.0,2.0,117500.0,Automatic,Selangor,33800.0,9791.666666666666,10.428245666832275,Japanese,Klang Valley,SUV
+Mazda,Mazda CX-3,2016.0,8.0,2.0,82500.0,Automatic,Johor,63999.0,10312.5,11.06663836234181,Japanese,Southern,SUV
+Subaru,Subaru XV,2019.0,5.0,2.0,52500.0,Automatic,Johor,75999.0,10500.0,11.238488619268468,Japanese,Southern,SUV
+BMW,BMW 318i,2016.0,8.0,1.5,57500.0,Automatic,Johor,67999.0,7187.5,11.127262984158243,European,Southern,Sedan
+Subaru,Subaru XV,2018.0,6.0,2.0,62500.0,Automatic,Johor,65999.0,10416.666666666666,11.097410021008562,Japanese,Southern,SUV
+Ford,Ford Ranger,2013.0,11.0,2.2,132500.0,Manual,Kuala Lumpur,34800.0,12045.454545454546,10.457401400981889,American,Klang Valley,Pickup
+Peugeot,Peugeot 208,2015.0,9.0,1.6,82500.0,Automatic,Selangor,18999.0,9166.666666666666,9.852194258148577,European,Klang Valley,Hatchback
+Toyota,Toyota Vellfire,2017.0,7.0,2.5,87500.0,Automatic,Selangor,169900.0,12500.0,12.042971193457888,Japanese,Klang Valley,MPV
+Toyota,Toyota Corolla Altis,2017.0,7.0,1.8,107500.0,Automatic,Kuala Lumpur,65800.0,15357.142857142857,11.094390314766315,Japanese,Klang Valley,Sedan
+Inokom,Inokom Elantra,2014.0,10.0,1.6,147500.0,Automatic,Kuala Lumpur,22800.0,14750.0,10.034559673629849,Korean,Klang Valley,Sedan
+Honda,Honda Accord,2015.0,9.0,2.4,92500.0,Automatic,Kuala Lumpur,48800.0,10277.777777777777,10.795506083434564,Japanese,Klang Valley,Sedan
+Honda,Honda Accord,2017.0,7.0,2.0,92500.0,Automatic,Selangor,79800.0,13214.285714285714,11.287291314687705,Japanese,Klang Valley,Sedan
+Nissan,Nissan Navara,2019.0,5.0,2.5,72500.0,Automatic,Kuala Lumpur,66800.0,14500.0,11.109473329472568,Japanese,Klang Valley,Pickup
+Kia,Kia Cerato,2014.0,10.0,1.6,92500.0,Automatic,Selangor,26999.0,9250.0,10.203592144986466,Korean,Klang Valley,Sedan
+Mitsubishi,Mitsubishi ASX,2016.0,8.0,2.0,72500.0,Automatic,Selangor,45999.0,9062.5,10.736396675471232,Japanese,Klang Valley,SUV
+MINI,MINI 3 Door,2015.0,9.0,2.0,62500.0,Automatic,Selangor,98888.0,6944.444444444444,11.501753287966977,European,Klang Valley,Hatchback
+Honda,Honda HR-V,2015.0,9.0,1.8,82500.0,Automatic,Selangor,62888.0,9166.666666666666,11.049126546631992,Japanese,Klang Valley,SUV
+Ford,Ford MUSTANG,2022.0,2.0,2.3,17500.0,Automatic,Kuala Lumpur,298000.0,8750.0,12.604852121186608,American,Klang Valley,Coupe
+Peugeot,Peugeot 508,2015.0,9.0,1.6,77500.0,Automatic,Johor,27999.0,8611.111111111111,10.239959789157341,European,Southern,Sedan
+Lexus,Lexus RX300,2020.0,4.0,2.0,32500.0,Automatic,Kuala Lumpur,325000.0,8125.0,12.691583538230217,Japanese,Klang Valley,SUV
+Toyota,Toyota Alphard,2022.0,2.0,3.5,7500.0,Automatic,Kuala Lumpur,490000.0,3750.0,13.102162710901053,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2021.0,3.0,2.5,17500.0,Automatic,Kuala Lumpur,298000.0,5833.333333333333,12.604852121186608,Japanese,Klang Valley,MPV
+Subaru,Subaru XV,2014.0,10.0,2.0,87500.0,Automatic,Kuala Lumpur,33800.0,8750.0,10.428245666832275,Japanese,Klang Valley,SUV
+Kia,Kia Cerato,2014.0,10.0,1.6,112500.0,Automatic,Kuala Lumpur,29800.0,11250.0,10.30229722897745,Korean,Klang Valley,Sedan
+Honda,Honda Jazz,2018.0,6.0,1.5,62500.0,Automatic,Selangor,56800.0,10416.666666666666,10.947309210188068,Japanese,Klang Valley,Hatchback
+Mazda,Mazda CX-5,2016.0,8.0,2.0,87500.0,Automatic,Selangor,63800.0,10937.5,11.063524143191238,Japanese,Klang Valley,SUV
+Kia,Kia Carnival,2017.0,7.0,2.2,92500.0,Automatic,Penang,99800.0,13214.285714285714,11.510933482289435,Korean,Northern,MPV
+Toyota,Toyota Innova,2013.0,11.0,2.0,132500.0,Automatic,Kuala Lumpur,33800.0,12045.454545454546,10.428245666832275,Japanese,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz C200,2016.0,8.0,2.0,22500.0,Automatic,Selangor,121800.0,2812.5,11.710143844404854,European,Klang Valley,Sedan
+Lexus,Lexus ES250,2015.0,9.0,2.5,47500.0,Automatic,Selangor,96800.0,5277.777777777777,11.480412603789821,Japanese,Klang Valley,Sedan
+Toyota,Toyota Harrier,2017.0,7.0,2.0,72500.0,Automatic,Johor,139800.0,10357.142857142857,11.847975261832087,Japanese,Southern,SUV
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,82500.0,Automatic,Johor,160999.0,10312.5,11.9891596439666,European,Southern,Sedan
+Honda,Honda City,2018.0,6.0,1.5,57500.0,Automatic,Johor,51999.0,9583.333333333334,10.858998997563564,Japanese,Southern,Sedan
+Hyundai,Hyundai Tucson,2015.0,9.0,2.0,67500.0,Automatic,Johor,59999.0,7500.0,11.002099841204238,Korean,Southern,SUV
+Honda,Honda Accord,2020.0,4.0,1.5,87500.0,Automatic,Johor,139999.0,21875.0,11.84939770159144,Japanese,Southern,Sedan
+Perodua,Perodua Aruz,2021.0,3.0,1.5,72500.0,Automatic,Johor,59999.0,24166.666666666668,11.002099841204238,National,Southern,SUV
+Nissan,Nissan Navara,2016.0,8.0,2.5,57500.0,Automatic,Johor,67999.0,7187.5,11.127262984158243,Japanese,Southern,Pickup
+Honda,Honda BR-V,2017.0,7.0,1.5,57500.0,Automatic,Johor,49999.0,8214.285714285714,10.819778284410283,Japanese,Southern,SUV
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,92500.0,Automatic,Selangor,49999.0,9250.0,10.819778284410283,European,Klang Valley,Coupe
+Toyota,Toyota Vellfire,2014.0,10.0,2.4,77500.0,Automatic,Selangor,119999.0,7750.0,11.695247021764184,Japanese,Klang Valley,MPV
+BMW,BMW 520i,2012.0,12.0,2.0,127500.0,Automatic,Penang,56900.0,10625.0,10.949068194652432,European,Northern,Sedan
+Rover,Rover Range,2013.0,11.0,2.0,107500.0,Automatic,Penang,99900.0,9772.727272727272,11.511934974596555,Other,Northern,SUV
+Porsche,Porsche Cayenne,2016.0,8.0,3.6,97500.0,Automatic,Kuala Lumpur,198500.0,12187.5,12.198549416880068,European,Klang Valley,SUV
+Land Rover,Land Rover Range Rover Sport,2017.0,7.0,5.0,92500.0,Automatic,Kuala Lumpur,268500.0,13214.285714285714,12.500609917318906,European,Klang Valley,SUV
+Lexus,Lexus RX450h,2017.0,7.0,3.5,52500.0,Automatic,Selangor,248800.0,7500.0,12.42440865913169,Japanese,Klang Valley,SUV
+Nissan,Nissan Almera,2017.0,7.0,1.5,67500.0,Automatic,Johor,34999.0,9642.857142857143,10.46310334047155,Japanese,Southern,Sedan
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,67500.0,Automatic,Johor,55999.0,6750.0,10.933106969717286,European,Southern,Coupe
+Mazda,Mazda CX-5,2015.0,9.0,2.0,62500.0,Automatic,Johor,51999.0,6944.444444444444,10.858998997563564,Japanese,Southern,SUV
+Toyota,Toyota Alphard,2018.0,6.0,3.5,97500.0,Automatic,Kuala Lumpur,198500.0,16250.0,12.198549416880068,Japanese,Klang Valley,MPV
+Honda,Honda CR-V,2015.0,9.0,2.4,102500.0,Automatic,Selangor,65800.0,11388.888888888889,11.094390314766315,Japanese,Klang Valley,SUV
+Toyota,Toyota Vellfire,2014.0,10.0,2.4,42500.0,Automatic,Selangor,106800.0,4250.0,11.578722568760277,Japanese,Klang Valley,MPV
+Mazda,Mazda CX-5,2018.0,6.0,2.0,52500.0,Automatic,Selangor,115888.0,8750.0,11.660388115419002,Japanese,Klang Valley,SUV
+Honda,Honda Civic,2018.0,6.0,1.5,92500.0,Automatic,Johor,99990.0,15416.666666666666,11.512835460919986,Japanese,Southern,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2015.0,9.0,2.0,97500.0,Automatic,Johor,119000.0,10833.333333333334,11.686887175419702,European,Southern,Sedan
+Honda,Honda Civic,2018.0,6.0,1.5,77500.0,Automatic,Penang,91800.0,12916.666666666666,11.427378469795439,Japanese,Northern,Sedan
+Honda,Honda Jazz,2013.0,11.0,1.5,72500.0,Automatic,Selangor,34800.0,6590.909090909091,10.457401400981889,Japanese,Klang Valley,Hatchback
+Perodua,Perodua Myvi,2018.0,6.0,1.5,57500.0,Automatic,Johor,46800.0,9583.333333333334,10.753659849198824,National,Southern,Hatchback
+Honda,Honda Odyssey,2014.0,10.0,2.4,92500.0,Automatic,Selangor,85800.0,9250.0,11.359785940419789,Japanese,Klang Valley,MPV
+Mazda,Mazda CX-5,2018.0,6.0,2.5,62500.0,Automatic,Selangor,98800.0,10416.666666666666,11.500863005142227,Japanese,Klang Valley,SUV
+Toyota,Toyota Camry,2016.0,8.0,2.5,57500.0,Automatic,Johor,72999.0,7187.5,11.198214720130528,Japanese,Southern,Sedan
+Volkswagen,Volkswagen Passat,2017.0,7.0,1.8,67500.0,Automatic,Johor,59999.0,9642.857142857143,11.002099841204238,European,Southern,Sedan
+Lexus,Lexus NX300,2019.0,5.0,2.0,12500.0,Automatic,Kuala Lumpur,209000.0,2500.0,12.250094315624496,Japanese,Klang Valley,SUV
+Honda,Honda CR-V,2019.0,5.0,1.5,87500.0,Automatic,Selangor,106800.0,17500.0,11.578722568760277,Japanese,Klang Valley,SUV
+Mazda,Mazda CX-5,2018.0,6.0,2.0,97500.0,Automatic,Selangor,96800.0,16250.0,11.480412603789821,Japanese,Klang Valley,SUV
+Volkswagen,Volkswagen Beetle,2018.0,6.0,1.2,77500.0,Automatic,Johor,99800.0,12916.666666666666,11.510933482289435,European,Southern,Coupe
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,92500.0,Automatic,Johor,59888.0,9250.0,11.000248127840763,European,Southern,Coupe
+Lexus,Lexus LX570,2016.0,8.0,5.7,62500.0,Automatic,Kuala Lumpur,388800.0,7812.5,12.870822923581574,Japanese,Klang Valley,SUV
+Volkswagen,Volkswagen Golf,2012.0,12.0,2.0,127500.0,Automatic,Penang,55800.0,10625.0,10.929547069355774,European,Northern,Hatchback
+Nissan,Nissan Teana,2015.0,9.0,2.0,92500.0,Automatic,Selangor,45999.0,10277.777777777777,10.736396675471232,Japanese,Klang Valley,Sedan
+Toyota,Toyota Vios,2013.0,11.0,1.5,92500.0,Automatic,Selangor,37999.0,8409.09090909091,10.545341438708522,Japanese,Klang Valley,Sedan
+Perodua,Perodua AXIA,2017.0,7.0,1.0,72500.0,Automatic,Selangor,26999.0,10357.142857142857,10.203592144986466,National,Klang Valley,Hatchback
+BMW,BMW 118i,2017.0,7.0,1.5,77500.0,Automatic,Selangor,69999.0,11071.42857142857,11.156250521031495,European,Klang Valley,Hatchback
+Honda,Honda BR-V,2018.0,6.0,1.5,97500.0,Automatic,Kuala Lumpur,53800.0,16250.0,10.893047333337728,Japanese,Klang Valley,SUV
+Honda,Honda CR-V,2016.0,8.0,2.4,82500.0,Automatic,Selangor,65800.0,10312.5,11.094390314766315,Japanese,Klang Valley,SUV
+Mazda,Mazda CX-5,2015.0,9.0,2.0,97500.0,Automatic,Selangor,55800.0,10833.333333333334,10.929547069355774,Japanese,Klang Valley,SUV
+Honda,Honda Jazz,2016.0,8.0,1.5,72500.0,Automatic,Selangor,46999.0,9062.5,10.757902880692196,Japanese,Klang Valley,Hatchback
+Volkswagen,Volkswagen Golf,2014.0,10.0,2.0,132500.0,Automatic,Perak,95800.0,13250.0,11.470028402317833,European,Northern,Hatchback
+Perodua,Perodua Alza,2016.0,8.0,1.5,92500.0,Manual,Kuala Lumpur,25800.0,11562.5,10.158168529848494,National,Klang Valley,MPV
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,107500.0,Automatic,Penang,63800.0,10750.0,11.063524143191238,European,Northern,Coupe
+Nissan,Nissan X-Trail,2017.0,7.0,2.0,82500.0,Automatic,Kuala Lumpur,47800.0,11785.714285714286,10.774801838762809,Japanese,Klang Valley,SUV
+Toyota,Toyota Corolla Altis,2014.0,10.0,1.8,102500.0,Automatic,Selangor,48800.0,10250.0,10.795506083434564,Japanese,Klang Valley,Sedan
+Lexus,Lexus NX300,2020.0,4.0,2.0,42500.0,Automatic,Kuala Lumpur,223000.0,10625.0,12.314931534737134,Japanese,Klang Valley,SUV
+Mitsubishi,Mitsubishi Outlander,2020.0,4.0,2.4,57500.0,Automatic,Johor,99999.0,14375.0,11.512925464970229,Japanese,Southern,SUV
+Nissan,Nissan Grand Livina,2015.0,9.0,1.6,77500.0,Automatic,Johor,32999.0,8611.111111111111,10.404262840448617,Japanese,Southern,MPV
+Proton,Proton X70,2019.0,5.0,1.8,97500.0,Automatic,Johor,59999.0,19500.0,11.002099841204238,National,Southern,SUV
+Inokom,Inokom Elantra,2014.0,10.0,1.6,87500.0,Automatic,Kuala Lumpur,22800.0,8750.0,10.034559673629849,Korean,Klang Valley,Sedan
+Honda,Honda CR-V,2016.0,8.0,2.4,102500.0,Automatic,Selangor,65800.0,12812.5,11.094390314766315,Japanese,Klang Valley,SUV
+Perodua,Perodua Myvi,2013.0,11.0,1.5,122500.0,Automatic,Selangor,27300.0,11136.363636363636,10.214678610538817,National,Klang Valley,Hatchback
+BMW,BMW 220i,2015.0,9.0,2.0,62500.0,Automatic,Selangor,63800.0,6944.444444444444,11.063524143191238,European,Klang Valley,MPV
+Peugeot,Peugeot 2008,2019.0,5.0,1.2,62500.0,Automatic,Kuala Lumpur,43999.0,12500.0,10.691944912900398,European,Klang Valley,SUV
+Kia,Kia Sorento,2017.0,7.0,2.4,52500.0,Automatic,Johor,69999.0,7500.0,11.156250521031495,Korean,Southern,SUV
+Toyota,Toyota Hilux,2017.0,7.0,2.8,92500.0,Automatic,Selangor,89800.0,13214.285714285714,11.405351390085748,Japanese,Klang Valley,Pickup
+Mercedes-Benz,Mercedes-Benz A250,2018.0,6.0,2.0,72500.0,Automatic,Selangor,169999.0,12083.333333333334,12.043553716032399,European,Klang Valley,Hatchback
+Porsche,Porsche 718,2021.0,3.0,2.0,2500.0,Automatic,Kuala Lumpur,488000.0,833.3333333333334,13.098072734013513,European,Klang Valley,Convertible
+BMW,BMW X1,2018.0,6.0,2.0,67500.0,Automatic,Selangor,89800.0,11250.0,11.405351390085748,European,Klang Valley,SUV
+Perodua,Perodua Bezza,2018.0,6.0,1.3,57500.0,Automatic,Kuala Lumpur,32800.0,9583.333333333334,10.39821428171237,National,Klang Valley,Sedan
+Porsche,Porsche Macan,2019.0,5.0,2.0,22500.0,Automatic,Kuala Lumpur,279000.0,4500.0,12.53897064502647,European,Klang Valley,SUV
+Toyota,Toyota Land Cruiser Prado,2014.0,10.0,2.7,92500.0,Automatic,Selangor,149888.0,9250.0,11.917650299143244,Japanese,Klang Valley,SUV
+Subaru,Subaru Forester,2017.0,7.0,2.0,72500.0,Automatic,Johor,49999.0,10357.142857142857,10.819778284410283,Japanese,Southern,SUV
+Isuzu,Isuzu D-Max,2018.0,6.0,2.5,57500.0,Manual,Selangor,59800.0,9583.333333333334,10.998777662206932,Japanese,Klang Valley,Pickup
+Mercedes-Benz,Mercedes-Benz GLA250,2015.0,9.0,2.0,77500.0,Automatic,Kuala Lumpur,99888.0,8611.111111111111,11.511814848463972,European,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz GLC300,2019.0,5.0,2.0,32500.0,Automatic,Selangor,269900.0,6500.0,12.505810504075185,European,Klang Valley,SUV
+Volkswagen,Volkswagen Polo,2015.0,9.0,1.6,27500.0,Automatic,Selangor,32800.0,3055.5555555555557,10.39821428171237,European,Klang Valley,Sedan
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,82500.0,Automatic,Johor,33888.0,9166.666666666666,10.43084575693648,European,Southern,Sedan
+Audi,Audi A3,2015.0,9.0,1.4,57500.0,Automatic,Johor,54999.0,6388.888888888889,10.915088464214607,European,Southern,Sedan
+Volvo,Volvo V40,2014.0,10.0,2.0,67500.0,Automatic,Johor,45999.0,6750.0,10.736396675471232,European,Southern,Hatchback
+Honda,Honda HR-V,2016.0,8.0,1.8,82500.0,Automatic,Selangor,59999.0,10312.5,11.002099841204238,Japanese,Klang Valley,SUV
+Toyota,Toyota Vellfire,2015.0,9.0,2.4,112500.0,Automatic,Selangor,109999.0,12500.0,11.608235644774552,Japanese,Klang Valley,MPV
+Porsche,Porsche 718,2018.0,6.0,2.0,37500.0,Automatic,Selangor,398000.0,6250.0,12.894209796826232,European,Klang Valley,Coupe
+Perodua,Perodua AXIA,2017.0,7.0,1.0,62500.0,Automatic,Selangor,28999.0,8928.57142857143,10.275051108968611,National,Klang Valley,Hatchback
+Mazda,Mazda CX-5,2014.0,10.0,2.0,82500.0,Automatic,Kuala Lumpur,43800.0,8250.0,10.687411927154141,Japanese,Klang Valley,SUV
+Kia,Kia Sportage,2017.0,7.0,2.0,72500.0,Automatic,Kuala Lumpur,57800.0,10357.142857142857,10.96476135554887,Korean,Klang Valley,SUV
+BMW,BMW 730Li,2014.0,10.0,3.0,97500.0,Automatic,Kuala Lumpur,128500.0,9750.0,11.763691965388299,European,Klang Valley,Sedan
+Honda,Honda City,2018.0,6.0,1.5,72500.0,Automatic,Selangor,61800.0,12083.333333333334,11.031674824544641,Japanese,Klang Valley,Sedan
+Honda,Honda Jazz,2015.0,9.0,1.5,97500.0,Automatic,Selangor,47800.0,10833.333333333334,10.774801838762809,Japanese,Klang Valley,Hatchback
+Lexus,Lexus LS500,2018.0,6.0,3.4,47500.0,Automatic,Kuala Lumpur,478800.0,7916.666666666667,13.079040341218494,Japanese,Klang Valley,Sedan
+Lexus,Lexus RX200t,2016.0,8.0,2.0,77500.0,Automatic,Kuala Lumpur,198800.0,9687.5,12.200059603373045,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz E250,2015.0,9.0,2.0,87500.0,Automatic,Selangor,137999.0,9722.222222222223,11.835008964139341,European,Klang Valley,Coupe
+Mercedes-Benz,Mercedes-Benz A250,2018.0,6.0,2.0,72500.0,Automatic,Selangor,169999.0,12083.333333333334,12.043553716032399,European,Klang Valley,Hatchback
+Mazda,Mazda 2,2017.0,7.0,1.5,82500.0,Automatic,Selangor,49999.0,11785.714285714286,10.819778284410283,Japanese,Klang Valley,Sedan
+Honda,Honda City,2018.0,6.0,1.5,47500.0,Automatic,Selangor,49999.0,7916.666666666667,10.819778284410283,Japanese,Klang Valley,Sedan
+Toyota,Toyota Vios,2014.0,10.0,1.5,72500.0,Automatic,Selangor,39999.0,7250.0,10.596634733096073,Japanese,Klang Valley,Sedan
+Honda,Honda City,2016.0,8.0,1.5,62500.0,Automatic,Selangor,47999.0,7812.5,10.778956289890028,Japanese,Klang Valley,Sedan
+Toyota,Toyota Vios,2015.0,9.0,1.5,82500.0,Automatic,Selangor,46999.0,9166.666666666666,10.757902880692196,Japanese,Klang Valley,Sedan
+Lexus,Lexus RX300,2021.0,3.0,2.0,27500.0,Automatic,Selangor,348000.0,9166.666666666666,12.759960632315702,Japanese,Klang Valley,SUV
+Toyota,Toyota Land Cruiser,2022.0,2.0,3.3,12500.0,Automatic,Selangor,555000.0,6250.0,13.22672519452875,Japanese,Klang Valley,SUV
+Honda,Honda City,2017.0,7.0,1.5,62500.0,Automatic,Johor,62800.0,8928.57142857143,11.047726275896391,Japanese,Southern,Sedan
+Subaru,Subaru XV,2017.0,7.0,2.0,77500.0,Automatic,Kuala Lumpur,45800.0,11071.42857142857,10.732061203925053,Japanese,Klang Valley,SUV
+MINI,MINI Countryman,2018.0,6.0,2.0,27500.0,Automatic,Selangor,159888.0,4583.333333333333,11.982235103460077,European,Klang Valley,SUV
+Land Rover,Land Rover,2022.0,2.0,3.0,2500.0,Automatic,Kuala Lumpur,1130000.0,1250.0,13.937729075643883,European,Klang Valley,SUV
+Perodua,Perodua Myvi,2013.0,11.0,1.3,77500.0,Automatic,Penang,23800.0,7045.454545454545,10.077482875583607,National,Northern,Hatchback
+Subaru,Subaru XV,2017.0,7.0,2.0,92500.0,Automatic,Johor,56800.0,13214.285714285714,10.947309210188068,Japanese,Southern,SUV
+Hyundai,Hyundai Elantra,2015.0,9.0,1.6,92500.0,Automatic,Selangor,26999.0,10277.777777777777,10.203592144986466,Korean,Klang Valley,Sedan
+Nissan,Nissan X-Trail,2018.0,6.0,2.0,52500.0,Automatic,Selangor,59999.0,8750.0,11.002099841204238,Japanese,Klang Valley,SUV
+Toyota,Toyota Harrier,2020.0,4.0,2.0,47500.0,Automatic,Kuala Lumpur,189000.0,11875.0,12.149507585033072,Japanese,Klang Valley,SUV
+Honda,Honda CR-V,2016.0,8.0,2.0,97500.0,Automatic,Selangor,63800.0,12187.5,11.063524143191238,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz C250,2016.0,8.0,2.0,62500.0,Automatic,Penang,149000.0,7812.5,11.91170829631447,European,Northern,Sedan
+Hyundai,Hyundai Ioniq,2017.0,7.0,1.6,62500.0,Automatic,Johor,45999.0,8928.57142857143,10.736396675471232,Korean,Southern,Hatchback
+Ford,Ford MUSTANG,2017.0,7.0,2.3,52500.0,Automatic,Penang,199000.0,7500.0,12.201065128819632,American,Northern,Coupe
+BMW,BMW 520i,2013.0,11.0,2.0,92500.0,Automatic,Penang,68000.0,8409.09090909091,11.127277689932466,European,Northern,Sedan
+Perodua,Perodua Myvi,2020.0,4.0,1.5,92500.0,Automatic,Selangor,45800.0,23125.0,10.732061203925053,National,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,82500.0,Automatic,Kuala Lumpur,108500.0,9166.666666666666,11.59451466851004,European,Klang Valley,Sedan
+Honda,Honda Accord,2013.0,11.0,2.0,97500.0,Automatic,Selangor,48800.0,8863.636363636364,10.795506083434564,Japanese,Klang Valley,Sedan
+Land Rover,Land Rover,2019.0,5.0,3.0,22500.0,Automatic,Kuala Lumpur,529686.0,4500.0,13.180041545037758,European,Klang Valley,SUV
+BMW,BMW 520i,2016.0,8.0,2.0,72500.0,Automatic,Johor,109999.0,9062.5,11.608235644774552,European,Southern,Sedan
+Land Rover,Land Rover Range Rover Evoque,2016.0,8.0,2.0,82500.0,Automatic,Selangor,109999.0,10312.5,11.608235644774552,European,Klang Valley,SUV
+Toyota,Toyota Harrier,2015.0,9.0,2.0,77500.0,Automatic,Selangor,129888.0,8611.111111111111,11.774435518549613,Japanese,Klang Valley,SUV
+Honda,Honda Civic,2020.0,4.0,1.5,42500.0,Automatic,Selangor,111999.0,10625.0,11.626254150277232,Japanese,Klang Valley,Sedan
+Nissan,Nissan Almera,2013.0,11.0,1.5,117500.0,Automatic,Penang,22000.0,10681.818181818182,9.99884318585288,Japanese,Northern,Sedan
+Perodua,Perodua Alza,2015.0,9.0,1.5,162500.0,Automatic,Penang,34000.0,18055.555555555555,10.434145214930487,National,Northern,MPV
+Toyota,Toyota Vios,2018.0,6.0,1.5,72500.0,Automatic,Selangor,56800.0,12083.333333333334,10.947309210188068,Japanese,Klang Valley,Sedan
+Mitsubishi,Mitsubishi Triton,2016.0,8.0,2.4,67500.0,Automatic,Selangor,64800.0,8437.5,11.079076314320059,Japanese,Klang Valley,Pickup
+Ford,Ford Ranger,2019.0,5.0,2.0,52500.0,Automatic,Kuala Lumpur,148800.0,10500.0,11.910365121788654,American,Klang Valley,Pickup
+Toyota,Toyota Harrier,2016.0,8.0,2.0,92500.0,Automatic,Kuala Lumpur,115800.0,11562.5,11.659628479662329,Japanese,Klang Valley,SUV
+Honda,Honda Jazz,2015.0,9.0,1.5,72500.0,Automatic,Johor,62000.0,8055.555555555556,11.034905792929415,Japanese,Southern,Hatchback
+Land Rover,Land Rover,2015.0,9.0,5.0,92500.0,Automatic,Kuala Lumpur,258500.0,10277.777777777777,12.462654841395091,European,Klang Valley,SUV
+Honda,Honda CR-V,2015.0,9.0,2.0,87500.0,Automatic,Selangor,59999.0,9722.222222222223,11.002099841204238,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz GLA250,2017.0,7.0,2.0,37500.0,Automatic,Selangor,145888.0,5357.142857142857,11.890601337563046,European,Klang Valley,SUV
+Ford,Ford MUSTANG,2017.0,7.0,2.3,42500.0,Automatic,Selangor,182999.0,6071.428571428572,12.117241431823558,American,Klang Valley,Coupe
+Toyota,Toyota Vios,2014.0,10.0,1.5,97500.0,Automatic,Selangor,44800.0,9750.0,10.709985739582528,Japanese,Klang Valley,Sedan
+Ford,Ford Ranger,2020.0,4.0,2.0,72500.0,Automatic,Selangor,79800.0,18125.0,11.287291314687705,American,Klang Valley,Pickup
+Hyundai,Hyundai Sonata,2014.0,10.0,2.0,72500.0,Automatic,Kuala Lumpur,45800.0,7250.0,10.732061203925053,Korean,Klang Valley,Sedan
+Porsche,Porsche Boxster,2014.0,10.0,2.7,27500.0,Automatic,Penang,248000.0,2750.0,12.421188057397055,European,Northern,Convertible
+Proton,Proton Iriz,2015.0,9.0,1.6,92500.0,Automatic,Kuala Lumpur,19800.0,10277.777777777777,9.893487720457795,National,Klang Valley,Hatchback
+BMW,BMW 428i,2013.0,11.0,2.0,122500.0,Automatic,Selangor,92999.0,11136.363636363636,11.440354772135393,European,Klang Valley,Coupe
+Honda,Honda HR-V,2016.0,8.0,1.8,72500.0,Automatic,Selangor,59999.0,9062.5,11.002099841204238,Japanese,Klang Valley,SUV
+BMW,BMW X1,2018.0,6.0,2.0,88300.0,Automatic,Kuala Lumpur,117000.0,14716.666666666666,11.669937760751914,European,Klang Valley,SUV
+Perodua,Perodua Myvi,2013.0,11.0,1.3,97500.0,Automatic,Selangor,21999.0,8863.636363636364,9.998797732340453,National,Klang Valley,Hatchback
+BMW,BMW X3,2018.0,6.0,2.0,87500.0,Automatic,Selangor,149999.0,14583.333333333334,11.918390573078392,European,Klang Valley,SUV
+Volkswagen,Volkswagen Beetle,2013.0,11.0,1.2,82500.0,Automatic,Selangor,55999.0,7500.0,10.933106969717286,European,Klang Valley,Coupe
+Toyota,Toyota Noah,2018.0,6.0,2.0,27500.0,Automatic,Selangor,139888.0,4583.333333333333,11.848604529971125,Japanese,Klang Valley,MPV
+Lexus,Lexus RX300,2019.0,5.0,2.0,11000.0,Automatic,Kuala Lumpur,253000.0,2200.0,12.441148720271016,Japanese,Klang Valley,SUV
+Toyota,Toyota Estima,2014.0,10.0,2.4,92500.0,Automatic,Johor,116800.0,9250.0,11.66822691098345,Japanese,Southern,MPV
+BMW,BMW 840i,2020.0,4.0,3.0,32500.0,Automatic,Kuala Lumpur,398000.0,8125.0,12.894209796826232,European,Klang Valley,Sedan
+BMW,BMW 320i,2015.0,9.0,2.0,77500.0,Automatic,Selangor,66800.0,8611.111111111111,11.109473329472568,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz C200,2017.0,7.0,2.0,112500.0,Automatic,Selangor,113800.0,16071.42857142857,11.642206587981981,European,Klang Valley,Sedan
+Toyota,Toyota Estima,2017.0,7.0,2.4,37500.0,Automatic,Johor,169800.0,5357.142857142857,12.04238244212355,Japanese,Southern,MPV
+Toyota,Toyota Estima,2019.0,5.0,2.4,32500.0,Automatic,Kuala Lumpur,169000.0,6500.0,12.037659911047468,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2017.0,7.0,2.5,62500.0,Automatic,Selangor,189800.0,8928.57142857143,12.153731433847984,Japanese,Klang Valley,MPV
+Perodua,Perodua Myvi,2013.0,11.0,1.3,102500.0,Automatic,Selangor,22999.0,9318.181818181818,10.043249494911286,National,Klang Valley,Hatchback
+Isuzu,Isuzu D-Max,2015.0,9.0,2.5,122500.0,Manual,Selangor,39999.0,13611.111111111111,10.596634733096073,Japanese,Klang Valley,Pickup
+Honda,Honda Civic,2016.0,8.0,1.8,77500.0,Automatic,Selangor,77999.0,9687.5,11.26446410567173,Japanese,Klang Valley,Sedan
+Proton,Proton X70,2018.0,6.0,1.8,67500.0,Automatic,Selangor,65999.0,11250.0,11.097410021008562,National,Klang Valley,SUV
+Perodua,Perodua AXIA,2015.0,9.0,1.0,37500.0,Automatic,Selangor,26999.0,4166.666666666667,10.203592144986466,National,Klang Valley,Hatchback
+Perodua,Perodua Myvi,2015.0,9.0,1.5,117500.0,Automatic,Selangor,34999.0,13055.555555555555,10.46310334047155,National,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz GLA250,2017.0,7.0,2.0,67500.0,Automatic,Selangor,142999.0,9642.857142857143,11.870599909242044,European,Klang Valley,SUV
+Honda,Honda Jazz,2017.0,7.0,1.5,67500.0,Automatic,Selangor,54300.0,9642.857142857143,10.902297921958713,Japanese,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz GLA200,2018.0,6.0,1.6,72500.0,Automatic,Selangor,119800.0,12083.333333333334,11.693587311874056,European,Klang Valley,SUV
+Honda,Honda Jazz,2015.0,9.0,1.5,92500.0,Automatic,Kuala Lumpur,41800.0,10277.777777777777,10.640675541671662,Japanese,Klang Valley,Hatchback
+Nissan,Nissan Navara,2016.0,8.0,2.5,72500.0,Automatic,Kuala Lumpur,59800.0,9062.5,10.998777662206932,Japanese,Klang Valley,Pickup
+Mercedes-Benz,Mercedes-Benz GLC250,2016.0,8.0,2.0,57500.0,Automatic,Selangor,159888.0,7187.5,11.982235103460077,European,Klang Valley,SUV
+Porsche,Porsche Macan,2019.0,5.0,2.0,27500.0,Automatic,Kuala Lumpur,323000.0,5500.0,12.685410698175234,European,Klang Valley,SUV
+Perodua,Perodua Myvi,2013.0,11.0,1.5,142500.0,Automatic,Selangor,27300.0,12954.545454545454,10.214678610538817,National,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz A250,2015.0,9.0,2.0,117500.0,Automatic,Penang,108000.0,13055.555555555555,11.58989576532275,European,Northern,Hatchback
+Lexus,Lexus IS300,2021.0,3.0,2.0,7500.0,Automatic,Selangor,283000.0,2500.0,12.553205710188037,Japanese,Klang Valley,Sedan
+Toyota,Toyota Alphard,2021.0,3.0,2.5,27500.0,Automatic,Kuala Lumpur,265800.0,9166.666666666666,12.490503187481444,Japanese,Klang Valley,MPV
+Mazda,Mazda CX-5,2015.0,9.0,2.0,97500.0,Automatic,Selangor,52800.0,10833.333333333334,10.874285408908944,Japanese,Klang Valley,SUV
+Ford,Ford MUSTANG,2021.0,3.0,2.3,22500.0,Automatic,Kuala Lumpur,288000.0,7500.0,12.570719231334277,American,Klang Valley,Coupe
+Isuzu,Isuzu D-Max,2017.0,7.0,2.5,72500.0,Manual,Selangor,52800.0,10357.142857142857,10.874285408908944,Japanese,Klang Valley,Pickup
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,47500.0,Automatic,Johor,35000.0,5277.777777777777,10.463131911491967,European,Southern,Sedan
+Volkswagen,Volkswagen Beetle,2014.0,10.0,1.2,67500.0,Automatic,Johor,62888.0,6750.0,11.049126546631992,European,Southern,Coupe
+Toyota,Toyota Alphard,2014.0,10.0,2.4,57500.0,Automatic,Johor,125800.0,5750.0,11.74245657234248,Japanese,Southern,MPV
+Nissan,Nissan Navara,2018.0,6.0,2.5,82500.0,Manual,Kuala Lumpur,61800.0,13750.0,11.031674824544641,Japanese,Klang Valley,Pickup
+Honda,Honda CR-V,2015.0,9.0,2.4,87500.0,Automatic,Selangor,65800.0,9722.222222222223,11.094390314766315,Japanese,Klang Valley,SUV
+Toyota,Toyota Harrier,2015.0,9.0,2.0,67500.0,Automatic,Selangor,99800.0,7500.0,11.510933482289435,Japanese,Klang Valley,SUV
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,52500.0,Automatic,Kuala Lumpur,209000.0,10500.0,12.250094315624496,Japanese,Klang Valley,MPV
+Toyota,Toyota FJ Cruiser,2013.0,11.0,4.0,117500.0,Automatic,Selangor,148888.0,10681.818181818182,11.910956340859252,Japanese,Klang Valley,SUV
+Subaru,Subaru XV,2017.0,7.0,2.0,77500.0,Automatic,Kuala Lumpur,48800.0,11071.42857142857,10.795506083434564,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz GLC43,2018.0,6.0,3.0,37500.0,Automatic,Selangor,255000.0,6250.0,12.449022745701502,European,Klang Valley,SUV
+Toyota,Toyota GR86,2022.0,2.0,2.4,2500.0,Automatic,Selangor,229000.0,1250.0,12.34148164933907,Japanese,Klang Valley,Coupe
+Lexus,Lexus NX300,2018.0,6.0,2.0,37500.0,Automatic,Selangor,199000.0,6250.0,12.201065128819632,Japanese,Klang Valley,SUV
+Toyota,Toyota Alphard,2021.0,3.0,3.5,2500.0,Automatic,Selangor,439000.0,833.3333333333334,12.992256969959042,Japanese,Klang Valley,MPV
+Volkswagen,Volkswagen Vento,2016.0,8.0,1.6,107500.0,Automatic,Penang,29800.0,13437.5,10.30229722897745,European,Northern,Sedan
+MINI,MINI Countryman,2018.0,6.0,2.0,62000.0,Automatic,Kuala Lumpur,175000.0,10333.333333333334,12.07254696717504,European,Klang Valley,SUV
+Toyota,Toyota Vellfire,2016.0,8.0,2.5,57500.0,Automatic,Selangor,195888.0,7187.5,12.185303451258601,Japanese,Klang Valley,MPV
+Toyota,Toyota Land Cruiser Prado,2021.0,3.0,2.8,42500.0,Automatic,Selangor,293000.0,14166.666666666666,12.587931300962664,Japanese,Klang Valley,SUV
+Ford,Ford MUSTANG,2021.0,3.0,2.3,12500.0,Automatic,Kuala Lumpur,293000.0,4166.666666666667,12.587931300962664,American,Klang Valley,Coupe
+Lexus,Lexus RX300,2021.0,3.0,2.0,17500.0,Automatic,Kuala Lumpur,278000.0,5833.333333333333,12.535379989788607,Japanese,Klang Valley,SUV
+Volkswagen,Volkswagen Tiguan,2018.0,6.0,1.4,32500.0,Automatic,Johor,95888.0,5416.666666666667,11.470946551477226,European,Southern,SUV
+Toyota,Toyota Alphard,2019.0,5.0,2.5,57500.0,Automatic,Kuala Lumpur,218000.0,11500.0,12.292254928916668,Japanese,Klang Valley,MPV
+Peugeot,Peugeot 308,2013.0,11.0,1.6,72500.0,Automatic,Penang,16800.0,6590.909090909091,9.729193687429403,European,Northern,Hatchback
+Inokom,Inokom Santa,2015.0,9.0,2.4,117500.0,Automatic,Kuala Lumpur,42800.0,13055.555555555555,10.664316745782925,Korean,Klang Valley,SUV
+Honda,Honda City,2019.0,5.0,1.5,72500.0,Automatic,Kuala Lumpur,52800.0,14500.0,10.874285408908944,Japanese,Klang Valley,Sedan
+Honda,Honda CR-V,2018.0,6.0,2.0,97500.0,Automatic,Selangor,96800.0,16250.0,11.480412603789821,Japanese,Klang Valley,SUV
+BMW,BMW 528i,2016.0,8.0,2.0,92500.0,Automatic,Selangor,112888.0,11562.5,11.63416031403583,European,Klang Valley,Sedan
+Proton,Proton Exora,2018.0,6.0,1.6,82500.0,Automatic,Selangor,39888.0,13750.0,10.593855875645637,National,Klang Valley,MPV
+Ford,Ford MUSTANG,2018.0,6.0,2.3,47500.0,Automatic,Kuala Lumpur,223000.0,7916.666666666667,12.314931534737134,American,Klang Valley,Coupe
+Proton,Proton Perdana,2017.0,7.0,2.0,82500.0,Automatic,Selangor,41800.0,11785.714285714286,10.640675541671662,National,Klang Valley,Sedan
+Perodua,Perodua Myvi,2019.0,5.0,1.5,107500.0,Automatic,Selangor,48800.0,21500.0,10.795506083434564,National,Klang Valley,Hatchback
+Audi,Audi A3,2016.0,8.0,1.4,72500.0,Automatic,Selangor,54800.0,9062.5,10.911463720944793,European,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz A180,2020.0,4.0,1.3,52500.0,Automatic,Kuala Lumpur,149000.0,13125.0,11.91170829631447,European,Klang Valley,Hatchback
+Mercedes-Benz,Mercedes-Benz S400L,2015.0,9.0,3.5,72500.0,Automatic,Penang,145000.0,8055.555555555556,11.884495917930655,European,Northern,Sedan
+BMW,BMW 528i,2012.0,12.0,2.0,97500.0,Automatic,Penang,71000.0,8125.0,11.170449240431308,European,Northern,Sedan
+Toyota,Toyota Vellfire,2021.0,3.0,2.5,37500.0,Automatic,Kuala Lumpur,235000.0,12500.0,12.367345048436391,Japanese,Klang Valley,MPV
+Toyota,Toyota Alphard,2020.0,4.0,2.5,72500.0,Automatic,Kuala Lumpur,248000.0,18125.0,12.421188057397055,Japanese,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz C250,2016.0,8.0,2.0,107500.0,Automatic,Penang,155000.0,13437.5,11.951186847493476,European,Northern,Sedan
+Isuzu,Isuzu D-Max,2014.0,10.0,2.5,92500.0,Manual,Selangor,39800.0,9250.0,10.591647316585027,Japanese,Klang Valley,Pickup
+Toyota,Toyota Land Cruiser,2021.0,3.0,3.3,2500.0,Automatic,Kuala Lumpur,558000.0,833.3333333333334,13.232116033476537,Japanese,Klang Valley,SUV
+Mitsubishi,Mitsubishi Triton,2015.0,9.0,2.5,87500.0,Automatic,Selangor,59800.0,9722.222222222223,10.998777662206932,Japanese,Klang Valley,Pickup
+Toyota,Toyota Vellfire,2019.0,5.0,2.5,32500.0,Automatic,Selangor,236900.0,6500.0,12.375397611328344,Japanese,Klang Valley,MPV
+Hyundai,Hyundai Grand Starex,2015.0,9.0,2.5,137500.0,Automatic,Johor,69875.0,15277.777777777777,11.15447752162512,Korean,Southern,MPV
+Hyundai,Hyundai Grand Starex,2019.0,5.0,2.5,77500.0,Automatic,Johor,126875.0,15500.0,11.750965510520526,Korean,Southern,MPV
+BMW,BMW X5,2019.0,5.0,2.0,67500.0,Automatic,Kuala Lumpur,111800.0,13500.0,11.624475784206961,European,Klang Valley,SUV
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,32500.0,Automatic,Johor,36888.0,3611.1111111111113,10.515668682606062,European,Southern,Sedan
+Volkswagen,Volkswagen Polo,2016.0,8.0,1.6,82369.0,Automatic,Selangor,36800.0,10296.125,10.513280297700861,European,Klang Valley,Hatchback
+Mazda,Mazda 8,2014.0,10.0,2.3,82500.0,Automatic,Johor,55999.0,8250.0,10.933106969717286,Japanese,Southern,MPV
+BMW,BMW 316i,2015.0,9.0,1.6,62500.0,Automatic,Johor,57999.0,6944.444444444444,10.968198289528557,European,Southern,Sedan
+Hyundai,Hyundai Ioniq,2018.0,6.0,1.6,47500.0,Automatic,Johor,43999.0,7916.666666666667,10.691944912900398,Korean,Southern,Hatchback
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,77500.0,Automatic,Johor,30999.0,8611.111111111111,10.341742483467284,European,Southern,Sedan
+Hyundai,Hyundai Elantra,2018.0,6.0,2.0,57500.0,Automatic,Johor,55999.0,9583.333333333334,10.933106969717286,Korean,Southern,Sedan
+Volkswagen,Volkswagen Tiguan,2018.0,6.0,1.4,47500.0,Automatic,Johor,79999.0,7916.666666666667,11.289781913656018,European,Southern,SUV
+Peugeot,Peugeot 2008,2015.0,9.0,1.6,77500.0,Automatic,Johor,24999.0,8611.111111111111,10.126631103850338,European,Southern,SUV
+Volkswagen,Volkswagen Passat,2016.0,8.0,1.8,52500.0,Automatic,Johor,59999.0,6562.5,11.002099841204238,European,Southern,Sedan
+Volkswagen,Volkswagen Vento,2017.0,7.0,1.2,82500.0,Automatic,Johor,29999.0,11785.714285714286,10.308952660644293,European,Southern,Sedan
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,52500.0,Automatic,Johor,69999.0,8750.0,11.156250521031495,European,Southern,SUV
+Toyota,Toyota Camry,2017.0,7.0,2.5,72500.0,Automatic,Johor,76999.0,10357.142857142857,11.251560700835821,Japanese,Southern,Sedan
+BMW,BMW 220i,2015.0,9.0,2.0,122500.0,Automatic,Selangor,58800.0,13611.111111111111,10.981914140544825,European,Klang Valley,MPV
+Mitsubishi,Mitsubishi Triton,2015.0,9.0,2.5,87500.0,Automatic,Johor,61999.0,9722.222222222223,11.03488966402723,Japanese,Southern,Pickup
+Honda,Honda City,2019.0,5.0,1.5,92500.0,Automatic,Johor,58999.0,18500.0,10.985292722887856,Japanese,Southern,Sedan
+Honda,Honda City,2017.0,7.0,1.5,52500.0,Automatic,Johor,56999.0,7500.0,10.950806546816688,Japanese,Southern,Sedan
+Mitsubishi,Mitsubishi Triton,2022.0,2.0,2.5,57500.0,Manual,Johor,69999.0,28750.0,11.156250521031495,Japanese,Southern,Pickup
+Peugeot,Peugeot 3008,2018.0,6.0,1.6,32500.0,Automatic,Johor,69999.0,5416.666666666667,11.156250521031495,European,Southern,SUV
+Honda,Honda Civic,2016.0,8.0,1.5,67500.0,Automatic,Johor,84999.0,8437.5,11.350406535472453,Japanese,Southern,Sedan
+Honda,Honda City,2018.0,6.0,1.5,77500.0,Automatic,Johor,51999.0,12916.666666666666,10.858998997563564,Japanese,Southern,Sedan
+Proton,Proton Preve,2018.0,6.0,1.6,72500.0,Automatic,Johor,29999.0,12083.333333333334,10.308952660644293,National,Southern,Sedan
+Honda,Honda CR-V,2017.0,7.0,1.5,82500.0,Automatic,Selangor,92800.0,11785.714285714286,11.438212694578302,Japanese,Klang Valley,SUV
+Honda,Honda CR-V,2016.0,8.0,2.0,102500.0,Automatic,Selangor,63800.0,12812.5,11.063524143191238,Japanese,Klang Valley,SUV
+Volkswagen,Volkswagen Jetta,2014.0,10.0,1.4,87500.0,Automatic,Johor,29999.0,8750.0,10.308952660644293,European,Southern,Sedan
+Volkswagen,Volkswagen Jetta,2014.0,10.0,1.4,82500.0,Automatic,Johor,27999.0,8250.0,10.239959789157341,European,Southern,Sedan
+Mazda,Mazda 3,2016.0,8.0,2.0,87500.0,Automatic,Johor,57999.0,10937.5,10.968198289528557,Japanese,Southern,Sedan
+Mazda,Mazda Biante,2016.0,8.0,2.0,92500.0,Automatic,Johor,65999.0,11562.5,11.097410021008562,Japanese,Southern,MPV
+Mazda,Mazda 6,2015.0,9.0,2.5,87500.0,Automatic,Johor,68999.0,9722.222222222223,11.141861783579396,Japanese,Southern,Sedan
+Volkswagen,Volkswagen Vento,2019.0,5.0,1.2,62500.0,Automatic,Johor,38999.0,12500.0,10.571316925111784,European,Southern,Sedan
+Peugeot,Peugeot 3008,2019.0,5.0,1.6,52500.0,Automatic,Johor,75999.0,10500.0,11.238488619268468,European,Southern,SUV
+Hyundai,Hyundai Grand Starex,2020.0,4.0,2.5,67500.0,Automatic,Johor,148875.0,16875.0,11.910869023679542,Korean,Southern,MPV
+Toyota,Toyota Camry,2013.0,11.0,2.5,112500.0,Automatic,Penang,65800.0,10227.272727272728,11.094390314766315,Japanese,Northern,Sedan
+Honda,Honda BR-V,2018.0,6.0,1.5,62500.0,Automatic,Johor,52999.0,10416.666666666666,10.87804719253426,Japanese,Southern,SUV
+Mazda,Mazda 3,2014.0,10.0,2.0,107500.0,Automatic,Johor,42999.0,10750.0,10.668955394675699,Japanese,Southern,Sedan
+Mazda,Mazda CX-5,2016.0,8.0,2.2,92500.0,Automatic,Johor,58999.0,11562.5,10.985292722887856,Japanese,Southern,SUV
+Mercedes-Benz,Mercedes-Benz E250,2016.0,8.0,2.0,77500.0,Automatic,Johor,159999.0,9687.5,11.982929094215963,European,Southern,Sedan
+Honda,Honda City,2019.0,5.0,1.5,52500.0,Automatic,Johor,62999.0,10500.0,11.05089000537367,Japanese,Southern,Sedan
+Honda,Honda BR-V,2018.0,6.0,1.5,72500.0,Automatic,Johor,52999.0,12083.333333333334,10.87804719253426,Japanese,Southern,SUV
+Toyota,Toyota Alphard,2020.0,4.0,3.5,12500.0,Automatic,Selangor,328000.0,3125.0,12.700771936142122,Japanese,Klang Valley,MPV
+Lexus,Lexus NX300,2019.0,5.0,2.0,32500.0,Automatic,Selangor,238000.0,6500.0,12.380030154325457,Japanese,Klang Valley,SUV
+BMW,BMW X1,2015.0,9.0,2.0,72500.0,Automatic,Johor,55999.0,8055.555555555556,10.933106969717286,European,Southern,SUV
+Ford,Ford Ranger,2017.0,7.0,3.2,77500.0,Automatic,Johor,63999.0,11071.42857142857,11.06663836234181,American,Southern,Pickup
+Toyota,Toyota Corolla Altis,2017.0,7.0,1.8,62500.0,Automatic,Johor,69999.0,8928.57142857143,11.156250521031495,Japanese,Southern,Sedan
+Audi,Audi A3,2014.0,10.0,1.4,107500.0,Automatic,Johor,49999.0,10750.0,10.819778284410283,European,Southern,Sedan
+Hyundai,Hyundai Grand Starex,2017.0,7.0,2.5,122500.0,Automatic,Johor,118875.0,17500.0,11.685836212009995,Korean,Southern,MPV
+Toyota,Toyota Camry,2016.0,8.0,2.5,72500.0,Automatic,Johor,72999.0,9062.5,11.198214720130528,Japanese,Southern,Sedan
+Toyota,Toyota Vios,2019.0,5.0,1.5,62500.0,Automatic,Johor,59999.0,12500.0,11.002099841204238,Japanese,Southern,Sedan
+Mazda,Mazda 6,2016.0,8.0,2.5,82500.0,Automatic,Johor,79999.0,10312.5,11.289781913656018,Japanese,Southern,Sedan
+Mazda,Mazda 3,2015.0,9.0,2.0,82500.0,Automatic,Johor,49999.0,9166.666666666666,10.819778284410283,Japanese,Southern,Sedan
+Volkswagen,Volkswagen Jetta,2015.0,9.0,1.4,77500.0,Automatic,Johor,38888.0,8611.111111111111,10.568466713268153,European,Southern,Sedan
+Hyundai,Hyundai Grand Starex,2016.0,8.0,2.5,107500.0,Automatic,Johor,108875.0,13437.5,11.59796489895763,Korean,Southern,MPV
+Mercedes-Benz,Mercedes-Benz C200,2019.0,5.0,1.5,62500.0,Automatic,Johor,168000.0,12500.0,12.031725210748633,European,Southern,Sedan
+Nissan,Nissan X-Trail,2015.0,9.0,2.0,42500.0,Automatic,Selangor,68888.0,4722.222222222223,11.14025179258698,Japanese,Klang Valley,SUV
+Honda,Honda Civic,2018.0,6.0,1.5,52500.0,Automatic,Kuala Lumpur,77800.0,8750.0,11.261909563554315,Japanese,Klang Valley,Sedan
+Proton,Proton X70,2018.0,6.0,1.8,72500.0,Automatic,Johor,62999.0,12083.333333333334,11.05089000537367,National,Southern,SUV
+Honda,Honda City,2018.0,6.0,1.5,62500.0,Automatic,Johor,52999.0,10416.666666666666,10.87804719253426,Japanese,Southern,Sedan
+Nissan,Nissan Sylphy,2014.0,10.0,1.8,87500.0,Automatic,Johor,31999.0,8750.0,10.373491181781864,Japanese,Southern,Sedan
+Honda,Honda Civic,2018.0,6.0,1.5,102500.0,Automatic,Selangor,86000.0,17083.333333333332,11.362114203075018,Japanese,Klang Valley,Sedan
+Honda,Honda City,2014.0,10.0,1.5,87500.0,Automatic,Johor,39999.0,8750.0,10.596634733096073,Japanese,Southern,Sedan
+Perodua,Perodua Alza,2016.0,8.0,1.5,82500.0,Automatic,Johor,37999.0,10312.5,10.545341438708522,National,Southern,MPV
+Honda,Honda CR-V,2016.0,8.0,2.4,87500.0,Automatic,Johor,60999.0,10937.5,11.018629143155449,Japanese,Southern,SUV
+Mazda,Mazda CX-5,2016.0,8.0,2.2,77500.0,Automatic,Johor,58999.0,9687.5,10.985292722887856,Japanese,Southern,SUV
+Hyundai,Hyundai Sonata,2015.0,9.0,2.0,77500.0,Automatic,Johor,40999.0,8611.111111111111,10.621327345686446,Korean,Southern,Sedan
+Mazda,Mazda CX-5,2014.0,10.0,2.5,92500.0,Automatic,Johor,52999.0,9250.0,10.87804719253426,Japanese,Southern,SUV
+Mazda,Mazda CX-5,2015.0,9.0,2.0,87500.0,Automatic,Johor,54999.0,9722.222222222223,10.915088464214607,Japanese,Southern,SUV
+Proton,Proton Exora,2021.0,3.0,1.6,32500.0,Automatic,Johor,45999.0,10833.333333333334,10.736396675471232,National,Southern,MPV
+BMW,BMW X1,2013.0,11.0,2.0,92500.0,Automatic,Johor,39999.0,8409.09090909091,10.596634733096073,European,Southern,SUV
+Inokom,Inokom Santa,2014.0,10.0,2.4,92500.0,Automatic,Johor,49999.0,9250.0,10.819778284410283,Korean,Southern,SUV
+Proton,Proton Saga,2021.0,3.0,1.3,32500.0,Automatic,Johor,29999.0,10833.333333333334,10.308952660644293,National,Southern,Sedan
+Proton,Proton Iriz,2020.0,4.0,1.6,42500.0,Automatic,Johor,36999.0,10625.0,10.51867319162636,National,Southern,Hatchback
+Toyota,Toyota Camry,2013.0,11.0,2.0,87500.0,Automatic,Johor,49999.0,7954.545454545455,10.819778284410283,Japanese,Southern,Sedan
+Nissan,Nissan Serena,2016.0,8.0,2.0,87500.0,Automatic,Johor,57999.0,10937.5,10.968198289528557,Japanese,Southern,MPV
+Perodua,Perodua Myvi,2020.0,4.0,1.5,32500.0,Automatic,Selangor,49800.0,8125.0,10.815790343132422,National,Klang Valley,Hatchback
+Volkswagen,Volkswagen Tiguan,2013.0,11.0,2.0,137500.0,Automatic,Selangor,36788.0,12500.0,10.512954166430136,European,Klang Valley,SUV
+Mazda,Mazda CX-5,2018.0,6.0,2.0,72500.0,Automatic,Selangor,99788.0,12083.333333333334,11.510813235783955,Japanese,Klang Valley,SUV
+Volvo,Volvo XC60,2016.0,8.0,2.0,112500.0,Automatic,Selangor,83788.0,14062.5,11.336057012937713,European,Klang Valley,SUV
+Ford,Ford Kuga,2013.0,11.0,1.6,87500.0,Automatic,Selangor,29788.0,7954.545454545455,10.301894476832386,American,Klang Valley,SUV
+Volvo,Volvo V40,2016.0,8.0,2.0,107500.0,Automatic,Selangor,62788.0,13437.5,11.047535177878451,European,Klang Valley,Hatchback
+Audi,Audi Q3,2014.0,10.0,2.0,112500.0,Automatic,Selangor,53688.0,11250.0,10.890963417800805,European,Klang Valley,SUV
+Proton,Proton Exora,2017.0,7.0,1.6,62500.0,Automatic,Johor,28999.0,8928.57142857143,10.275051108968611,National,Southern,MPV
+Kia,Kia Sorento,2017.0,7.0,2.4,87500.0,Automatic,Johor,69999.0,12500.0,11.156250521031495,Korean,Southern,SUV
+Honda,Honda BR-V,2017.0,7.0,1.5,72500.0,Automatic,Johor,49999.0,10357.142857142857,10.819778284410283,Japanese,Southern,SUV
+Mazda,Mazda CX-5,2017.0,7.0,2.2,42500.0,Automatic,Johor,89999.0,6071.428571428572,11.407564949312402,Japanese,Southern,SUV
+Proton,Proton Iriz,2019.0,5.0,1.6,22500.0,Automatic,Johor,33999.0,4500.0,10.4341158035983,National,Southern,Hatchback
+Volkswagen,Volkswagen Passat,2018.0,6.0,1.8,57500.0,Automatic,Johor,69999.0,9583.333333333334,11.156250521031495,European,Southern,Sedan
+Proton,Proton X70,2019.0,5.0,1.8,47500.0,Automatic,Johor,62999.0,9500.0,11.05089000537367,National,Southern,SUV
+Proton,Proton Ertiga,2017.0,7.0,1.4,42500.0,Automatic,Johor,34999.0,6071.428571428572,10.46310334047155,National,Southern,MPV
+Nissan,Nissan Navara,2017.0,7.0,2.5,62500.0,Automatic,Johor,69999.0,8928.57142857143,11.156250521031495,Japanese,Southern,Pickup
+Proton,Proton Perdana,2016.0,8.0,2.0,62500.0,Automatic,Johor,47999.0,7812.5,10.778956289890028,National,Southern,Sedan
+Audi,Audi A3,2015.0,9.0,1.4,67500.0,Automatic,Johor,54999.0,7500.0,10.915088464214607,European,Southern,Sedan
+Nissan,Nissan Teana,2015.0,9.0,2.0,72500.0,Automatic,Johor,47999.0,8055.555555555556,10.778956289890028,Japanese,Southern,Sedan
+Hyundai,Hyundai Elantra,2015.0,9.0,1.6,107500.0,Automatic,Selangor,29988.0,11944.444444444445,10.308585926738967,Korean,Klang Valley,Sedan
+Haval,Haval H1,2019.0,5.0,1.5,37500.0,Automatic,Selangor,32788.0,7500.0,10.397848372270873,Chinese,Klang Valley,SUV
+Proton,Proton Preve,2018.0,6.0,1.6,42500.0,Automatic,Johor,32999.0,7083.333333333333,10.404262840448617,National,Southern,Sedan
+Mazda,Mazda 3,2014.0,10.0,2.0,97500.0,Automatic,Johor,45999.0,9750.0,10.736396675471232,Japanese,Southern,Sedan
+Honda,Honda Accord,2016.0,8.0,2.0,77500.0,Automatic,Johor,61999.0,9687.5,11.03488966402723,Japanese,Southern,Sedan
+Volvo,Volvo V40,2015.0,9.0,1.6,72500.0,Automatic,Johor,42999.0,8055.555555555556,10.668955394675699,European,Southern,Hatchback
+Hyundai,Hyundai Grand Starex,2013.0,11.0,2.5,112500.0,Automatic,Johor,67875.0,10227.272727272728,11.125437790092716,Korean,Southern,MPV
+Kia,Kia Sportage,2017.0,7.0,2.0,72500.0,Automatic,Johor,59999.0,10357.142857142857,11.002099841204238,Korean,Southern,SUV
+Peugeot,Peugeot 508,2017.0,7.0,1.6,62500.0,Automatic,Johor,49999.0,8928.57142857143,10.819778284410283,European,Southern,Sedan
+Peugeot,Peugeot 508,2015.0,9.0,1.6,92500.0,Automatic,Johor,29999.0,10277.777777777777,10.308952660644293,European,Southern,Sedan
+Honda,Honda CR-V,2015.0,9.0,2.4,87500.0,Automatic,Johor,60999.0,9722.222222222223,11.018629143155449,Japanese,Southern,SUV
+Kia,Kia Cerato,2018.0,6.0,1.6,52500.0,Automatic,Johor,52999.0,8750.0,10.87804719253426,Korean,Southern,Sedan
+Nissan,Nissan X-Trail,2016.0,8.0,2.0,72500.0,Automatic,Johor,49999.0,9062.5,10.819778284410283,Japanese,Southern,SUV
+Mazda,Mazda 6,2015.0,9.0,2.0,72500.0,Automatic,Johor,60999.0,8055.555555555556,11.018629143155449,Japanese,Southern,Sedan
+Honda,Honda BR-V,2018.0,6.0,1.5,57500.0,Automatic,Johor,52999.0,9583.333333333334,10.87804719253426,Japanese,Southern,SUV
+Toyota,Toyota Vios,2020.0,4.0,1.5,97500.0,Automatic,Selangor,69800.0,24375.0,11.153403615295403,Japanese,Klang Valley,Sedan
+Mazda,Mazda CX-5,2018.0,6.0,2.2,52500.0,Automatic,Johor,91999.0,8750.0,11.429543856031177,Japanese,Southern,SUV
+Proton,Proton Perdana,2017.0,7.0,2.4,52500.0,Automatic,Johor,55999.0,7500.0,10.933106969717286,National,Southern,Sedan
+Toyota,Toyota Camry,2013.0,11.0,2.5,82500.0,Automatic,Johor,57999.0,7500.0,10.968198289528557,Japanese,Southern,Sedan
+Volkswagen,Volkswagen Passat,2013.0,11.0,1.8,92500.0,Automatic,Johor,27999.0,8409.09090909091,10.239959789157341,European,Southern,Sedan
+Hyundai,Hyundai Elantra,2015.0,9.0,1.8,72500.0,Automatic,Johor,36999.0,8055.555555555556,10.51867319162636,Korean,Southern,Sedan
+Perodua,Perodua Bezza,2016.0,8.0,1.3,52500.0,Automatic,Johor,31999.0,6562.5,10.373491181781864,National,Southern,Sedan
+Toyota,Toyota Alphard,2021.0,3.0,2.5,32500.0,Automatic,Selangor,318000.0,10833.333333333334,12.669809806411457,Japanese,Klang Valley,MPV
+Mazda,Mazda 6,2016.0,8.0,2.0,97500.0,Automatic,Selangor,70800.0,12187.5,11.167628403875849,Japanese,Klang Valley,Sedan
+Mazda,Mazda Biante,2016.0,8.0,2.0,42500.0,Automatic,Johor,65999.0,5312.5,11.097410021008562,Japanese,Southern,MPV
+Peugeot,Peugeot 208,2014.0,10.0,1.6,72500.0,Automatic,Johor,20999.0,7250.0,9.95227771670556,European,Southern,Hatchback
+Honda,Honda Accord,2015.0,9.0,2.0,82500.0,Automatic,Johor,57999.0,9166.666666666666,10.968198289528557,Japanese,Southern,Sedan
+Mazda,Mazda CX-5,2014.0,10.0,2.5,107500.0,Automatic,Selangor,52999.0,10750.0,10.87804719253426,Japanese,Klang Valley,SUV
+Mercedes-Benz,Mercedes-Benz S400L,2014.0,10.0,3.5,67500.0,Automatic,Selangor,123000.0,6750.0,11.719947764402807,European,Klang Valley,Sedan
+Toyota,Toyota Vellfire,2015.0,9.0,2.5,77500.0,Automatic,Kuala Lumpur,178888.0,8611.111111111111,12.094520780742245,Japanese,Klang Valley,MPV
+Volkswagen,Volkswagen Passat,2014.0,10.0,1.8,102500.0,Automatic,Johor,34999.0,10250.0,10.46310334047155,European,Southern,Sedan
+Porsche,Porsche 718,2018.0,6.0,2.0,12500.0,Automatic,Johor,312800.0,2083.3333333333335,12.65332248457913,European,Southern,Coupe
+Mercedes-Benz,Mercedes-Benz E200,2016.0,8.0,2.0,132500.0,Automatic,Johor,152800.0,16562.5,11.93689170019576,European,Southern,Sedan
+Honda,Honda Civic,2017.0,7.0,1.5,57500.0,Automatic,Kuala Lumpur,84800.0,8214.285714285714,11.348062614163295,Japanese,Klang Valley,Sedan
+Honda,Honda BR-V,2017.0,7.0,1.5,77500.0,Automatic,Johor,53999.0,11071.42857142857,10.896739325546411,Japanese,Southern,SUV
+Honda,Honda BR-V,2017.0,7.0,1.5,77500.0,Automatic,Johor,54999.0,11071.42857142857,10.915088464214607,Japanese,Southern,SUV
+Perodua,Perodua Aruz,2019.0,5.0,1.5,67500.0,Automatic,Johor,54999.0,13500.0,10.915088464214607,National,Southern,SUV
+Volkswagen,Volkswagen Cross Touran,2014.0,10.0,1.4,82500.0,Automatic,Johor,31999.0,8250.0,10.373491181781864,European,Southern,MPV
+Ford,Ford Fiesta,2013.0,11.0,1.5,72500.0,Automatic,Selangor,21999.0,6590.909090909091,9.998797732340453,American,Klang Valley,Hatchback
+Honda,Honda Jazz,2015.0,9.0,1.5,97500.0,Automatic,Selangor,50999.0,10833.333333333334,10.839580911706463,Japanese,Klang Valley,Hatchback
+Toyota,Toyota Fortuner,2017.0,7.0,2.7,72500.0,Automatic,Selangor,102999.0,10357.142857142857,11.542484267211773,Japanese,Klang Valley,SUV
+Kia,Kia Picanto,2013.0,11.0,1.2,87500.0,Manual,Johor,19999.0,7954.545454545455,9.903487552536127,Korean,Southern,Hatchback
+Ford,Ford Focus,2013.0,11.0,2.0,52500.0,Automatic,Johor,25999.0,4772.727272727273,10.165851817003619,American,Southern,Hatchback
+Mazda,Mazda 3,2014.0,10.0,2.0,72500.0,Automatic,Johor,48999.0,7250.0,10.799575577092764,Japanese,Southern,Sedan
+Mercedes-Benz,Mercedes-Benz A200,2015.0,9.0,1.6,82500.0,Automatic,Selangor,94999.0,9166.666666666666,11.461632170582678,European,Klang Valley,Hatchback
+Perodua,Perodua Alza,2019.0,5.0,1.5,37500.0,Automatic,Johor,49999.0,7500.0,10.819778284410283,National,Southern,MPV
+Mercedes-Benz,Mercedes-Benz A45 AMG,2014.0,10.0,2.0,47500.0,Automatic,Selangor,139000.0,4750.0,11.842236406331555,European,Klang Valley,Hatchback
+Honda,Honda Accord,2016.0,8.0,2.4,112500.0,Automatic,Johor,96800.0,14062.5,11.480412603789821,Japanese,Southern,Sedan
+Hyundai,Hyundai Grand Starex,2016.0,8.0,2.5,47500.0,Automatic,Johor,107875.0,5937.5,11.588737698331176,Korean,Southern,MPV
+Kia,Kia Sorento,2018.0,6.0,2.2,107500.0,Automatic,Kuala Lumpur,68800.0,17916.666666666668,11.138973558699526,Korean,Klang Valley,SUV
+Ford,Ford EcoSport,2017.0,7.0,1.5,57500.0,Automatic,Kuala Lumpur,31888.0,8214.285714285714,10.370016401720026,American,Klang Valley,SUV
+Honda,Honda HR-V,2016.0,8.0,1.8,87500.0,Automatic,Selangor,63800.0,10937.5,11.063524143191238,Japanese,Klang Valley,SUV
+Audi,Audi A4,2014.0,10.0,1.8,92500.0,Automatic,Kuala Lumpur,49800.0,9250.0,10.815790343132422,European,Klang Valley,Sedan
+Proton,Proton Perdana,2015.0,9.0,2.0,67500.0,Automatic,Selangor,33000.0,7500.0,10.404293143019792,National,Klang Valley,Sedan
+Mercedes-Benz,Mercedes-Benz CLA200,2015.0,9.0,1.6,87500.0,Automatic,Kuala Lumpur,93800.0,9722.222222222223,11.448930795918299,European,Klang Valley,Coupe
+Nissan,Nissan Livina,2014.0,10.0,1.6,72500.0,Automatic,Penang,26800.0,7250.0,10.196194479235656,Japanese,Northern,MPV
+Jaguar,Jaguar F-Pace,2018.0,6.0,2.0,32500.0,Automatic,Kuala Lumpur,199999.0,5416.666666666667,12.206072645530174,European,Klang Valley,SUV
+Renault,Renault Clio,2014.0,10.0,1.6,47500.0,Automatic,Kuala Lumpur,68000.0,4750.0,11.127277689932466,European,Klang Valley,Hatchback
+Toyota,Toyota Vios,2014.0,10.0,1.5,117500.0,Automatic,Johor,43800.0,11750.0,10.687411927154141,Japanese,Southern,Sedan
+Perodua,Perodua Myvi,2018.0,6.0,1.5,77500.0,Automatic,Selangor,42800.0,12916.666666666666,10.664316745782925,National,Klang Valley,Hatchback
+Proton,Proton Persona,2018.0,6.0,1.6,102500.0,Automatic,Selangor,30800.0,17083.333333333332,10.335302435967074,National,Klang Valley,Sedan
+BMW,BMW 530i,2018.0,6.0,2.0,47500.0,Automatic,Johor,203800.0,7916.666666666667,12.224899306530068,European,Southern,Sedan
+BMW,BMW 328i,2013.0,11.0,2.0,92500.0,Automatic,Kuala Lumpur,84800.0,8409.09090909091,11.348062614163295,European,Klang Valley,Sedan
+Volkswagen,Volkswagen Golf,2013.0,11.0,2.0,137500.0,Automatic,Kuala Lumpur,82800.0,12500.0,11.324195417595107,European,Klang Valley,Hatchback
+BMW,BMW 328i,2012.0,12.0,2.0,87500.0,Automatic,Selangor,60800.0,7291.666666666667,11.015361515187424,European,Klang Valley,Sedan
+Ssangyong,Ssangyong Stavic,2013.0,11.0,2.0,102500.0,Automatic,Selangor,27800.0,9318.181818181818,10.2328272702548,Other,Klang Valley,MPV
+Mercedes-Benz,Mercedes-Benz B200,2013.0,11.0,1.6,87500.0,Automatic,Selangor,48800.0,7954.545454545455,10.795506083434564,European,Klang Valley,Hatchback
+Mazda,Mazda 3,2014.0,10.0,2.0,97500.0,Automatic,Kedah,51800.0,9750.0,10.85516473308054,Japanese,Northern,Sedan
+Honda,Honda HR-V,2016.0,8.0,1.8,102500.0,Automatic,Kedah,69800.0,12812.5,11.153403615295403,Japanese,Northern,SUV
+Honda,Honda Civic,2015.0,9.0,2.0,87500.0,Automatic,Kedah,57800.0,9722.222222222223,10.96476135554887,Japanese,Northern,Sedan
+Mazda,Mazda CX-5,2014.0,10.0,2.0,97500.0,Automatic,Kedah,58800.0,9750.0,10.981914140544825,Japanese,Northern,SUV
+Toyota,Toyota Vios,2016.0,8.0,1.5,77500.0,Automatic,Kedah,51800.0,9687.5,10.85516473308054,Japanese,Northern,Sedan
+Mazda,Mazda 2,2017.0,7.0,1.5,72500.0,Automatic,Kedah,50800.0,10357.142857142857,10.835671318412196,Japanese,Northern,Hatchback
+Land Rover,Land Rover Range Rover Evoque,2012.0,12.0,2.0,127500.0,Automatic,Kuala Lumpur,72800.0,10625.0,11.195484970354173,European,Klang Valley,SUV
+Subaru,Subaru XV,2014.0,10.0,2.0,77500.0,Automatic,Kuala Lumpur,36800.0,7750.0,10.513280297700861,Japanese,Klang Valley,SUV
+MINI,MINI Countryman,2015.0,9.0,1.6,62500.0,Automatic,Kuala Lumpur,86800.0,6944.444444444444,11.371373421319406,European,Klang Valley,SUV
+Isuzu,Isuzu D-Max,2018.0,6.0,2.5,37500.0,Automatic,Selangor,70800.0,6250.0,11.167628403875849,Japanese,Klang Valley,Pickup
+BMW,BMW 116i,2013.0,11.0,1.6,87500.0,Automatic,Selangor,44800.0,7954.545454545455,10.709985739582528,European,Klang Valley,Hatchback
+Mazda,Mazda CX-5,2013.0,11.0,2.0,137500.0,Automatic,Penang,52000.0,12500.0,10.859018228147887,Japanese,Northern,SUV
